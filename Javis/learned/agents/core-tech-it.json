@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "core-tech-it"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1798461110.932689,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:MKT_Tech",
+   "source": "self",
+   "status": "active",
+   "text": "when: việc nhóm nhỏ gọn đúng chuyên môn trưởng nhóm (checklist, soạn thảo ngắn) | do: tự làm và trả kết quả ngay trong lượt, không chẻ nhỏ đi giao | evidence: yêu cầu #648 ghi rõ \"việc chạy thử, giữ ngắn gọn\", tối đa 10 mục — chia giao sẽ tốn hơn giá trị"
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-28T12:41:05Z",
+ "version": 1
+}

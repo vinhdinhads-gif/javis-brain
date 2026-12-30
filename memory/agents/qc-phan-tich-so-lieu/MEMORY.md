@@ -1,0 +1,3 @@
+## Bài học (tự học)
+- when: cần số Meta Ads mà công cụ meta_ads_* báo chưa kết nối Facebook | do: dùng kết nối Composio metaads (METAADS_GET_AD_ACCOUNTS, phân trang hết, rồi METAADS_GET_INSIGHTS) trước khi ghi là thiếu nguồn | evidence: meta_ads_accounts báo chưa kết nối, còn Composio trả 54 tài khoản và 30 dòng chiến d…
+- when: dò xem tài khoản TikTok Ads nào có chi tiêu qua nhiều Business Center | do: gọi report_integrated_get với report_type BC và dimensions chỉ gồm advertiser_id, mỗi kỳ một lần gọi | evidence: thêm stat_time_day bị lỗi 40002 ở cả 8 BC, bỏ đi thì trả code 0

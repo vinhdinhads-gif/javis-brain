@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "javis": {
+      "serverUrl": "http://127.0.0.1:7777/hub/mcp",
+      "url": "http://127.0.0.1:7777/hub/mcp",
+      "headers": {
+        "Authorization": "Bearer os3tKiejzT6J-Y78G7IRrzlkqvF4I8Tl4Cf8gSUatG0",
+        "X-Javis-Mode": "full",
+        "X-Javis-Vault": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default"
+      },
+      "disabled": false
+    }
+  }
+}

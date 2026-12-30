@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "job": "reminder:r_9f8afe0d78",
+ "task_sha": "67ab5a61a97a3fce50e7ee51",
+ "mode": "full",
+ "skeleton": "[{\"args\": {\"limit\": 100, \"threadId\": \"8530544869988527465\", \"threadType\": 1}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"fields\": [\"senderName\", \"isSelf\", \"text\", \"timestamp\"], \"limit\": 10, \"offset\": 8, \"ref\": \"{{ref0}}\"}, \"tool\": \"javis_query\"}]",
+ "slots": [],
+ "days": [
+  "2026-12-30"
+ ],
+ "observations": 1,
+ "replays": 0,
+ "fails": 0,
+ "recorded_at": 1798624824,
+ "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
+}

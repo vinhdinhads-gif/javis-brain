@@ -1,0 +1,570 @@
+{
+ "version": 1,
+ "skills": {
+  "javis-builder": {
+   "learned": [],
+   "shown": 150,
+   "used": 0
+  },
+  "html-to-webcake": {
+   "learned": [],
+   "shown": 51,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 37,
+   "used": 0
+  },
+  "ads-tiktok": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "lint-wiki": {
+   "learned": [],
+   "shown": 72,
+   "used": 0
+  },
+  "dev-deploy-cloudflare": {
+   "learned": [],
+   "shown": 37,
+   "used": 0
+  },
+  "ingest-source": {
+   "learned": [],
+   "shown": 34,
+   "used": 0
+  },
+  "figma": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-mcp-builder": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "ops-don-dung-luong-o-c": {
+   "learned": [],
+   "shown": 129,
+   "used": 0
+  },
+  "video": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "video-media-use": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "internal-comms": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "dev-claude-api": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "notes": {
+   "learned": [],
+   "shown": 42,
+   "used": 0
+  },
+  "design-web-artifacts-builder": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 42,
+   "used": 0
+  },
+  "dev-skill-creator": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "ads-meta": {
+   "learned": [],
+   "shown": 11,
+   "used": 0
+  },
+  "ads": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-creative": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-competitor": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "plan-marketing": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "finance-ke-toan-misa": {
+   "learned": [],
+   "shown": 37,
+   "used": 0
+  },
+  "dev-build-agent": {
+   "learned": [],
+   "shown": 12,
+   "used": 0
+  },
+  "research-data-scraper-agent": {
+   "learned": [],
+   "shown": 8,
+   "used": 0
+  },
+  "plan-product-marketing": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "design-brand-style": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "data-regex-vs-llm-structured-text": {
+   "learned": [],
+   "shown": 11,
+   "used": 0
+  },
+  "dev-dispatching-parallel-agents": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "research-scientific-thinking-scholar-evaluation": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-writing-skills": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "market-research": {
+   "learned": [],
+   "shown": 36,
+   "used": 0
+  },
+  "dev-agent-self-evaluation": {
+   "learned": [],
+   "shown": 69,
+   "used": 0
+  },
+  "sales-team-pipeline": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "design-md": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "social": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "public-relations": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "sales-growth-pulse": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "design-claude": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "legal-contract-review": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "design-brand-review": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "sales-create-an-asset": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "seo-tong-quat-2": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "sales-enablement": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "sales-weekly-wrap": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "image": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-creative": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-creative-mix": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "content-article-writing": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "content-strategy": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-sound-design": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "ads-chay-chuyen-doi-du-an-bds": {
+   "learned": [],
+   "shown": 55,
+   "used": 0
+  },
+  "content-kich-ban-video-bds": {
+   "learned": [],
+   "shown": 49,
+   "used": 0
+  },
+  "ads-google": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "plan-lap-media-du-an-bds": {
+   "learned": [],
+   "shown": 49,
+   "used": 0
+  },
+  "content-copy-editing": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-community-marketing": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-gen-chain-videos": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-fk-create-project": {
+   "learned": [],
+   "shown": 7,
+   "used": 0
+  },
+  "video-fk-gen-videos": {
+   "learned": [],
+   "shown": 6,
+   "used": 0
+  },
+  "video-fk-review-video": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-fk-import-voice": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "video-fk-doctor": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "video-fk-character-bible": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-gen-refs": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "design-frontend-2": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-frontend-design": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-math": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-gen-tts-template": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "video-fk-gen-narrator": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-gen-images": {
+   "learned": [],
+   "shown": 6,
+   "used": 0
+  },
+  "video-fk-pipeline": {
+   "learned": [],
+   "shown": 8,
+   "used": 0
+  },
+  "video-fk-switch-project": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "video-fk-add-material": {
+   "learned": [],
+   "shown": 9,
+   "used": 0
+  },
+  "research-market": {
+   "learned": [],
+   "shown": 7,
+   "used": 0
+  },
+  "video-fk-scriptwriter": {
+   "learned": [],
+   "shown": 7,
+   "used": 0
+  },
+  "video-fk-research": {
+   "learned": [],
+   "shown": 9,
+   "used": 0
+  },
+  "video-fk-youtube-upload": {
+   "learned": [],
+   "shown": 10,
+   "used": 0
+  },
+  "video-fk-review-board": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "content-social": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "design-tong-quat": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-tong-quat": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "video-fk-status": {
+   "learned": [],
+   "shown": 13,
+   "used": 0
+  },
+  "ads-server-side-tracking": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-fk-thumbnail-guide": {
+   "learned": [],
+   "shown": 8,
+   "used": 0
+  },
+  "ads-setup": {
+   "learned": [],
+   "shown": 14,
+   "used": 0
+  },
+  "content-engine": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-fix-uuids": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "ops-docx": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-fk-refresh-urls": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "video-fk-gen-music": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-youtube-seo": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "dev-test-driven-development": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-monitor": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "sales-update-opportunity": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "sales-call-summary": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-internal-comms": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-creation": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-youtube": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-provider": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-dashboard": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "seo-audit": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "research-scrapling-official": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-discord-access": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-imessage-access": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "dev-telegram-access": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "content-x-api": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-change-model": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "sales-call-list": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "research-customer": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-upload-image": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-camera-guide": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}

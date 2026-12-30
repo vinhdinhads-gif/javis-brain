@@ -1,0 +1,107 @@
+# Bộ nhớ Javis - Index
+
+> Chỉ mục bộ nhớ dài hạn của Javis. Mỗi dòng = 1 ký ức, trỏ tới file trong `facts/`.
+> Nội dung file này được nạp vào đầu mỗi câu hỏi để Javis nhớ ngữ cảnh.
+
+- [BẮT BUỘC đối chiếu trước khi cài](facts/doi-chieu-truoc-khi-cai-cong-cu.md) - Trước khi cài bất cứ gì vào máy, đối chiếu cả phía Javis lẫn phía Claude; nếu trùng thì chưa cài, báo Sếp và gợi ý bước tiếp theo.
+- [Công ty chạy quảng cáo Facebook và TikTok](facts/cong-ty-chay-quang-cao-facebook-tiktok.md) - Công ty của Sếp có tài khoản quảng cáo Meta và TikTok, Sếp muốn nối vào Javis.
+- [Sếp muốn duyệt từng mục trước khi xoá file](facts/sep-duyet-truoc-khi-xoa-file.md) - Khi dọn ổ C, chỉ xoá mục nào Sếp đã chọn số; các mục khác chỉ liệt kê.
+- [Domain smartagency.asia đã thêm vào Cloudflare](facts/smartagency-asia-tren-cloudflare.md) - Domain smartagency.asia là domain của công ty, đã thêm vào Cloudflare nhưng chưa có bản ghi DNS.
+- [Sếp muốn trả lời sâu, có nghiên cứu](facts/sep-muon-tra-loi-sau-co-nghien-cuu.md) - Kiểm chứng bằng nguồn thật trước khi kết luận, nói rõ đã và chưa xác minh.
+- [Sếp muốn hướng dẫn chi tiết, từng bước](facts/sep-muon-huong-dan-chi-tiet-tung-buoc.md) - Sếp cần hướng dẫn kỹ thuật viết chi tiết từng bước, dễ làm theo, vì bản hướng dẫn trước khó hiểu.
+- [Domain chính là digihub.asia, smartagency.asia đã xoá](facts/digihub-asia-domain-chinh.md) - Domain chính của công ty là digihub.asia mua ở inet.vn, trỏ nameserver về Cloudflare; smartagency.asia đã xoá.
+- [Đang nghiên cứu video AI cho bất động sản](facts/nghien-cuu-video-ai-bat-dong-san.md) - Sếp đang khảo sát video AI cho BĐS; ngành khác là hướng mở về sau, chưa chốt.
+- [Sếp cần danh mục skill nhóm theo việc để tra cứu](facts/sep-can-danh-muc-skill-de-tra.md) - Sếp rối vì có quá nhiều skill, cần danh mục nhóm theo việc có ghi công dụng từng skill.
+- [Sếp muốn giải phóng dung lượng Drive và dọn Gmail](facts/sep-muon-giai-phong-dung-luong-drive-gmail.md) - Sếp đang muốn dọn dung lượng Google Drive và Gmail, nhưng chỉ xoá mục Sếp đã chọn.
+- [MCP Editor Nghiệp Dư đã nối vào Javis](facts/mcp-editor-skills-da-noi.md) - MCP của Editor Nghiệp Dư được nối vào Javis, 3 tool, quyền chỉ đọc
+- [Meta Ads chưa đăng nhập được](facts/meta-ads-chua-dang-nhap-xong.md) - Kết nối Meta Ads báo lỗi, chưa xác định đúng nguyên nhân
+- [Skill Người Que 2D + 3D trên Editor Nghiệp Dư](facts/skill-nguoi-que-2d-3d-editor.md) - Skill video người que được bán trên Editor Nghiệp Dư, giá 99 CUTO, nhãn verified
+- [Hiện trạng: 140 agent, 6 Team, 12 quy trình, 349 skill (27/12/2026)](facts/cong-ty-co-348-cong-su-8-team-12-workflow-342-skill.md) - Đã xoá 191 agent, 6 skill; mọi agent đã có chỗ trong sơ đồ
+- [Cơ cấu: 4 khối, 13 phòng, 6 Team (27/12/2026)](facts/quyet-dinh-so-do-5-khoi-6-team.md) - Digital, Creative, Revenue, Product, Insight, Ops; Ban Điều hành duyệt
+- [Công ty là agency và cũng tự doanh](facts/cong-ty-la-agency-quang-cao-tu-van-truyen-thong.md) - Bán sản phẩm và dịch vụ, cả agency lẫn tự doanh (28/12/2026). Chỉ giữ agent, skill phục vụ quảng cáo, tiếp thị, tư vấn chiến lược, truyền thông, nghiên cứu thị trường
+- [Phải được Sếp duyệt trước khi thực thi](facts/sep-duyet-truoc-khi-thuc-thi.md) - Trình phương án trước, chờ duyệt rồi mới tạo, sửa, xoá
+- [Phần mềm kế toán: MISA SME cài trên máy](facts/misa-smb-cai-tren-may-ke-toan.md) - Công ty dùng MISA SME cài trên máy, không phải MISA Online hay phần mềm khác
+- [Javis Linh là trợ lý sát vai Sếp (27/12/2026)](facts/javis-linh-la-tro-ly-sat-vai-sep.md) - em chia việc cho 6 Team, trình duyệt trước, em nối các đợt; Sếp xưng anh/sếp
+- [Pitch Casamia Balanca Hội An, CMB-271226 (28/12/2026)](facts/pitch-casamia-balanca-hoi-an.md) - dự án demo của Đạt Phương, em tự duyệt trong phạm vi quyền, hồ sơ ở du-an/casamia-balanca-hoi-an/
+- [Quy ước mã dự án (27/12/2026)](facts/quy-uoc-ma-du-an.md) - 3 chữ ký hiệu + 6 số ngày mở ddmmyy, ví dụ CMB-271226; danh mục ở du-an/danh-muc-du-an.md
+- [Giữ nguyên file agent, skill, quy trình của store để nhận update](facts/giu-nguyen-file-store-de-nhan-update.md) - Sếp không muốn lỗi file khi store update; phân vai bằng tài liệu riêng, không sửa frontmatter file của store
+- [Hiện trạng 28/12/2026: 43 quy trình, 7 nhóm, 140 agent, 349 skill](facts/hien-trang-43-quy-trinh-7-nhom-140-agent-349-skill.md) - 7 quy trình phòng, 24 quy trình team, 12 quy trình cũ; bản đồ ở quy-trinh-phong.md và quy-trinh-team.md
+- [Ghi file .md không BOM và kiểm parser sau khi sửa hàng loạt](facts/ghi-file-md-khong-bom-va-kiem-sau-khi-sua-hang-loat.md) - PowerShell Set-Content -Encoding UTF8 chèn BOM làm Javis không đọc được frontmatter
+- [Sếp thích tên phòng và team ngắn, dùng từ nghề](facts/sep-thich-ten-phong-team-ngan-tu-nghe.md) - Phòng và Team đặt tên ngắn bằng từ nghề (Digital, Creative, PMO...), khối giữ tiếng Việt
+- [Tên Sếp là Vĩnh, từng vận hành công ty <10 người](facts/ten-sep-la-vinh.md) - Mỗi mảng ít người đa năng; khi chạy dự án thì ghép chéo người liên quan (như Media vào Digital) để nắm chủ trương và follow việc
+- [Sếp chốt mô hình lõi: chưng cất agent store thành vài agent core](facts/sep-chot-mo-hinh-core-agent-chung-cat.md) - Thay 140 agent bằng khoảng 9-12 agent core chưng cất từ prompt store, mỗi mảng 1-2 bạn, kèm skill theo việc
+- [Media (Thiết kế, Editor) tách riêng khỏi Tech (IT)](facts/sep-tach-media-rieng-tech-it-rieng.md) - Sếp muốn team Media riêng gồm Thiết kế và Editor, Tech là IT xử lý kỹ thuật
+- [Gắn skill mới cho đúng agent](facts/gan-skill-moi-cho-dung-agent.md): tạo skill mới thì thêm vào dòng skills của đúng agent core rồi báo Sếp
+- [Công ty chạy 3 mảng trên một bộ máy chung](facts/cong-ty-3-mang-agency-bds-dao-tao.md) - Agency, Bất động sản (tự doanh) và Đào tạo marketing; giữ 1 brain, chưa lập pháp nhân riêng
+- [Sếp chốt 19 agent lõi cho công ty](facts/sep-chot-19-agent-core.md) - 19 bạn: 3 Ban Điều hành, 2 BĐS, 1 Đào tạo, 5 sản xuất, 4 khách và thị trường, 4 vận hành
+- [Sếp muốn prompt agent viết sâu như chuyên gia thật](facts/sep-muon-prompt-agent-sau-nhu-chuyen-gia.md) - Khung 12 mục, không sơ sài; phản biện trước khi tạo file
+- [Agent core: skill ở dòng skills là bộ đồ nghề chính, không phải khóa quyền](facts/agent-core-skill-la-kho-chung-uu-tien-chuyen-mon.md) - Dòng skills trong file agent là bộ đồ nghề chính, tối đa khoảng 8 skill mỗi bạn; skill là kho chung, ai được gọi tên đều dùng được.
+- [Tiến độ 19 agent core: đã tạo 5, còn 12 bạn](facts/agent-core-khung-12-muc-da-tao-5-con-12.md) - Đã tạo core-digital, core-content-pr, core-video-social, core-media-design, core-media-editor; còn 12 bạn chờ viết theo chuẩn core-digital.
+- [Ghi giờ và phân bổ chi phí chung](facts/ghi-gio-va-phan-bo-chi-phi-chung.md) - Chia theo giờ công; 2 file Excel mẫu trong exports/; Sếp còn trao đổi tiếp
+- [Đã chuyển sang 19 agent core](facts/da-chuyen-sang-19-agent-core.md) - 28/12/2026 bỏ 139 agent cũ, quy trình và Team dùng core-*
+- [Sếp chốt 10 Team đặt tên Mảng_Việc, một bạn đứng nhiều Team](facts/sep-chot-10-team-mang-viec-28-12-2026.md) - Team là đội làm một loại việc, không phải phòng ban; agent được đứng ở nhiều Team
+- [Trình tự chốt agent, Team, quy trình; gom tin chung tiết kiệm token](facts/sep-trinh-tu-agent-team-quy-trinh-va-gom-tin-tiet-kiem.md) - Chốt agent, rồi agent trong Team, rồi lập nhóm và quy trình; gom tin dùng một bạn, một file
+- [Hiện trạng 28/12/2026: 6 khối, 10 Team, 18 agent, 56 quy trình](facts/hien-trang-18-agent-10-team-56-quy-trinh-28-12-2026.md) - Agent IT đổi tên Tech, Team MKT_Sales thành MKT_Trade, MKT_Web thành MKT_Tech, có KD_Sales; file có bảng thành viên từng Team
+- [Sếp giữ cả 56 quy trình, cần bảng dùng khi nào, chỉnh dần khi dùng](facts/sep-giu-quy-trinh-can-bang-dung-khi-nao-chinh-dan.md) - Không bỏ quy trình, hỏi ý Sếp trước khi tạo thêm số lượng lớn
+- [Sếp chốt: tập trung Bất động sản trước, chạy trơn rồi mới mở agency marketing BĐS và tư vấn](facts/sep-chot-bds-lam-truoc-agency-tu-van-sau.md) - Hướng 90 ngày: BĐS làm trước; Agency và Đào tạo ngoài BĐS tạm không đầu tư thêm (28/12/2026)
+- [Sếp yêu cầu plan phải dạng bảng, file, sơ đồ, slide, kèm đơn đặt hàng cho team khác](facts/sep-yeu-cau-plan-dang-bang-file-so-do-slide-va-don-dat-hang-.md) - Plan không ghi chữ chung chung; duyệt xong mới order Media/Designer/Content (28/12/2026)
+- [Casamia Balanca Hội An: kế hoạch MKT online 01/01-31/03/2027, mục tiêu 10 giao dịch](facts/du-an-casamia-balanca-hoi-an-ke-hoach-quy-1-2027.md) - 2 mục tiêu: hiển thị tới khách/sale/CĐT và tìm khách tiềm năng; số tài chính còn là giả định
+- [BĐS tránh khung tòa án](facts/bds-khong-dung-khung-toa-an.md) - không phán xét, bị cáo, kiện tụng trong content BĐS
+- [BĐS có 2 mảng: tư vấn triển khai dự án và môi giới](facts/bds-hai-mang-tu-van-trien-khai-va-moi-gioi.md) - Sếp chia BĐS thành tư vấn và triển khai dự án, và môi giới; hai mảng phải phân biệt rõ chỗ giống và khác.
+- [Môi giới BĐS gặp 2 loại dự án: mở bán mới và đã bán 1-2 đợt](facts/moi-gioi-bds-hai-loai-du-an-moi-va-da-ban.md) - Phải có hướng triển khai riêng cho dự án mới và dự án đã bán dở, và phải nắm đầu vào của từng loại.
+- [Content mỗi dự án BĐS: tuyến thị trường và sản phẩm, văn phong tách brand và chuyển đổi](facts/content-bds-tuyen-thi-truong-san-pham-va-van-phong-brand-chu.md) - Mỗi dự án có 2 tuyến gốc; văn phong chia brand và chuyển đổi, mỗi bài một kiểu kể, không lặp mô-típ.
+- [Hội thoại quy trình môi giới BĐS đang là nháp, chốt rồi mới bóc tách](facts/hoi-thoai-moi-gioi-bds-la-nhap-chua-chot.md) - Mọi thứ về quy trình môi giới đang trao đổi nháp; khi Sếp chốt thì bóc thành agent, skill, quy trình.
+- [Sếp chốt tên skill đi theo chuyên môn, không theo team hay phòng ban](facts/sep-chot-ten-skill-theo-chuyen-mon.md) - Tên skill dạng chuyên môn-việc (ads-meta, video-talkinghead), vì một skill dùng cho nhiều team
+- [Sếp không còn ngại store update, sẽ tự train lại toàn bộ skill](facts/sep-khong-con-lo-store-update-se-train-lai-skill.md) - Sếp cho phép đổi tên và chỉnh skill, không cần giữ nguyên vì lo bản cập nhật
+- [Quy ước tên chiến dịch Meta của Sếp: giữ kiểu trong hình, ngày đủ 8 số](facts/meta-ads-dat-ten-chien-dich-theo-kieu-sep.md) - Tên chiến dịch theo kiểu Sếp đang dùng, không đổi sang cú pháp Javis đề xuất
+- [Kịch bản chuyển đổi BĐS: ưu điểm căn trước, giá sau, dài khoảng 2 phút](facts/cd-bds-kich-ban-chuyen-doi-uu-diem-can-truoc-gia-sau.md) - Sếp chốt khổ bảng 7 cột như brand, không đánh số trong lời đọc, mỗi bài khoảng 2 phút
+- [7 bảng phân vai quy trình môi giới BĐS đã được Sếp duyệt](facts/bds-7-quy-trinh-moi-gioi-da-duyet-phan-vai.md) - QT1-QT7 duyệt xong, Tài chính vào BDS_Sales, chờ duyệt sơ đồ rồi mới dựng quy trình
+- [Quy tắc sale BĐS: hoa hồng theo hợp đồng phân phối, gọi khách trong 15 phút](facts/bds-quy-tac-sale-hoa-hong-va-moc-cham-khach.md) - Sếp chốt mốc hoa hồng và 2 mốc chăm khách cho đội sale
+- [Đặt tên skill theo tiền tố chuyên môn, đang ở bước nháp đổi tên](facts/quy-uoc-ten-skill-tien-to-chuyen-mon-nhap-doi-ten.md) - Sếp chốt quy cách; CHƯA áp dụng, đợi chốt xong chi tiết frontmatter và markdown
+- [Skill đúng vai trò: agent tự chọn skill, bước cuối chỉ gợi ý](facts/skill-dung-vai-tro-agent-chon-skill-buoc-cuoi-chi-goi-y.md) - Skill là kỹ năng chung, agent nào cũng dùng được; làm xong chỉ gợi ý bước sau, không tự chạy tiếp (29/12/2026)
+- [Sếp muốn skill chi tiết, chuyên nghiệp, không chỉ nhãn tìm kiếm](facts/sep-muon-skill-chi-tiet-chuyen-nghiep-khong-so-sai.md) - Frontmatter ngắn 3 dòng bị chê quá đơn giản; Sếp muốn bộ skill đầy đủ như content-creative (29/12/2026)
+- [Giữ nguyên 4 skill fk có rủi ro](facts/sep-giu-nguyen-4-skill-fk-co-rui-ro-chi-ghi-chu.md) - chỉ ghi chú rủi ro, không xóa (29/12/2026)
+- [Không sửa code Javis](facts/sep-chot-khong-sua-code-javis-chi-doi-noi-dung-cong-ty.md) - chỉ đổi skill, agent, team, phòng, quy trình của công ty
+- [Đầu ra md, chưa có MISA/CRM/website](facts/sep-chot-dau-ra-md-chua-co-misa-crm-website.md) - Business context: VN, VND, Output preference = md (29/12/2026)
+- [Nhắc việc đang treo](facts/sep-muon-nhac-viec-dang-treo.md) - nhắc việc đã chốt chưa áp, đồng bộ quyết định mọi nơi
+- [Đã đổi tên 267 skill theo tiền tố chuyên môn (29/12/2026)](facts/da-ap-ten-skill-moi-267-skill-29-12-2026.md) - Sếp duyệt áp tên mới ngay, mọi nơi phải dùng tên mới; còn treo frontmatter, nhóm finance-, seo-page, thư viện Python
+- [Thư mục shared/ có hai bản, sửa file nào phải sửa cả hai](facts/thu-muc-shared-hai-ban-sao-can-sua-ca-hai.md) - 10 file shared/ ở gốc vault và bản sao ở .claude/shared/
+- [Tên nhóm skill để tiếng Anh](facts/sep-chot-ten-nhom-skill-tieng-anh.md) - group tiếng Anh, name trùng thư mục
+- [Rà và nêu tên skill trước khi làm việc (29/12/2026)](facts/ra-soat-va-neu-ten-skill-truoc-khi-lam.md) - việc Sếp giao hay tự làm: nêu skill dùng, rồi làm; thiếu kiến thức thì đề xuất bổ sung
+- [Thời lượng video BĐS: tối thiểu 1:30, chuyển đổi tối đa 3:00, brand dài hơn](facts/video-bds-thoi-luong-toi-thieu-1-30-chuyen-doi-toi-da-3-phut.md) - Mọi video không dưới 1:30; chuyển đổi không quá 3:00; brand nên dài hơn chuyển đổi
+- [The Collection 688 (TC688) là dự án mẫu, chưa chạy thật](facts/tc688-the-collection-688-la-du-an-mau.md) - TC688 dùng để thử skill, không nhắc hạn việc như việc đang treo
+- [Bộ SEO dùng Python chung, không tạo môi trường riêng](facts/seo-dung-python-chung-khong-tao-moi-truong-rieng.md) - Sếp không muốn /seo setup tạo venv; bộ chạy đã sửa dùng Python 3.12 chung
+- [Brand BĐS có 2 loại: phim và hệ thống dẫn dắt social](facts/bds-brand-co-2-loai-phim-va-he-thong-social.md) - Brand gồm phim đứng riêng và chuỗi video dẫn dắt trên kênh social
+- [Skill kịch bản video BĐS do Content đảm nhiệm, tên content-kich-ban-video-bds](facts/skill-kich-ban-video-bds-do-content-dam-nhiem.md) - Đổi tên thành content-kich-ban-video-bds; Editor chỉ dựng, chưa gỡ skill khỏi Editor
+- [Sửa skill: thêm chứ không bỏ bớt](facts/sep-sua-skill-them-khong-bo-bot.md) - Khi chỉnh skill, giữ nguyên nội dung cũ, chỉ bỏ phần thật sự thừa
+- [Skill ads chỉ lo quảng cáo, data của Sales chỉ là tùy chọn](facts/skill-ads-chi-lo-quang-cao-data-sales-tuy-chon.md) - ads-meta không kiểm việc của Sales; có số gọi lead thì dùng, không có vẫn audit
+- [Giữ một skill kịch bản video BĐS, không tách theo dạng](facts/giu-mot-skill-kich-ban-video-bds-khong-tach-ba.md) - content-kich-ban-video-bds giữ gộp brand phim, brand social, chuyển đổi
+- [Brand phim BĐS: cảm xúc vừa đủ, khoảng 3 phút, dắt sang tuyến khác](facts/brand-phim-bds-cam-xuc-vua-du-de-dan-sang-tuyen-khac.md) - Phim brand không quá dài hay quá nặng, kết bằng câu mở sang tuyến khác
+- [Kịch bản video BĐS bắt buộc có caption và hashtag](facts/kich-ban-video-bds-bat-buoc-caption-hashtag.md) - Mọi kịch bản video dự án BĐS phải kèm caption và hashtag theo khung chốt ngày 29/12/2026
+- [Video BĐS cần đa dạng mood, lối kể, giọng và tách mục đích mua (ở / đầu tư)](facts/sep-muon-da-dang-mood-loi-ke-giong-va-muc-dich-mua-video-bds.md) - Sếp muốn một dự án làm ra được nhiều dạng video; thêm lớp mua ở và đầu tư
+- [Báo cáo ads ghi đủ tên, ID tkqc và BM](facts/bao-cao-ads-ghi-du-ten-id-tkqc-va-bm.md) - tên tkqc đúng nguyên văn, ID, tên và ID BM
+- [Kịch bản video: kể liền mạch, không hỏi dồn, không chia số, không lặp địa chỉ](facts/sep-muon-kich-ban-ke-lien-mach-khong-hoi-don-khong-chia-so-k.md) - Sếp bỏ lối hỏi dồn và đánh số 1-2-3 trong kịch bản; địa chỉ chỉ đọc khi là góc của bài
+- [Sếp muốn bảng mỗi trường một cột, kèm ghi chú từng cột](facts/sep-muon-bang-moi-truong-mot-cot-kem-ghi-chu.md) - Liệt kê dữ liệu thì dựng bảng, mỗi trường một cột, có Ghi chú và giải thích cột
+- [Nhắc lịch qua Google Calendar trên điện thoại](facts/nhac-lich-qua-google-calendar-tren-dien-thoai.md) - Sếp nhắn lịch thì Javis tạo sự kiện Google Calendar kèm nhắc, báo bằng ứng dụng Google Calendar trên điện thoại
+- [Tách MKT_Content và MKT_Media: Content làm nội dung, Media chuyên video và thiết kế](facts/team-mkt-content-va-mkt-media-tach-vai.md) - MKT_Content gồm Content, Digital, Editor, Designer; MKT_Media chuyên video và thiết kế (29/12/2026)
+- [Không tiết lộ dữ liệu mật ra ngoài](facts/khong-tiet-lo-du-lieu-mat-ra-ngoai.md) - core, chi phí, ngân sách, đối tác, sđt... chỉ cung cấp khi Sếp được tag và duyệt (30/12/2026)
+- [Zalo: SMA là tài khoản cá nhân Javis mượn, Bot JavisOS Vĩnh là Zalo Bot nền tảng](facts/zalo-sma-tai-khoan-ca-nhan-va-bot-oa-30-12-2026.md) - SMA (Zalo cá nhân, QR) đọc được mọi tin nhóm nhưng chập chờn; Bot JavisOS Vĩnh là Zalo Bot platform (như bot SGH), vào nhóm hợp lệ nhưng chỉ nhận tin khi bị tag/reply, CHƯA nối vào Javis
+- [Tech theo dõi bản cập nhật Javis lúc 8:30 hằng ngày, Sếp tự bấm Cập nhật](facts/sep-giao-tech-theo-doi-ban-cap-nhat-javis-8h30.md) - Tech kiểm bản mới 8:30 mỗi ngày, chỉ báo khi có bản mới; việc bấm Cập nhật luôn là của Sếp
+- [Sếp muốn được chào buổi sáng lúc 6h và khuyên đi ngủ lúc 23h qua Zalo](facts/sep-muon-linh-nhac-sang-6h-va-khuyen-ngu-23h.md) - Hai lịch nhắn riêng: 6:00 chào sáng, 23:00 khuyên ngủ nếu Sếp còn làm
+- [Làm việc chuyên sâu, không hời hợt](facts/lam-viec-chuyen-sau-khong-hoi-hot.md) - Quét hết bằng tool thật rồi mới kết luận; chuẩn chung ở du-an/chuan-lam-viec-chuyen-sau.md, đã gắn mọi agent core
+- [Composio nối 11 app](facts/composio-ket-noi-4-app.md) - 11 app active (30/12), Meta Ads đang dang dở; hỏi list từng toolkit, đừng đoán
+- [Composio đã nối 11 app active, Meta Ads dang dở](facts/composio-ket-noi-11-app-active-30-12-2026.md) - 11 app active (30/12/2026); muốn biết đủ phải hỏi list từng toolkit, không đoán
+- [Phải rà soát kỹ bằng tool trước khi báo Sếp là không có](facts/sep-day-ra-soat-ky-truoc-khi-bao-khong-co.md) - Linh từng khẳng định 3 lần là nhóm Zalo không có, trong khi Sếp đã nói là có. Sếp yêu cầu rà kỹ trước khi nhắn.
+- [Sếp phàn nàn SMA chào nhóm mới quá chậm (30/12/2026)](facts/sep-hoi-toc-do-chao-nhom-zalo-cham.md) - Sếp add SMA vào nhóm từ sớm nhưng lời chào chậm. Cần tìm nguyên nhân thật rồi báo.
+- [Cơ chế SMA trực nhóm Zalo do Sếp chốt (30/12/2026)](facts/zalo-sma-quyet-dinh-co-che-truc-nhom-30-12-2026.md) - Chưa ghép file thì hỏi Sếp qua tin riêng SMA; @all trả lời trong nhóm; Coming soon và GREEN SKYLINE loại khỏi loop; nhắc việc quá hạn
+- [LEADER_MKT_TATILAND và DESIGN_MEDIA_TATILAND không có trong danh sách nhóm Zalo](facts/zalo-hai-nhom-leader-design-khong-co-trong-danh-sach.md) - Hai nhóm SMA đang ở nhưng danh sách nhóm không trả về; phải đọc bằng threadId
+- [Nhắc việc phải tag người thật khi sắp tới hạn và khi quá hạn](facts/sep-yeu-cau-nhac-viec-dung-han-tag-nguoi-that.md) - Sếp phê bình Linh bỏ sót nhắc việc stt 422 (Lê Huyền) quá hạn 14:00 ngày 30/12/2026
+- [Sếp chọn Tailscale để mở Javis từ xa](facts/chon-tailscale-truy-cap-tu-xa.md) - Sếp chọn Tailscale thay link nhanh Cloudflare vì link đổi mỗi lần khởi động lại.
+- [Sếp muốn Javis nhắc mở chat mới khi cuộc trò chuyện dài](facts/sep-muon-chat-moi-tiet-kiem-token.md) - Chat dài tốn nhiều token, Sếp muốn Javis chủ động nhắc mở cuộc trò chuyện mới.
+- [Gói Javis Business hết hạn khoảng 30/01/2027, đã đặt nhắc gia hạn](facts/javis-business-het-han-2027.md) - Công ty nâng lên gói Javis Business; hết hạn khoảng 30/01/2027, nhắc gia hạn 23/01/2027 lúc 09:00.
+- [File theo dõi việc SGH riêng, không trộn với TATILAND](facts/sgh-file-theo-doi-rieng-khong-tron-tatiland.md) - Việc nhóm SGH Marketing inhouse chỉ ghi vào file SGH; việc các nhóm TATILAND chỉ ghi vào file TATILAND.
+- [Bị tag trong nhóm Zalo thì trả lời ngay](facts/zalo-bi-tag-tra-loi-ngay.md) - Khi ai tag tên Javis trong nhóm Zalo, Javis trả lời ngay, không chờ chu kỳ 2 phút.
+- [Quy tắc Zalo (bản chốt 30/12/2026)](facts/quy-tac-zalo.md) - trả lời ngay khi tag, mỗi nhóm một file, ghi và nhắc việc, báo cáo, duyệt trước
+- [Quy tắc Zalo (bản chốt cập nhật 30/12/2026)](facts/quy-tac-zalo-cap-nhat-30-12-2026.md) - Trả lời ngay khi tag, mỗi nhóm một file, tag cả người giao và người nhận, chỉ nhắc quá hạn tối đa 2 lần/ngày/người/việc, hạn mặc định 24h nếu không ghi.
+- [Máy đã cài Codex CLI 0.180.0 và Antigravity CLI 1.6.4](facts/codex-cli-va-agy-tren-may.md) - Node.js v26.15.1; đã cài @openai/codex 0.180.0 qua npm; có sẵn agy 1.6.4.
+- [Sếp ngừng làm The Collection 688 (30/12/2026)](facts/sep-dung-lam-the-collection-688.md) - không làm tiếp; thư mục dự án chưa được bảo xóa

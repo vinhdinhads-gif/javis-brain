@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1040" font-family="sans-serif" font-size="13" text-anchor="middle">
+<title>Quy trình môi giới bất động sản từ bước 1 đến 7</title>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8a94a6"/></marker></defs>
+<g stroke="#8a94a6" stroke-width="2" fill="none"><path d="M380 70V92" marker-end="url(#f)"/><path d="M380 152V172" marker-end="url(#f)"/><path d="M490 202H548" marker-end="url(#f)"/><path d="M380 232V260" marker-end="url(#f)"/><path d="M380 320V340M135 340H625"/><path d="M135 340V360" marker-end="url(#f)"/><path d="M380 340V360" marker-end="url(#f)"/><path d="M625 340V360" marker-end="url(#f)"/><path d="M135 448V468H625V448M380 448V490" marker-end="url(#f)"/><path d="M380 550V572" marker-end="url(#f)"/><path d="M380 622V642M135 642H625"/><path d="M135 642V662" marker-end="url(#f)"/><path d="M380 642V662" marker-end="url(#f)"/><path d="M625 642V662" marker-end="url(#f)"/><path d="M135 768V788H625V768M380 768V810" marker-end="url(#f)"/><path d="M380 882V904" marker-end="url(#f)"/><path d="M270 940H16V202H268" stroke-dasharray="6 5" marker-end="url(#f)"/></g>
+<g fill="#1f2a44"><rect x="220" y="10" width="320" height="60" rx="8"/><rect x="240" y="572" width="280" height="50" rx="8"/><rect x="220" y="810" width="320" height="72" rx="8"/></g>
+<g fill="#c2571a"><rect x="220" y="92" width="320" height="60" rx="8"/><rect x="520" y="360" width="210" height="88" rx="8"/><rect x="220" y="490" width="320" height="60" rx="8"/><rect x="30" y="662" width="210" height="106" rx="8"/></g>
+<g fill="#5b4ab3"><rect x="270" y="260" width="220" height="60" rx="8"/><rect x="30" y="360" width="210" height="88" rx="8"/><rect x="275" y="360" width="210" height="88" rx="8"/><rect x="520" y="662" width="210" height="106" rx="8"/></g>
+<rect x="275" y="662" width="210" height="106" rx="8" fill="#1d7a5f"/>
+<path d="M380 172L490 202L380 232L270 202Z" fill="#b8860b"/><rect x="550" y="180" width="180" height="44" rx="8" fill="#a33a3a"/><rect x="270" y="904" width="220" height="72" rx="8" fill="#b8860b"/>
+<g fill="#fff">
+<text x="380" y="35" font-weight="bold">1. Nhận dự án</text><text x="380" y="56">Sếp gặp CĐT, lấy đầu vào, họp triển khai</text>
+<text x="380" y="117" font-weight="bold">2. Đánh giá dự án</text><text x="380" y="138">Kinh doanh cùng Marketing</text>
+<text x="380" y="207" font-weight="bold">Dự án ổn?</text><text x="640" y="207">Chưa ổn: dừng</text>
+<text x="380" y="285" font-weight="bold">3. Chủ trương, IMC</text><text x="380" y="306">Sếp duyệt, đặt mục tiêu</text>
+<text x="135" y="386" font-weight="bold">4A. Media</text><text x="135" y="410">Tuyến bài, kịch bản</text><text x="135" y="430">Video, ấn phẩm</text>
+<text x="380" y="386" font-weight="bold">4B. Digital</text><text x="380" y="410">Đối thủ, thị trường</text><text x="380" y="430">Plan, ads, data CRM</text>
+<text x="625" y="386" font-weight="bold">4C. Kinh doanh</text><text x="625" y="410">Đào tạo dự án</text><text x="625" y="430">Kế hoạch bán, đội sale</text>
+<text x="380" y="515" font-weight="bold">5. Sale nhận data, chăm và chốt</text><text x="380" y="536">Gọi, tư vấn, mời event, ký hợp đồng</text>
+<text x="380" y="602" font-weight="bold">6. Sau hợp đồng</text>
+<text x="135" y="690" font-weight="bold">6A. Theo thanh toán</text><text x="135" y="716">Khách đóng cho CĐT</text><text x="135" y="736">Mình nhắc lịch,</text><text x="135" y="756">hỗ trợ hồ sơ, vay</text>
+<text x="380" y="690" font-weight="bold">6B. Hoa hồng</text><text x="380" y="716">Đối soát với CĐT</text><text x="380" y="736">Thu từ CĐT</text><text x="380" y="756">Chia cho sale</text>
+<text x="625" y="690" font-weight="bold">6C. Chăm sau bán</text><text x="625" y="716">Cập nhật tiến độ</text><text x="625" y="736">Xử lý khiếu nại</text><text x="625" y="756">Xin giới thiệu khách</text>
+<text x="380" y="836" font-weight="bold">7. Tổng kết đợt bán</text><text x="380" y="856">Chi phí mỗi khách, mỗi giao dịch</text><text x="380" y="874">Được gì, hỏng gì, sửa gì</text>
+<text x="380" y="934" font-weight="bold">Sếp quyết định</text><text x="380" y="956">Chạy tiếp, đổi hướng, dừng</text>
+</g>
+<g fill="#8a94a6"><text x="402" y="251">Ổn</text><text x="140" y="930">Chạy đợt tiếp: về bước 2</text><text x="380" y="1008">Xuyên suốt bước 4-5: report cuối tuần, review slide đầu tuần,</text><text x="380" y="1028">feedback của sale quay lại Media và Digital</text></g>
+</svg>

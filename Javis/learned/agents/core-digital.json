@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "core-digital"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1798461895.5746539,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "when: lập kế hoạch quảng cáo BĐS/chiến dịch VN có timeline trải tháng 1-2 | do: kiểm mốc Tết Nguyên đán và thiết kế ngân sách dồn trước Tết, hạ tuần Tết, bùng nổ sau Tết thay vì chạy đều | evidence: dự án Casamia Q1/2027 có Tết Đinh Mùi ~06/02/2027 rơi giữa chiến dịch, buộc chia lại ramp lead T4-T6"
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-28T12:51:07Z",
+ "version": 1
+}

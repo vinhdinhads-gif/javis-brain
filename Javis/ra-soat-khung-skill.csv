@@ -1,0 +1,356 @@
+﻿skill,loai,frontmatter_thieu,markdown,muc_thieu,ky_tu
+ab-testing,Sản xuất đầu ra,group,Đủ,Khi nào dùng,12478
+sales-account-context,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Đầu ra",9118
+sales-account-plan,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",9616
+sales-account-research,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,9093
+sales-account-tiering,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8924
+content-creative,Sản xuất đầu ra,group,Đủ,Khi nào dùng,25810
+ads-manager,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",8754
+ads,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,29435
+ads-amazon,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1519
+ads-apple,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1457
+ads-attribution,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra",1244
+ads-audit,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",5455
+ads-budget,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1120
+ads-competitor,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1183
+ads-create,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1811
+ads-creative,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1189
+ads-dna,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1174
+ads-generate,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1391
+ads-google,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",3213
+ads-landing,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",2386
+ads-launch,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1139
+ads-linkedin,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1378
+ads-math,Lập kế hoạch,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",1486
+ads-meta,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",2825
+ads-microsoft,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",2048
+ads-monitor,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1320
+ads-optimize,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",2638
+ads-photoshoot,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1258
+ads-pinterest,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1560
+ads-plan,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1719
+ads-reddit,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1345
+ads-report,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Kiểm trước khi giao",1539
+ads-research,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1320
+ads-server-side-tracking,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",953
+ads-setup,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Quy trình, Đầu ra, Kiểm trước khi giao",2013
+ads-snapchat,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1386
+ads-test,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1050
+ads-tiktok,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1468
+ads-validate,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra",1678
+ads-x,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1262
+ads-youtube,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1330
+dev-agent-self-evaluation,"Hướng dẫn, tra cứu và khác",,Thiếu nhẹ,"Đầu vào, Quy trình, Kiểm trước khi giao",3325
+seo-ai,Sản xuất đầu ra,group,Đủ,Khi nào dùng,35715
+analytics,"Rà soát, phân tích",group,Đủ,Khi nào dùng,13550
+finance-ap-processor,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,13826
+design-architecture-diagram,"Hướng dẫn, tra cứu và khác",,Đủ,"Khi nào dùng, Kiểm trước khi giao",5672
+content-article-writing,Sản xuất đầu ra,,Đủ,"Đầu vào, Đầu ra",3176
+aso,"Rà soát, phân tích",group,Đủ,,15351
+attribution,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Đầu vào",22200
+design-banner,Sản xuất đầu ra,group,Đủ,Kiểm trước khi giao,6412
+design-baoyu-infographic,"Hướng dẫn, tra cứu và khác",,Đủ,,10201
+brainstorming,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu ra",13345
+brand,"Hướng dẫn, tra cứu và khác",group,Đủ,Quy tắc,3603
+design-brand-discovery,"Hướng dẫn, tra cứu và khác",,Đủ,"Đầu vào, Đầu ra",7794
+design-brand-guidelines,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Kiểm trước khi giao",1915
+design-brand-review,"Rà soát, phân tích",group,Đủ,,12483
+design-brand-style,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",4221
+design-brand-voice,Sản xuất đầu ra,,Đủ,"Đầu vào, Kiểm trước khi giao",3898
+dev-build-agent,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",5627
+dev-build-connector,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",8133
+data-business-pulse,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",11058
+sales-call-list,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Quy tắc",4463
+sales-call-prep,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",10795
+sales-call-summary,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu vào",11103
+plan-campaign,Sản xuất đầu ra,group,Đủ,,13717
+design-canva-creator,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",18670
+design-canvas,Sản xuất đầu ra,group,Đủ,Khi nào dùng,11567
+finance-cash-flow-snapshot,Sản xuất đầu ra,group,Đủ,Khi nào dùng,11784
+ads-chay-chuyen-doi-du-an-bds,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",852
+sales-churn-prevention,Sản xuất đầu ra,group,Đủ,Đầu ra,18635
+dev-claude-api,"Hướng dẫn, tra cứu và khác",group,Đủ,,103964
+design-claude,Sản xuất đầu ra,,Đủ,,24881
+finance-close-month,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Quy tắc",5903
+sales-close-plan,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9832
+co-marketing,Lập kế hoạch,group,Đủ,Quy tắc,11510
+cold-email,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Quy trình, Đầu ra",11549
+content-community-marketing,Sản xuất đầu ra,group,Đủ,Khi nào dùng,9021
+research-competitive-brief,Sản xuất đầu ra,group,Đủ,,12729
+research-competitive-intelligence,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",9689
+research-competitor-profiling,"Rà soát, phân tích",group,Đủ,Khi nào dùng,16619
+competitors,Sản xuất đầu ra,group,Đủ,Khi nào dùng,11101
+content-creation,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Quy trình",8389
+content-engine,"Hướng dẫn, tra cứu và khác",,Đủ,Đầu vào,4620
+data-content-strategy,"Rà soát, phân tích",group,Đủ,Khi nào dùng,7769
+content-strategy,Sản xuất đầu ra,group,Đủ,Khi nào dùng,18478
+legal-contract-review,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra",10928
+data-conversion-tracking,"Rà soát, phân tích",group,Đủ,Khi nào dùng,29928
+content-copy-editing,"Rà soát, phân tích",group,Đủ,,17479
+copywriting,Sản xuất đầu ra,group,Đủ,Khi nào dùng,14477
+sales-create-an-asset,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu ra",9881
+sales-crm-autopilot,Sản xuất đầu ra,group,Đủ,Khi nào dùng,14162
+sales-crm-hygiene-check,"Rà soát, phân tích",group,Đủ,Khi nào dùng,8950
+cro,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Quy tắc",6393
+crosspost,"Hướng dẫn, tra cứu và khác",,Đủ,Đầu vào,4593
+sales-customer-health,"Rà soát, phân tích",group,Đủ,Khi nào dùng,9763
+customer-research,"Rà soát, phân tích",group,Đủ,Khi nào dùng,14043
+research-customer-voice,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8629
+data-daily-briefing,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",8641
+research-data-scraper-agent,Sản xuất đầu ra,,Đủ,,25487
+sales-deal-advance-gap,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9321
+sales-deal-review,"Rà soát, phân tích",group,Đủ,Khi nào dùng,9376
+sales-deal-signals,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9257
+sales-deal-slip-scenario,Lập kế hoạch,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8857
+deep-research,Lập kế hoạch,,Đủ,,6293
+dev-deploy-cloudflare,Sản xuất đầu ra,,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",4075
+design,Vận hành công cụ,group,Đủ,Kiểm trước khi giao,13350
+design-md,Vận hành công cụ,,Thiếu nhẹ,"Đầu vào, Đầu ra, Kiểm trước khi giao",8303
+design-system,Vận hành công cụ,group,Đủ,Quy tắc,6996
+dev-diagnosing-superpowers,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",6494
+seo-directory-submissions,"Rà soát, phân tích",group,Đủ,Khi nào dùng,25908
+dev-discord-access,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",4583
+dev-discord-configure,"Rà soát, phân tích",,Thiếu nhiều,"Khi nào dùng, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",4514
+dev-dispatching-parallel-agents,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,Quy trình,5890
+ops-document-to-action-items,"Hướng dẫn, tra cứu và khác",,Đủ,"Đầu vào, Đầu ra",3821
+docx,Vận hành công cụ,,Đủ,Đầu ra,10288
+dogfood,"Hướng dẫn, tra cứu và khác",,Thiếu nhẹ,"Khi nào dùng, Quy tắc, Kiểm trước khi giao",6266
+ops-don-dung-luong-o-c,Sản xuất đầu ra,,Thiếu nhiều,"Đầu vào, Quy trình, Quy tắc, Đầu ra",1280
+content-draft,Sản xuất đầu ra,group,Thiếu nhẹ,"Quy trình, Quy tắc, Kiểm trước khi giao",4193
+sales-draft-outreach,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",11078
+content-email-sequence,Sản xuất đầu ra,group,Đủ,"Quy tắc, Kiểm trước khi giao",10180
+emails,Sản xuất đầu ra,group,Thiếu nhẹ,Quy trình,10776
+end-of-day,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",10684
+events,Lập kế hoạch,group,Đủ,Khi nào dùng,11087
+research-exa-search,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",4671
+dev-executing-plans,Lập kế hoạch,group,Đủ,Đầu ra,17783
+sales-expansion-whitespace,Sản xuất đầu ra,group,Đủ,Khi nào dùng,9409
+design-fal-ai-media,Sản xuất đầu ra,,Thiếu nhẹ,"Quy tắc, Đầu ra, Kiểm trước khi giao",7735
+figma,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Quy trình, Đầu ra, Kiểm trước khi giao",5823
+dev-finishing-a-development-branch,Vận hành công cụ,group,Đủ,"Khi nào dùng, Đầu vào",7569
+video-fk-action-choreography,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Đầu vào",7936
+video-fk-add-material,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",5664
+video-fk-brand-logo,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,6918
+video-fk-camera-guide,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Đầu vào",17759
+video-fk-change-model,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Quy tắc, Đầu ra",11812
+video-fk-change-provider,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Quy tắc, Đầu ra",6113
+video-fk-character-bible,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",7255
+video-fk-cinematic-transitions,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Đầu ra, Kiểm trước khi giao",7530
+video-fk-concat,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,6256
+video-fk-concat-fit-narrator,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,14933
+video-fk-create-project,Vận hành công cụ,"name, description, group",Đủ,Kiểm trước khi giao,27950
+video-fk-creative-mix,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Kiểm trước khi giao",9002
+video-fk-dashboard,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Khi nào dùng, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",717
+video-fk-doctor,Điều phối,"name, description, group",Đủ,,26449
+video-fk-fix-uuids,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Quy tắc",1360
+video-fk-gen-chain-videos,Vận hành công cụ,"name, description, group",Đủ,,7502
+video-fk-gen-images,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,5926
+video-fk-gen-music,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,7852
+video-fk-gen-narrator,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,11803
+video-fk-gen-refs,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Đầu ra",5837
+video-fk-gen-text-overlays,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,5152
+video-fk-gen-tts-template,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,6030
+video-fk-gen-videos,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,4430
+video-fk-import-voice,Vận hành công cụ,"name, description, group",Đủ,,3839
+video-fk-insert-scene,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,2944
+video-fk-monitor,Vận hành công cụ,"name, description, group",Đủ,"Quy tắc, Kiểm trước khi giao",12828
+video-fk-pipeline,Điều phối,"name, description, group",Đủ,Kiểm trước khi giao,16056
+video-fk-provider,Điều phối,"name, description, group",Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Đầu ra",7202
+video-fk-refresh-urls,Vận hành công cụ,"name, description, group",Đủ,"Quy tắc, Đầu ra",5257
+video-fk-research,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Đầu ra",5287
+video-fk-review-board,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",2643
+video-fk-review-video,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Quy tắc",11279
+video-fk-scriptwriter,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,40892
+video-fk-sound-design,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Đầu vào, Quy trình, Đầu ra, Kiểm trước khi giao",5542
+video-fk-status,Vận hành công cụ,"name, description, group",Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",2707
+video-fk-switch-project,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Quy tắc, Đầu ra",2958
+video-fk-thumbnail,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Kiểm trước khi giao",6217
+video-fk-thumbnail-guide,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Quy trình, Kiểm trước khi giao",4157
+video-fk-upload-image,Vận hành công cụ,"name, description, group",Thiếu nhẹ,"Khi nào dùng, Quy tắc, Đầu ra",3839
+video-fk-youtube-seo,Vận hành công cụ,"name, description, group",Đủ,"Khi nào dùng, Kiểm trước khi giao",11886
+video-fk-youtube-upload,Vận hành công cụ,"name, description, group",Đủ,Khi nào dùng,6556
+forecast,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9352
+plan-free-tools,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu ra",6689
+dev-frontend-design,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",9076
+design-frontend-2,Sản xuất đầu ra,,Thiếu nhiều,"Khi nào dùng, Đầu vào, Đầu ra, Kiểm trước khi giao",9653
+design-gif-search,Vận hành công cụ,,Thiếu nhẹ,"Quy trình, Quy tắc, Kiểm trước khi giao",2667
+sales-grant-rfp-writer,Sản xuất đầu ra,group,Đủ,Kiểm trước khi giao,12410
+sales-grow-pipeline,Sản xuất đầu ra,group,Đủ,Khi nào dùng,7905
+sales-growth-pulse,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Quy tắc, Kiểm trước khi giao",8833
+sales-handle-objection,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",9052
+hr-hiring-screener,"Rà soát, phân tích",group,Đủ,Khi nào dùng,9200
+html-to-webcake,Sản xuất đầu ra,,Thiếu nhẹ,"Đầu vào, Quy tắc, Đầu ra",10866
+humanizer,"Rà soát, phân tích",group,Đủ,Khi nào dùng,31878
+content-humanizer-2,"Hướng dẫn, tra cứu và khác",,Đủ,,34213
+hyperframes,"Hướng dẫn, tra cứu và khác",group,Đủ,"Đầu ra, Kiểm trước khi giao",6836
+video-hyperframes-cli,"Rà soát, phân tích",group,Đủ,"Đầu ra, Kiểm trước khi giao",6863
+video-hyperframes-registry,Sản xuất đầu ra,group,Thiếu nhẹ,"Quy trình, Đầu ra, Kiểm trước khi giao",3886
+image,Sản xuất đầu ra,group,Đủ,,15081
+dev-imessage-access,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",4971
+dev-imessage-configure,"Rà soát, phân tích",,Thiếu nhiều,"Khi nào dùng, Quy trình, Đầu ra, Kiểm trước khi giao",3777
+ops-inbox-manager,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",9820
+ops-inbox-sweep,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",11522
+content-influencer-marketing,Sản xuất đầu ra,group,Đủ,Khi nào dùng,19142
+ingest-source,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",2700
+internal-comms,Sản xuất đầu ra,group,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",1100
+ops-inventory-planner,Lập kế hoạch,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8867
+finance-invoice-chase,Sản xuất đầu ra,group,Đủ,Khi nào dùng,11133
+javis-builder,Sản xuất đầu ra,,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",14573
+hr-job-post-builder,Sản xuất đầu ra,group,Đủ,"Đầu vào, Quy tắc",9804
+finance-ke-toan-misa,"Rà soát, phân tích",,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra",1828
+content-kich-ban-video-bds,Sản xuất đầu ra,,Thiếu nhẹ,"Đầu vào, Đầu ra, Kiểm trước khi giao",1496
+plan-lap-media-du-an-bds,Lập kế hoạch,,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",1343
+launch,Lập kế hoạch,group,Đủ,"Khi nào dùng, Đầu ra",14963
+sales-lead-finder,Sản xuất đầu ra,group,Đủ,Khi nào dùng,7885
+lead-magnets,Sản xuất đầu ra,group,Đủ,Khi nào dùng,10441
+sales-lead-triage,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra",7058
+sales-lead-triage-2,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",10072
+video-lemo-opuscar,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",2305
+seo-link-building,Sản xuất đầu ra,group,Đủ,Khi nào dùng,12833
+lint-wiki,"Rà soát, phân tích",,Thiếu nhiều,"Đầu vào, Quy trình, Quy tắc, Đầu ra",1419
+sales-log-activity,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",9628
+video-manim,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",11438
+market-research,"Hướng dẫn, tra cứu và khác",,Đủ,"Đầu vào, Kiểm trước khi giao",2970
+plan-marketing-campaign,Lập kế hoạch,,Đủ,"Đầu vào, Quy tắc",5493
+plan-marketing-council,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,11489
+plan-marketing-ideas,Lập kế hoạch,group,Đủ,"Khi nào dùng, Quy tắc",5153
+plan-marketing-loops,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Đầu ra",8989
+data-marketing-monday,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,9071
+plan-marketing,Lập kế hoạch,group,Đủ,,24068
+plan-marketing-psychology,"Hướng dẫn, tra cứu và khác",group,Đủ,,21158
+dev-mcp-builder,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Quy tắc",10736
+video-media-use,Sản xuất đầu ra,group,Đủ,Đầu ra,4766
+ops-meeting-action-items,"Hướng dẫn, tra cứu và khác",,Đủ,"Đầu vào, Đầu ra",3697
+data-monday-brief,Sản xuất đầu ra,group,Đủ,Khi nào dùng,7836
+finance-month-end-prep,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,17984
+dev-node-inspect-debugger,Vận hành công cụ,,Đủ,"Đầu vào, Đầu ra",10805
+notes,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",2979
+offers,Sản xuất đầu ra,group,Đủ,"Quy tắc, Đầu ra",8888
+onboarding,"Hướng dẫn, tra cứu và khác",group,Đủ,,10830
+sales-outreach-composer,Sản xuất đầu ra,group,Đủ,Khi nào dùng,9461
+ads-paid,Điều phối,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",11789
+finance-pay-the-bills,"Rà soát, phân tích",group,Đủ,Khi nào dùng,7817
+finance-payroll-prep,"Hướng dẫn, tra cứu và khác",group,Đủ,,15245
+paywalls,Sản xuất đầu ra,group,Đủ,Đầu ra,5353
+pdf,Vận hành công cụ,,Đủ,Đầu ra,12337
+data-performance-report,"Rà soát, phân tích",group,Đủ,Kiểm trước khi giao,18761
+pipeline-review,"Rà soát, phân tích",group,Đủ,Khi nào dùng,8845
+finance-plan-payroll,Sản xuất đầu ra,group,Đủ,Khi nào dùng,7614
+playground,Sản xuất đầu ra,,Đủ,Kiểm trước khi giao,4120
+design-popular-web-designs,Sản xuất đầu ra,,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",9439
+popups,Sản xuất đầu ra,group,Thiếu nhẹ,Quy trình,11182
+powerpoint,Vận hành công cụ,,Đủ,,10681
+pricing,Lập kế hoạch,group,Đủ,,12460
+plan-product-marketing,Sản xuất đầu ra,group,Đủ,Quy tắc,13080
+seo-programmatic-pages,Sản xuất đầu ra,group,Đủ,Khi nào dùng,6984
+ops-project-artifact,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Kiểm trước khi giao",20550
+sales-proposal-builder,Sản xuất đầu ra,group,Đủ,,14245
+prospecting,Sản xuất đầu ra,group,Đủ,Khi nào dùng,19151
+public-relations,Lập kế hoạch,group,Đủ,Quy tắc,8755
+dev-python-debugpy,Vận hành công cụ,,Đủ,Đầu ra,13270
+query-wiki,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",2334
+reactivate,Sản xuất đầu ra,group,Đủ,Khi nào dùng,10372
+receipts,"Hướng dẫn, tra cứu và khác",,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",17451
+dev-receiving-code-review,"Rà soát, phân tích",group,Đủ,Đầu vào,5881
+referrals,"Rà soát, phân tích",group,Đủ,Đầu ra,9743
+data-regex-vs-llm-structured-text,"Hướng dẫn, tra cứu và khác",,Đủ,"Đầu vào, Đầu ra",6901
+video-remotion-best-practices,Điều phối,group,Thiếu nhiều,"Khi nào dùng, Quy trình, Đầu ra, Kiểm trước khi giao",4390
+video-remotion-captions,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1028
+video-remotion-create,Vận hành công cụ,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",2623
+video-remotion-docs,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Đầu ra, Kiểm trước khi giao",1252
+video-remotion-interactivity,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",13555
+video-remotion-license,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",361
+video-remotion-maps,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",939
+video-remotion-markup,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Quy trình, Đầu ra",13503
+video-remotion-multimedia,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",613
+video-remotion-render,Vận hành công cụ,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",993
+video-remotion-saas,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Kiểm trước khi giao",968
+video-remotion-studio,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1526
+video-remotion-to-hyperframes,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Quy trình, Đầu ra",4673
+video-remotion-upgrade,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1847
+sales-renewal-radar,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9358
+sales-rep-context,"Hướng dẫn, tra cứu và khác",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8340
+data-report-builder,Sản xuất đầu ra,group,Đủ,Khi nào dùng,9249
+data-report-pack,Sản xuất đầu ra,group,Đủ,Khi nào dùng,5497
+restock,Sản xuất đầu ra,group,Đủ,Khi nào dùng,7217
+sales-review-reputation,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Quy tắc",9582
+revops,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,15861
+sales-route-lead,Điều phối,group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",9829
+sales-enablement,Sản xuất đầu ra,group,Đủ,,19873
+sales-schedule-meeting,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",11285
+schema,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Quy trình",6534
+research-scientific-thinking-literature-review,"Rà soát, phân tích",,Đủ,Đầu vào,5445
+research-scientific-thinking-scholar-evaluation,"Hướng dẫn, tra cứu và khác",,Đủ,Kiểm trước khi giao,5146
+research-scrapling-official,"Hướng dẫn, tra cứu và khác",group,Thiếu nhiều,"Khi nào dùng, Quy trình, Đầu ra, Kiểm trước khi giao",26876
+security-audit,"Rà soát, phân tích",,Đủ,"Đầu ra, Kiểm trước khi giao",22939
+seo,"Rà soát, phân tích",,Đủ,Đầu vào,4566
+seo-tong-quat-2,Điều phối,group,Đủ,Quy tắc,19486
+seo-agentic,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",11186
+seo-ai-visibility,"Rà soát, phân tích",group,Đủ,Khi nào dùng,10005
+seo-audit,"Rà soát, phân tích",group,Đủ,,17283
+seo-audit-2,"Rà soát, phân tích",group,Đủ,Quy tắc,9006
+seo-audit-3,Điều phối,group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",10731
+seo-backlinks,"Rà soát, phân tích",group,Đủ,Khi nào dùng,15819
+seo-cluster,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu vào",13622
+seo-competitor-pages,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Quy trình, Quy tắc",7487
+seo-content,"Rà soát, phân tích",group,Đủ,Khi nào dùng,12881
+seo-content-brief,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Kiểm trước khi giao",10330
+seo-drift,"Rà soát, phân tích",group,Đủ,Đầu vào,7642
+seo-ecommerce,"Rà soát, phân tích",group,Đủ,Khi nào dùng,15341
+seo-flow,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Quy tắc, Đầu ra, Kiểm trước khi giao",5512
+seo-geo,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",22053
+seo-google,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,17285
+seo-hreflang,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Đầu vào",13681
+seo-images,"Rà soát, phân tích",group,Đủ,Khi nào dùng,16851
+seo-local,"Rà soát, phân tích",group,Đủ,Khi nào dùng,17901
+seo-maps,"Rà soát, phân tích",group,Đủ,Khi nào dùng,12050
+seo-page,"Rà soát, phân tích",group,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy trình, Quy tắc",4553
+seo-plan,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",4275
+seo-programmatic,"Rà soát, phân tích",group,Đủ,Khi nào dùng,9539
+seo-schema,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu vào",7155
+seo-sitemap,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Quy tắc",6089
+seo-sxo,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Đầu vào",10257
+seo-technical,"Rà soát, phân tích",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Kiểm trước khi giao",18901
+data-session-report,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Đầu vào, Quy tắc, Kiểm trước khi giao",3464
+setup,"Rà soát, phân tích",group,Đủ,"Đầu ra, Kiểm trước khi giao",15367
+signup,Sản xuất đầu ra,group,Đủ,Khi nào dùng,10085
+seo-site-architecture,Lập kế hoạch,group,Đủ,,13026
+dev-skill-creator,Sản xuất đầu ra,group,Đủ,,32626
+slides,Sản xuất đầu ra,group,Thiếu nhiều,"Đầu vào, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",1455
+slideshow,Sản xuất đầu ra,group,Thiếu nhẹ,"Quy trình, Đầu ra, Kiểm trước khi giao",4604
+sales-smb-onboard,"Hướng dẫn, tra cứu và khác",group,Đủ,"Quy tắc, Đầu ra",10077
+sales-smb-router,"Hướng dẫn, tra cứu và khác",group,Đủ,,14263
+sms,Sản xuất đầu ra,group,Đủ,Khi nào dùng,17488
+social,Sản xuất đầu ra,group,Đủ,,17158
+content-social-engine,Sản xuất đầu ra,group,Đủ,Khi nào dùng,12281
+songsee,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",2237
+dev-requesting-code-review,"Rà soát, phân tích",group,Thiếu nhẹ,"Đầu vào, Đầu ra, Kiểm trước khi giao",2812
+dev-systematic-debugging,"Hướng dẫn, tra cứu và khác",group,Đủ,"Đầu vào, Kiểm trước khi giao",9366
+dev-test-driven-development,"Hướng dẫn, tra cứu và khác",group,Đủ,Đầu ra,9425
+sales-speed-to-lead,Sản xuất đầu ra,group,Đủ,Khi nào dùng,12610
+sales-stakeholder-map,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,9850
+dev-subagent-driven-development,Lập kế hoạch,group,Đủ,,19250
+finance-tax-prep,Sản xuất đầu ra,group,Đủ,Khi nào dùng,6877
+finance-tax-season-organizer,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,13610
+sales-team-pipeline,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9083
+dev-telegram-access,"Hướng dẫn, tra cứu và khác",,Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",4675
+dev-telegram-configure,"Rà soát, phân tích",,Thiếu nhiều,"Khi nào dùng, Quy trình, Quy tắc, Đầu ra, Kiểm trước khi giao",4470
+design-theme-factory,Sản xuất đầu ra,group,Thiếu nhiều,"Khi nào dùng, Quy tắc, Đầu ra, Kiểm trước khi giao",2781
+sales-ticket-deflector,"Hướng dẫn, tra cứu và khác",group,Đủ,Khi nào dùng,16624
+design-ui-styling,Vận hành công cụ,group,Đủ,Đầu ra,10314
+design-ui-ux-pro-max,Vận hành công cụ,group,Đủ,,15383
+sales-update-opportunity,Sản xuất đầu ra,group,Đủ,"Khi nào dùng, Đầu ra",9283
+dev-using-git-worktrees,Vận hành công cụ,group,Đủ,Khi nào dùng,6559
+dev-using-superpowers,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Đầu vào, Đầu ra",2980
+dev-verification-before-completion,Sản xuất đầu ra,group,Thiếu nhẹ,"Quy trình, Đầu ra",3314
+video,Vận hành công cụ,group,Đủ,,16337
+video-use,Sản xuất đầu ra,group,Đủ,Khi nào dùng,25412
+design-web-artifacts-builder,Sản xuất đầu ra,group,Thiếu nhẹ,"Khi nào dùng, Quy tắc, Kiểm trước khi giao",2696
+dev-webapp-testing,"Hướng dẫn, tra cứu và khác",group,Thiếu nhẹ,"Khi nào dùng, Đầu ra, Kiểm trước khi giao",3575
+sales-weekly-wrap,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",9019
+sales-win-loss-review,"Rà soát, phân tích",group,Đủ,"Khi nào dùng, Kiểm trước khi giao",8660
+dev-writing-plans,Lập kế hoạch,group,Đủ,"Khi nào dùng, Đầu ra",10191
+dev-writing-skills,Sản xuất đầu ra,group,Đủ,,16558
+content-x-api,"Hướng dẫn, tra cứu và khác",,Thiếu nhẹ,"Quy tắc, Đầu ra, Kiểm trước khi giao",7672
+xlsx,Vận hành công cụ,,Đủ,Đầu ra,9574
+content-youtube,"Hướng dẫn, tra cứu và khác",,Đủ,"Quy tắc, Kiểm trước khi giao",3489
