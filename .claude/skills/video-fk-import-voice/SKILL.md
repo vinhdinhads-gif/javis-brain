@@ -17,7 +17,7 @@ Register an existing WAV file as a reusable voice template for narration. Auto-t
 ## Prerequisites
 
 - GLA server running: `curl http://127.0.0.1:8100/health`
-- `faster-whisper` is already installed in `C:\Users\Admin\Desktop\EDIT VIDEO\_tools\whisper\venv` (do not install another copy)
+- `faster-whisper` is already installed in `C:\DuLieu\90_Cong-Cu\Whisper\venv` (do not install another copy)
 - WAV file placed in `output/_shared/tts_templates/`
 
 ## Workflow
@@ -38,9 +38,9 @@ The user should have already placed their WAV file here. File should be:
 Use `large-v3` model for accurate transcription.
 
 ```bash
-"/c/Users/Admin/Desktop/EDIT VIDEO/_tools/whisper/venv/Scripts/python.exe" -c "
+"/c/DuLieu/90_Cong-Cu/Whisper/venv/Scripts/python.exe" -c "
 from faster_whisper import WhisperModel
-model = WhisperModel('large-v3-turbo', download_root=r'C:\Users\Admin\Desktop\EDIT VIDEO\_tools\whisper\models', device='cpu')
+model = WhisperModel('large-v3-turbo', download_root=r'C:\DuLieu\90_Cong-Cu\Whisper\models', device='cpu')
 segments, info = model.transcribe('<WAV_PATH>', beam_size=5)
 print(f'Language: {info.language} ({info.language_probability:.0%})')
 for seg in segments:

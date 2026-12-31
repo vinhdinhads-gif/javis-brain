@@ -101,7 +101,13 @@
 - [Gói Javis Business hết hạn khoảng 30/01/2027, đã đặt nhắc gia hạn](facts/javis-business-het-han-2027.md) - Công ty nâng lên gói Javis Business; hết hạn khoảng 30/01/2027, nhắc gia hạn 23/01/2027 lúc 09:00.
 - [File theo dõi việc SGH riêng, không trộn với TATILAND](facts/sgh-file-theo-doi-rieng-khong-tron-tatiland.md) - Việc nhóm SGH Marketing inhouse chỉ ghi vào file SGH; việc các nhóm TATILAND chỉ ghi vào file TATILAND.
 - [Bị tag trong nhóm Zalo thì trả lời ngay](facts/zalo-bi-tag-tra-loi-ngay.md) - Khi ai tag tên Javis trong nhóm Zalo, Javis trả lời ngay, không chờ chu kỳ 2 phút.
-- [Quy tắc Zalo (bản chốt 30/12/2026)](facts/quy-tac-zalo.md) - trả lời ngay khi tag, mỗi nhóm một file, ghi và nhắc việc, báo cáo, duyệt trước
-- [Quy tắc Zalo (bản chốt cập nhật 30/12/2026)](facts/quy-tac-zalo-cap-nhat-30-12-2026.md) - Trả lời ngay khi tag, mỗi nhóm một file, tag cả người giao và người nhận, chỉ nhắc quá hạn tối đa 2 lần/ngày/người/việc, hạn mặc định 24h nếu không ghi.
+- [Quy tắc Zalo (bản duy nhất)](facts/quy-tac-zalo.md) - trả lời ngay khi tag, mỗi nhóm một file, ghi và nhắc việc, báo cáo, duyệt trước
 - [Máy đã cài Codex CLI 0.180.0 và Antigravity CLI 1.6.4](facts/codex-cli-va-agy-tren-may.md) - Node.js v26.15.1; đã cài @openai/codex 0.180.0 qua npm; có sẵn agy 1.6.4.
 - [Sếp ngừng làm The Collection 688 (30/12/2026)](facts/sep-dung-lam-the-collection-688.md) - không làm tiếp; thư mục dự án chưa được bảo xóa
+
+- [Loop Zalo có thể tự tạm dừng dù ghi đang bật](facts/zalo-loop-tu-tam-dung.md) - kiểm loop-state.json trước khi nói đang trực
+- [Trả lời Zalo không ghi chữ Checklist và số thứ tự](facts/zalo-tra-loi-khong-ghi-checklist-stt.md) - Khi trả lời tin Zalo, không nhắc chữ "Checklist" hay số thứ tự (stt) của việc.
+- [Đặt lịch nhắc chỉ khi có người nhờ nhắc](facts/dat-lich-nhac-chi-khi-nguoi-nho-nhac.md) - Chỉ tạo lịch nhắc khi có người nhờ nhắc lịch; không nói giờ thì lấy 09:00.
+- [Tin Zalo gửi đi phải cách dòng, nhấn ý quan trọng](facts/zalo-tin-gui-cach-dong-nhan-y.md) - Sếp muốn tin Zalo dễ nhìn: chia dòng, nhấn đậm ý cần chú ý (31/12/2026)
+- [Loop Trực nhóm Zalo: tắt báo cáo từng vòng, giữ chu kỳ 5 phút](facts/zalo-loop-tat-bao-cao-tung-vong-31-12-2026.md) - notify: false nên loop lỗi hay tự dừng cũng không báo Sếp; phải tự kiểm trạng thái
+- [Composio: Meta Ads đã nối và đọc được (31/12/2026)](facts/composio-meta-ads-google-sheets-da-noi-31-12-2026.md) - Meta Ads hết dang dở, cùng Google Sheets đã gọi thử đọc dữ liệu thành công

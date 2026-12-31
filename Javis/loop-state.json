@@ -1,11 +1,11 @@
 {
-  "truc-nhom-zalo-coming-soon-tra-loi-khi-tag-sma": {
-    "last_run": 1798638953.0078144,
-    "last_summary": "Lỗi: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 73h12m46s.",
+  "truc-moi-nhom-zalo-tra-loi-khi-tag-sma": {
+    "last_run": 1798711376.1015341,
+    "last_summary": "Lỗi: Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (UNAVAILABLE) | You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Min",
     "last_status": "lỗi",
-    "runs_today": 17,
-    "day": "2026-12-30",
+    "runs_today": 43,
+    "day": "2026-12-31",
     "fail_streak": 3,
-    "auto_paused_reason": "Tự tạm dừng 30/12 20:55: 3 lần lỗi/kiểm chứng không đạt liên tiếp"
+    "auto_paused_reason": "Tự tạm dừng 31/12 17:02: 3 lần lỗi/kiểm chứng không đạt liên tiếp"
   }
 }

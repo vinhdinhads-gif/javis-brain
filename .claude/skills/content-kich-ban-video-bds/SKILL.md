@@ -42,7 +42,7 @@ Bảng dữ kiện có mã và ngày. Số nào không có trong bảng thì kh�
 1. Chọn dạng. Chuyển đổi: theo mục "Luật chuyển đổi". Brand loại 1: đọc `references/mood-brand.md`; loại 2: theo mục "Brand: hai loại". Skill không chứa bài mẫu của dự án. Dự án đang viết có thư mục `du-an/<dự án>/mau-kich-ban/` thì tra `muc-luc-mau.md` trong đó và mở đúng một bài; không mượn bài, mã căn hay số liệu của dự án khác.
 2. Viết 1 bài mẫu, Sếp duyệt rồi mới làm cả bộ.
 3. Mỗi bài một góc và một người xem riêng, không lặp mô-típ.
-4. Xuất đủ: đầu bài (tuyến, mood, lối kể, giọng và hình, dữ kiện, độ dài), bảng 7 cột, chữ nhỏ, lời đọc liền mạch phiên âm, hook A/B, caption, hashtag, cần kiểm trước khi thu.
+4. Xuất đủ: đầu bài (tuyến, mood, lối kể, giọng và hình, dữ kiện, độ dài), bảng 7 cột, chữ nhỏ, lời đọc liền mạch phiên âm, hook A/B, caption, hashtag, cần kiểm trước khi thu, bảng nguồn, rà soát A-F.
 
 ## Độ dài (Sếp chốt 29/12/2026, áp cho cả brand và chuyển đổi)
 - Mọi video không dưới 1:30.
@@ -79,10 +79,17 @@ Thuộc tuyến Sản phẩm, pillar Mặt bằng, layout.
 
 ## Luật chuyển đổi (Sếp chốt 28/12/2026)
 - Giọng sale trực diện, "xôi thịt". Nhiều ưu điểm của chính căn đó trước, giá và ưu đãi sau.
+- **Ngoại lệ (Sếp chốt 31/12/2026):** được nêu giá ngay câu đầu. Giá ở hook phải kèm loại giá (thanh toán sớm, chưa VAT...) trên chữ màn hình; điều kiện và hạn áp dụng nói rõ ở đoạn giá.
 - Phân tích sâu: căn, view, hướng, mặt bằng, công năng, quanh nhà. Ý nối theo đường đi: view, vào căn, xuống tiện ích.
 - Không đếm "một, hai, ba", không cột số thứ tự.
-- Có đoạn nói thật nhược điểm, kết bằng lời mời để số có lý do cụ thể.
+- Có đoạn nói thật nhược điểm, mỗi nhược điểm đi kèm cách xử lý (ví dụ nắng chiều thì lắp rèm hoặc kính cản nhiệt), kết bằng lời mời để số có lý do cụ thể.
 - Cột bảng: Thời gian, Lời đọc, Hình ảnh, Chữ trên màn hình, SFX, Móc giữ chân và nhịp (1-5), Nguồn.
+
+## Tình trạng dựng, nguồn và rà soát (Sếp duyệt 31/12/2026)
+- **Tình trạng dựng 3D:** cuối ô "Hình ảnh" của mỗi cảnh ghi một trong ba: "3D đã dựng: tên cảnh, giây nào", "3D cần dựng thêm: cái gì", hoặc "Footage: nguồn, tháng quay". Chưa biết thì ghi "chưa rõ".
+- **Bảng nguồn** (cuối bài): Số liệu, Nguồn, Ghi chú. Ghi chú nêu ngày, điều kiện, chỗ các nguồn lệch nhau.
+- **Rà soát A-F** (sau bảng nguồn): A có thể sai, phải kiểm; B suy luận viết như sự thật; C kiến thức chung; D phép quy đổi; E số liệu dễ cũ; F đánh giá chủ quan. Mỗi dòng ghi câu trích và cách xử lý. Chỉ rà câu có trong đúng bài đó.
+- Câu nhóm A chưa xác nhận được thì không đưa vào lời đọc.
 
 ## Caption và hashtag (Sếp chốt 29/12/2026, bắt buộc mọi kịch bản)
 Mỗi bài, mọi dạng và mood, đều có hai mục riêng `### Caption` và `### Hashtag`, đặt sau hook A/B, trước "Cần kiểm trước khi thu".

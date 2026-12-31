@@ -4,3 +4,7 @@
 {"ts": 1798606836.0, "kind": "reminder", "ref": "r_ea93e7a59b", "title": "Nhắc chị Lam Ngoc 12h đi ăn cơm", "status": "ok", "seconds": 17.7, "mode": "task"}
 {"ts": 1798614019.6, "kind": "reminder", "ref": "r_46a19a69a8", "title": "Nhắc deadline 14h Huyền xin ngân sách Sun FourS Tower", "status": "ok", "seconds": 18.0, "mode": "task"}
 {"ts": 1798624824.6, "kind": "reminder", "ref": "r_9f8afe0d78", "title": "17h tổng hợp task nhóm DIGITAL_MKT_TATILAND cho anh Vĩnh", "status": "ok", "seconds": 22.8, "mode": "task"}
+{"ts": 1798680640.8, "kind": "reminder", "ref": "r_0736e49ad0", "title": "Kiểm tra bản cập nhật Javis", "status": "ok", "seconds": 29.9, "mode": "task"}
+{"ts": 1798680671.5, "kind": "reminder", "ref": "r_1b7be4f76f", "title": "8h30 báo việc tồn đọng (mọi nhóm có file)", "status": "fail", "seconds": 60.6, "mode": "task"}
+{"ts": 1798682961.8, "kind": "reminder", "ref": "r_43f81f84c5", "title": "Báo việc tồn đọng 8h30 (chạy bù hôm nay 31/12)", "status": "ok", "seconds": 61.1, "mode": "task"}
+{"ts": 1798711548.8, "kind": "reminder", "ref": "r_574f8ac240", "title": "17h tổng hợp công việc cuối ngày (mọi nhóm có file)", "status": "ok", "seconds": 320.1, "mode": "task"}

@@ -3,37 +3,37 @@
  "skills": {
   "javis-builder": {
    "learned": [],
-   "shown": 151,
+   "shown": 161,
    "used": 0
   },
   "html-to-webcake": {
    "learned": [],
-   "shown": 51,
+   "shown": 54,
    "used": 0
   },
   "security-audit": {
    "learned": [],
-   "shown": 37,
+   "shown": 39,
    "used": 0
   },
   "ads-tiktok": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 72,
+   "shown": 78,
    "used": 0
   },
   "dev-deploy-cloudflare": {
    "learned": [],
-   "shown": 37,
+   "shown": 38,
    "used": 0
   },
   "ingest-source": {
    "learned": [],
-   "shown": 34,
+   "shown": 42,
    "used": 0
   },
   "figma": {
@@ -43,12 +43,12 @@
   },
   "dev-mcp-builder": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "ops-don-dung-luong-o-c": {
    "learned": [],
-   "shown": 130,
+   "shown": 138,
    "used": 0
   },
   "video": {
@@ -58,8 +58,8 @@
   },
   "video-media-use": {
    "learned": [],
-   "shown": 1,
-   "used": 0
+   "shown": 2,
+   "used": 1
   },
   "internal-comms": {
    "learned": [],
@@ -73,7 +73,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 42,
+   "shown": 46,
    "used": 0
   },
   "design-web-artifacts-builder": {
@@ -83,7 +83,7 @@
   },
   "query-wiki": {
    "learned": [],
-   "shown": 42,
+   "shown": 51,
    "used": 0
   },
   "dev-skill-creator": {
@@ -93,7 +93,7 @@
   },
   "ads-meta": {
    "learned": [],
-   "shown": 12,
+   "shown": 14,
    "used": 0
   },
   "ads": {
@@ -108,7 +108,7 @@
   },
   "ads-competitor": {
    "learned": [],
-   "shown": 4,
+   "shown": 6,
    "used": 0
   },
   "plan-marketing": {
@@ -143,7 +143,7 @@
   },
   "data-regex-vs-llm-structured-text": {
    "learned": [],
-   "shown": 11,
+   "shown": 15,
    "used": 0
   },
   "dev-dispatching-parallel-agents": {
@@ -168,12 +168,12 @@
   },
   "dev-agent-self-evaluation": {
    "learned": [],
-   "shown": 69,
+   "shown": 75,
    "used": 0
   },
   "sales-team-pipeline": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "design-md": {
@@ -198,7 +198,7 @@
   },
   "design-claude": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "legal-contract-review": {
@@ -258,17 +258,17 @@
   },
   "video-fk-sound-design": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "ads-chay-chuyen-doi-du-an-bds": {
    "learned": [],
-   "shown": 55,
+   "shown": 58,
    "used": 0
   },
   "content-kich-ban-video-bds": {
    "learned": [],
-   "shown": 50,
+   "shown": 53,
    "used": 0
   },
   "ads-google": {
@@ -278,7 +278,7 @@
   },
   "plan-lap-media-du-an-bds": {
    "learned": [],
-   "shown": 49,
+   "shown": 52,
    "used": 0
   },
   "content-copy-editing": {
@@ -298,17 +298,17 @@
   },
   "video-fk-create-project": {
    "learned": [],
-   "shown": 7,
+   "shown": 8,
    "used": 0
   },
   "video-fk-gen-videos": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "video-fk-review-video": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "video-fk-import-voice": {
@@ -318,7 +318,7 @@
   },
   "video-fk-doctor": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "video-fk-character-bible": {
@@ -373,12 +373,12 @@
   },
   "video-fk-add-material": {
    "learned": [],
-   "shown": 9,
+   "shown": 10,
    "used": 0
   },
   "research-market": {
    "learned": [],
-   "shown": 7,
+   "shown": 8,
    "used": 0
   },
   "video-fk-scriptwriter": {
@@ -393,12 +393,12 @@
   },
   "video-fk-youtube-upload": {
    "learned": [],
-   "shown": 10,
+   "shown": 28,
    "used": 0
   },
   "video-fk-review-board": {
    "learned": [],
-   "shown": 4,
+   "shown": 6,
    "used": 0
   },
   "content-social": {
@@ -413,27 +413,27 @@
   },
   "ads-tong-quat": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "video-fk-status": {
    "learned": [],
-   "shown": 13,
+   "shown": 15,
    "used": 0
   },
   "ads-server-side-tracking": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "video-fk-thumbnail-guide": {
    "learned": [],
-   "shown": 8,
+   "shown": 21,
    "used": 0
   },
   "ads-setup": {
    "learned": [],
-   "shown": 15,
+   "shown": 34,
    "used": 0
   },
   "content-engine": {
@@ -448,7 +448,7 @@
   },
   "ops-docx": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "video-fk-refresh-urls": {
@@ -523,17 +523,17 @@
   },
   "dev-discord-access": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "dev-imessage-access": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "dev-telegram-access": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "content-x-api": {
@@ -543,7 +543,7 @@
   },
   "video-fk-change-model": {
    "learned": [],
-   "shown": 1,
+   "shown": 3,
    "used": 0
   },
   "sales-call-list": {
@@ -562,6 +562,36 @@
    "used": 0
   },
   "video-fk-camera-guide": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-remotion-markup": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "design-fal-ai-media": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "research-exa-search": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-change-provider": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "plan-marketing-loops": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-fk-thumbnail": {
    "learned": [],
    "shown": 1,
    "used": 0

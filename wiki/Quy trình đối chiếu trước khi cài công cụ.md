@@ -13,6 +13,6 @@ Trước khi cài bất cứ gì (ứng dụng, công cụ, thư viện, mô hì
 
 **Phía Javis:** `C:\Users\Admin\javis-os` (`.venv`, `server\bin`, `server\local-ear`) và bộ nhớ `brains\Brain Default\memory`.
 
-**Phía Claude:** công cụ nằm trong các thư mục dự án (ví dụ `Desktop\EDIT VIDEO\_tools`) và bộ nhớ `C:\Users\Admin\.claude\projects\*\memory`.
+**Phía Claude:** công cụ nằm ở `C:\DuLieu\90_Cong-Cu` hoặc trong các thư mục dự án và bộ nhớ `C:\Users\Admin\.claude\projects\*\memory`.
 
 Nếu trùng: báo Sếp công cụ nào trùng, phiên bản, nằm ở đâu, rồi gợi ý bước tiếp theo (dùng lại bản có sẵn, nâng cấp, hoặc cài riêng và lý do). Chờ Sếp quyết [[facts/doi-chieu-truoc-khi-cai-cong-cu]] (mục tiêu).

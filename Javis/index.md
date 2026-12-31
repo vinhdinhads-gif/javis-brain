@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 20 agents · 351 skills · 57 workflows (57 bật) · 1 loops (1 bật) · 38 plugins (37 chạy)
+**Tổng quan:** 20 agents · 351 skills · 57 workflows (57 bật) · 1 loops (1 bật) · 39 plugins (38 chạy)
 
 ## Agents
 - **Đào tạo** (`core-academy`) - Khóa học dạy marketing - chương trình, khai giảng, giảng viên, học viên, chất lượng và lãi từng lớp. · skills: research-market, plan-offers, plan-pricing, plan-events, content-email-sequence, research-customer-voice, ops-docx, ops-powerpoint, ops-xlsx, plan-launch, plan-marketing-campaign · tags: Đào tạo, Khóa học, Marketing, Học viên
@@ -485,7 +485,7 @@ Any tax request routes first to /finance-tax-prep, which confirms the books are 
 - **Tuyển dụng và hội nhập** (`qn-ops-tuyen-dung-hoi-nhap`) - active · 5 bước [core-people -> core-people -> core-legal -> core-people -> core-academy] · Từ nhu cầu tuyển ra mô tả công việc, câu hỏi phỏng vấn, hợp đồng sơ bộ, kế hoạch 30-60-90 ngày và đào tạo.
 
 ## Loops
-- **Trực mọi nhóm Zalo - trả lời khi tag SMA** (`truc-nhom-zalo-coming-soon-tra-loi-khi-tag-sma`) - ⚠ tự tạm dừng · custom/full · mỗi 5 phút
+- **Trực nhóm Zalo - trả lời khi tag** (`truc-moi-nhom-zalo-tra-loi-khi-tag-sma`) - ⚠ tự tạm dừng · custom/full · mỗi 5 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.
@@ -526,7 +526,8 @@ Any tax request routes first to /finance-tax-prep, which confirms the books are 
 - **Pancake hộp thư - kiểm tra page cho kênh Pancake** (`pancake-inbox`) - pack/chạy · Phần đi kèm kênh Pancake trong Hộp thư. Nút Kiểm tra page trên form thêm tài khoản gọi vào đây để hỏi Pancake xem Page ID và token có dùng được không, và page thuộc mạng nào (Shopee, TikTok Shop, Lazada...). Thêm một địa chỉ webhook (không bắt buộc) để Pancake báo có tin mới, Javis đọc ngay thay vì chờ tới lượt hỏi. Không thêm tool nào cho model.
 - **WhatsApp cá nhân - đọc ảnh và file, chọn tài khoản cho kênh** (`whatsapp-inbox`) - pack/chạy · tools: whatsapp_read_media · Phần đi kèm gói WhatsApp cá nhân. Đọc ảnh, file, tin thoại hoặc cả album người ta gửi trong cuộc chat hay nhóm WhatsApp (tải về attachments/whatsapp/ của brain, có gói ChatGPT thì kèm lời tả ảnh). Và ô chọn tài khoản trên form thêm tài khoản của kênh Hộp thư (chỉ tên và số, không có phiên đăng nhập).
 - **Zalo mở rộng - gửi ảnh và file, nhóm, đọc ảnh, kết bạn** (`zalo-extras`) - pack/chạy · tools: zalo_send_image, zalo_group_members, zalo_send_mention, zalo_create_note, zalo_list_notes, zalo_edit_note, zalo_create_reminder, zalo_create_poll, zalo_read_images, zalo_find_user, zalo_find_phones, zalo_search_friends, zalo_friend_status, zalo_friend_requests, zalo_sent_friend_requests, zalo_add_friend, zalo_accept_friend, zalo_reject_friend, zalo_undo_friend_request, zalo_friend_aliases, zalo_set_friend_alias, zalo_remove_friend_alias · Mọi công cụ Zalo mà MCP chuẩn còn thiếu, gom trong một plugin, bằng chính tài khoản đã quét QR ở trang Kết nối. Gửi ảnh và file kèm lời nhắn (ảnh gửi nhóm tag được người ngay trong lời nhắn). Trong nhóm - tag đúng người (nói tên, Javis tự tìm ID Zalo thật), liệt kê thành viên, tạo, đọc và sửa ghi chú (giữ nguyên ghim), nhắc hẹn, poll. Đọc ảnh người ta gửi (lưu vào attachments/zalo/ của brain, engine không tự xem được ảnh thì nhận lời tả của ChatGPT trên gói đang đăng nhập). Kết bạn - tìm người theo số điện thoại hay username, tìm trong bạn bè theo tên, xem lời mời chờ duyệt và đã gửi, gửi, nhận, từ chối, rút lại lời mời, đổi tên gợi nhớ. Mỗi tool giữ mức quyền riêng - đọc chạy ở mọi mức, lưu ảnh vào brain cần mức Ghi, gửi hay đổi gì trên Zalo cần Toàn quyền.
+- **Zernio hộp thư - danh sách tài khoản cho kênh Zernio** (`zernio-inbox`) - pack/chạy · Phần đi kèm kênh Zernio trong Hộp thư. Form thêm tài khoản gọi vào đây để lấy các kết nối Zernio đã có ở trang Kết nối, và các tài khoản có tin nhắn trong Zernio (TikTok, WeChat, LINE, X...) bằng kết nối đó hoặc API key vừa dán. Không thêm tool nào cho model.
 
 ## Cờ sức khoẻ
 - Agent chưa workflow nào dùng: core-observer, javis-core
-- Loop tự tạm dừng (cần xem): truc-nhom-zalo-coming-soon-tra-loi-khi-tag-sma
+- Loop tự tạm dừng (cần xem): truc-moi-nhom-zalo-tra-loi-khi-tag-sma

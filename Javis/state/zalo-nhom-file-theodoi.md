@@ -30,6 +30,14 @@ QUY TẮC:
 | 🍀DESIGN_MEDIA_TATILAND | 156185745717350689 | 1j-sjtosm0QS72eVDHMV_5KyaCmPefV7CjWQajpjgTXc | Checklist (1548491598) |
 | 🍀MEDIA_MKT_TATILAND | 2226042791236076527 | 1j-sjtosm0QS72eVDHMV_5KyaCmPefV7CjWQajpjgTXc | Checklist (1548491598) |
 | 🍀SGH \| Marketing inhouse | 7563658463229404924 | 1iqmrwr78mtVYCEdEZzWbel7Xw0H83L5aVdh_Zfre20c | Checklist (1548491598) |
+| 🍀SGH \| Team Digital | 4934697636054845040 | 1iqmrwr78mtVYCEdEZzWbel7Xw0H83L5aVdh_Zfre20c | Checklist (1548491598) |
+
+Lưu ý: zalo_list_threads không trả về hai nhóm LEADER_MKT_TATILAND và DESIGN_MEDIA_TATILAND, nhưng SMA đã ở trong. Luôn kiểm trực tiếp hai nhóm này bằng threadId trong bảng.
+
+## Loại trừ (không chào, không trả lời, không ghi, không nhắc)
+
+- 984718817854774945 (Coming soon)
+- 8011201898194221862 (GREEN SKYLINE)
 
 ## Chưa có file (chờ anh Vĩnh cho link)
 
