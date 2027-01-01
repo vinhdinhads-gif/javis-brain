@@ -27,7 +27,7 @@
       "id": "r_0736e49ad0",
       "text": "Kiểm tra bản cập nhật Javis cho Sếp. Chỉ đọc, TUYỆT ĐỐI không tự cập nhật, không git pull, không sửa file nào.\n1. Đọc số bản đang chạy trong C:\\Users\\Admin\\javis-os\\VERSION.\n2. Đọc số bản mới nhất bằng: curl -s https://raw.githubusercontent.com/blogminhquy/javis-os/main/VERSION\n3. Nếu lần chạy trước có ghi nhận bản đang chạy và nay bản đang chạy đã đổi (Sếp vừa cập nhật): kiểm tra quy trình, lịch hẹn và kết nối còn hoạt động không, rồi báo ngắn kết quả.\n4. Nếu có bản mới hơn chưa từng báo: đọc ghi chú phát hành (CHANGELOG.md trên cùng repo, nhánh main), báo trong vài dòng: số bản, thay đổi chính, rủi ro với việc đang chạy, và nhắc Sếp bấm Cập nhật.\n5. Nếu không có gì mới, hoặc bản mới đó đã báo rồi và chưa có gì khác: trả lời đúng [SILENT].\nNếu không đọc được số bản thì báo lỗi ngắn gọn. Cuối mỗi báo cáo ghi: bản đang chạy, bản mới nhất. Trả lời bằng tiếng Việt, xưng em, gọi Sếp.",
       "mode": "task",
-      "due_at": 1798767000.0,
+      "due_at": 1798853400.0,
       "chat_id": "web:cbfded15cc3245d88c89e44444adbebe",
       "repeat_min": 0,
       "cron": "30 8 * * *",
@@ -40,12 +40,12 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798562183.03946,
-      "fired_at": 1798680640.7847824,
-      "result": "Sếp ơi, Javis có bản cập nhật mới trên GitHub. Các thay đổi chính từ bản 0.814.0 lên bản 0.816.1 gồm: sửa lỗi Javis Store báo nhầm \"đang là bản mới nhất\", thêm tính năng đưa logo công ty vào Javis và hỗ trợ chat trên cloud cùng cộng sự. Hệ thống hiện tại không có rủi ro nào với bản cập nhật này. Sếp có thể vào Cài đặt để bấm Cập nhật.\n\nBản đang chạy: 0.814.0\nBản mới nhất: 0.816.1",
+      "fired_at": 1798767077.4892778,
+      "result": "Sếp ơi, Javis đã cập nhật xong từ **0.814.0 lên 0.821.2** lúc 21:11 ngày 31/12, kiểm tra sức khoẻ sau cập nhật đạt. Nhưng **vòng \"Trực nhóm Zalo, trả lời khi tag\" đang không chạy**.\n\n- **Vòng trực Zalo:** tự tạm dừng từ 17:02 ngày 31/12, trước lúc cập nhật, sau 3 lần lỗi liên tiếp do Gemini quá tải hoặc hết hạn mức và Claude hết lượt 5 giờ. Danh sách lịch vẫn ghi \"đang bật\" nên dễ tưởng nhầm. **Sếp vào tab Việc bật lại hoặc bấm Chạy ngay.** Em chưa bật vì lượt này chỉ được đọc.\n- **Lịch hẹn:** 7 lịch vẫn còn và có giờ chạy kế tiếp. Việc kiểm tra này đã chạy đúng giờ, các lịch khác em chưa thấy kết quả sau cập nhật.\n- **Quy trình:** các file vẫn còn, nhưng lần chạy gần nhất em thấy là 28/12 trở về trước, nên **chưa kiểm chạy thật** sau cập nhật.\n- **Kết nối:** Zalo, Composio, GitHub, Cloudflare, TikTok, TikTok Ads, Editor Skills báo \"ổn\". Em mới đọc thử dữ liệu thật ở Zalo.\n- **Meta Ads (kết nối trực tiếp):** đang lỗi \"Chưa hoàn tất đăng nhập\", Sếp bấm Kết nối lại ở trang Ứng dụng. Em chưa rõ lỗi này có từ trước hay sau cập nhật.\n- **Sao lưu bộ não:** lần gần nhất 05:55 ngày 01/01 thành công.\n- **Máy chủ:** log có 363 lần báo bị nghẽn vài giây, và đêm qua vài lần không trả lời kiểm tra sức khoẻ rồi tự hồi lại. Sếp thấy Javis chậm thì báo em soi tiếp.\n\nChưa có bản mới hơn.\nBản đang chạy: 0.821.2\nBản mới nhất: 0.821.2",
       "error": "",
       "origin_chat": "web:cbfded15cc3245d88c89e44444adbebe",
       "agent": "core-tech-it",
-      "last_slot": 1798680600.0
+      "last_slot": 1798767000.0
     },
     {
       "id": "r_46a19a69a8",
@@ -119,7 +119,7 @@
       "id": "r_1b7be4f76f",
       "text": "Báo cáo việc tồn đọng đầu ngày cho MỌI nhóm Zalo có file theo dõi. Sếp Vĩnh đã duyệt sẵn, không hỏi lại. Đọc memory/facts/quy-tac-zalo.md trước. (1) Đọc Javis/state/zalo-nhom-file-theodoi.md để lấy nhóm, threadId, file và tab; không tự đoán file. (2) Đọc tab Checklist từng file, cột C đến R từ dòng 12. Chỉ lọc việc ĐÃ QUÁ deadline (ngày Kết thúc và Giờ chót) mà chưa hoàn thành, chưa được người giao duyệt, không Dừng: stt, dự án, nhiệm vụ, người giao (cột Mô tả), người nhận, hạn, giờ chót. Không nhắc việc sắp tới hạn. (3) Với MỖI nhóm có việc quá hạn, gửi ngay trong nhóm tin tiêu đề \"🚨 VIỆC QUÁ HẠN\" bằng zalo_send_mention: tag cả người giao và người nhận, mỗi đầu việc một mục, câu nhiều ý thì tách dòng, nêu nội dung, hạn, giờ chót, hỏi tiến độ. Nhiều nhóm dùng chung file thì chỉ nêu việc thuộc nhóm đó, không xác định được thì chỉ đưa vào tin riêng cho Sếp. Nhóm không có việc quá hạn thì không gửi. (4) Gom tất cả nhóm vào MỘT tin riêng duy nhất cho Sếp Vĩnh (chat_id zalo:bc0400620a2be375ba3a), tách theo nhóm. (5) Không đọc được file thì nói rõ, không báo \"không có việc quá hạn\". Không tiết lộ dữ liệu mật. Tiếng Việt, không dùng dấu gạch dài.",
       "mode": "task",
-      "due_at": 1798767000.0,
+      "due_at": 1798853400.0,
       "chat_id": "web:73a72c79106d4b58a2bb82a768d6517e",
       "repeat_min": 0,
       "cron": "30 8 * * *",
@@ -132,17 +132,17 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798633098.3468242,
-      "fired_at": 1798680671.4764066,
-      "result": "",
-      "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.goo | You've hit your 5-hour limit · resets 9am (Asia/Ho_Chi_Minh)",
+      "fired_at": 1798767231.3922021,
+      "result": "Sếp ơi, em đã gửi tin **\"🚨 VIỆC QUÁ HẠN\"** vào 3 nhóm TATILAND, có tag người giao và người nhận. Tin riêng gom đủ các nhóm đã đặt **gửi lúc 08:34** qua Zalo `bc0400620a2be375ba3a`.\n\n**Đã nhắc trong nhóm: 10 việc, đều hạn ngày 31/12**\n- **DIGITAL:** 4 việc của chị Huyền và Quang Trường.\n- **MEDIA:** 3 việc của Toàn và Tiến Việt. Hai video tuyển dụng và penthouse đã gửi bản sửa, đang chờ Sếp duyệt.\n- **DESIGN_MEDIA:** 3 việc của chị Trang. Hình chúc mừng năm mới đã có bản, Sếp đang góp ý.\n\n**Chỉ báo riêng Sếp:** còn 7 việc cũ từ tháng 10 vẫn \"Chưa duyệt\", sheet không đủ thông tin người giao và nhóm. Sếp xem để duyệt hoặc cho Dừng.\n\n**Không gửi:** MARKETING, LEADER và hai nhóm SGH không có việc quá hạn. Em đọc được cả hai file.",
+      "error": "",
       "origin_chat": "web:73a72c79106d4b58a2bb82a768d6517e",
-      "last_slot": 1798680600.0
+      "last_slot": 1798767000.0
     },
     {
       "id": "r_574f8ac240",
       "text": "Tổng hợp công việc cuối ngày cho MỌI nhóm Zalo có file theo dõi. Sếp Vĩnh đã duyệt sẵn. Đọc memory/facts/quy-tac-zalo.md trước. (1) Đọc Javis/state/zalo-nhom-file-theodoi.md để lấy nhóm, threadId, file và tab; không tự đoán file. (2) Với mỗi nhóm, đọc tab Checklist của file ứng với nhóm và zalo__zalo_get_history trong ngày. (3) Trong MỖI nhóm có task trong ngày, đăng tổng kết riêng của nhóm (threadType=1), tiêu đề \"📋 TỔNG HỢP TASK CUỐI NGÀY\": mỗi đầu việc một mục, câu nhiều ý thì tách dòng, nêu việc, người giao và người nhận (tag thật cả hai bằng zalo__zalo_send_mention), deadline, trạng thái (đã duyệt hoàn thành / chờ người giao duyệt / đang làm / quá hạn / dừng). Chỉ ghi \"đã duyệt\" khi người giao đã chỉ thị duyệt. Việc đã qua deadline để dưới tiêu đề \"🚨 VIỆC QUÁ HẠN\" kể cả khi sau đó báo xong; việc Dừng không tính quá hạn. Nhiều nhóm dùng chung file thì chỉ nêu task thuộc nhóm đó, không xác định được thì chỉ đưa vào tin riêng cho Sếp. (4) Gom tất cả nhóm vào MỘT tin riêng duy nhất cho Sếp Vĩnh (chat_id zalo:bc0400620a2be375ba3a), tách theo nhóm. (5) Không đọc được file thì nói rõ, không báo \"không có task\". Không nêu dữ liệu mật. Tiếng Việt, giọng lễ phép dễ thương, không dùng dấu gạch dài.",
       "mode": "task",
-      "due_at": 1798797600.0,
+      "due_at": 1798884000.0,
       "chat_id": "web:73a72c79106d4b58a2bb82a768d6517e",
       "repeat_min": 0,
       "cron": "0 17 * * *",
@@ -155,17 +155,17 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798633101.670075,
-      "fired_at": 1798711548.8208523,
-      "result": "Em đã gửi tổng kết riêng tới 3 nhóm có task hôm nay: DESIGN_MEDIA_TATILAND, MEDIA_MKT_TATILAND và DIGITAL_MKT_TATILAND, có tag người giao và người nhận. Em cũng đã gửi một tin riêng cho anh Vĩnh. Bốn nhóm còn lại không có task đủ căn cứ để tổng hợp hôm nay.\n\nTin riêng đã gửi qua hội thoại Zalo chính xác của anh Vĩnh, vì ID được cấu hình ban đầu không gửi được.",
+      "fired_at": 1798797739.9415166,
+      "result": "Em đã gửi xong tổng kết cuối ngày rồi ạ, Sếp ơi 🍀\n\n- **Đã đăng 3 nhóm, có tag người giao và người nhận:** DIGITAL_MKT, DESIGN_MEDIA và MEDIA_MKT của TATILAND.\n- **Tin riêng cho Sếp:** em gửi một tin gom đủ các nhóm qua Zalo cá nhân của Sếp. Em không gửi qua mã `zalo:bc04...` vì nhật ký ghi mã này từng báo lỗi.\n- **Không đăng:** MARKETING, LEADER và hai nhóm SGH vì em không thấy task trong ngày.\n\n**Sếp cần quyết:** chị Huyền xin hạn mới ngày 02/01 cho ba việc:\n\n- SUN SAPHIA: 12:00\n- Kế hoạch thương hiệu: 14:00\n- Feedback video ads: 09:00\n\nEm chưa sửa hạn trên file, chờ Sếp duyệt ạ.\n\n**Lưu ý:** các mục \"đã duyệt\" em lấy theo cột Đánh giá trên file, em chưa đối chiếu được lời duyệt của người giao trong nhóm. Lịch sử Zalo hôm nay cũng hụt khoảng một phút do mất kết nối.",
       "error": "",
       "origin_chat": "web:73a72c79106d4b58a2bb82a768d6517e",
-      "last_slot": 1798711200.0
+      "last_slot": 1798797600.0
     },
     {
       "id": "r_a3031578e2",
       "text": "Sao lưu Brain Default lên repo riêng tư github.com/vinhdinhads-gif/javis-brain. Chạy đúng một lệnh bằng Git Bash: bash /c/Users/Admin/javis-brain-backup.sh (nếu dùng PowerShell: & \"C:\\Program Files\\Git\\bin\\bash.exe\" /c/Users/Admin/javis-brain-backup.sh). Script đã tự bỏ memory/conversations và inbox, tự dò khoá bí mật. Sau đó báo Sếp ngắn gọn bằng tiếng Việt: dòng kết quả của script, hoặc nguyên văn lỗi nếu có. Nếu script dừng vì nghi có khoá bí mật hoặc file quá lớn thì không sửa script, không xoá file, không đẩy bằng cách khác; chỉ báo tên file cho Sếp.",
       "mode": "task",
-      "due_at": 1798711200.0,
+      "due_at": 1798797600.0,
       "chat_id": "web:c72520599dba4af5bc2250882cf98176",
       "repeat_min": 0,
       "cron": "0 17 */2 * *",
@@ -178,10 +178,11 @@
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1798645664.6988132,
-      "fired_at": 0.0,
-      "result": "",
+      "fired_at": 1798711573.017801,
+      "result": "Sao lưu thành công: `OK: 25343d2 Sao luu 2026-12-31, 5613 file`",
       "error": "",
-      "origin_chat": "web:c72520599dba4af5bc2250882cf98176"
+      "origin_chat": "web:c72520599dba4af5bc2250882cf98176",
+      "last_slot": 1798711200.0
     },
     {
       "id": "r_43f81f84c5",
@@ -250,7 +251,30 @@
       "error": "",
       "origin_chat": "background",
       "agent": "core-observer"
+    },
+    {
+      "id": "r_1d3bb59b25",
+      "text": "🚨 VIỆC QUÁ HẠN - sáng 01/01\nEm đã nhắc trong 3 nhóm, có tag người giao và người nhận.\n\n🍀 DIGITAL TATILAND\n• Đóng gói Sun Saphia: Huyền, 16:00 31/12\n• Kế hoạch thương hiệu TATILAND: Huyền, 16:00 31/12 (tạm tính)\n• Feedback video ads Sun FourS: Huyền, 20:20 31/12 (tạm tính)\n• Kênh vệ tinh Digital: Huyền giao Quang Trường, trong 31/12\n\n🍀 MEDIA TATILAND\n• Video tuyển dụng: anh giao Toàn, 11:00 31/12. V4 gửi 10:55, chờ anh duyệt\n• Video penthouse: anh giao Tiến Việt, 11:00 31/12. Gửi lại 14:21, chờ anh duyệt\n• Push live: Hà giao Toàn, 17:00 31/12 (tạm tính)\n\n🍀 DESIGN MEDIA TATILAND\n• Poster thi đua: Hà giao Trang, 09:30 31/12\n• Idea KV YEP: Hà giao Trang, 10:30 31/12\n• Hình và bài chúc năm mới: anh giao Trang, 17:00 31/12. Đã có bản, anh đang góp ý\n\n🔒 CHỈ GỬI ANH: việc cũ còn \"Chưa duyệt\", không rõ người giao và nhóm\n• Báo cáo IMC Casamia Balanca: Huyền, Đỗ Hà, 12:00 12/10\n• Thủ tục giấy tờ Sun FourS: Quang Trường, 16/10\n• Chỉnh hình Casamia Balanca: Toàn, 17:00 16/10\n• IMC căn hộ biển: Huyền, 17:00 19/10\n• Dựng bản tin: Toàn, Tiến Việt, 18/10\n• Video recap kickoff Sun Saphia: Toàn, 26/10\n• JD công việc: Nguyệt Ánh, 27/10\n\nMARKETING, LEADER và hai nhóm SGH: không có việc quá hạn.",
+      "mode": "notify",
+      "due_at": 1798767285.1122303,
+      "chat_id": "zalo:bc0400620a2be375ba3a",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "Tin riêng việc quá hạn 01/01",
+      "status": "done",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1798767225.1122303,
+      "fired_at": 1798767293.9104426,
+      "result": "",
+      "error": "",
+      "origin_chat": "background",
+      "last_slot": 1798767285.1122303
     }
   ],
-  "updated": 1798711548.8218522
+  "updated": 1798797739.9425156
 }

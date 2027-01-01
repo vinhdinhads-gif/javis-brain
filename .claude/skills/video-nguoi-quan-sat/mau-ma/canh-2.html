@@ -1,0 +1,359 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 2 – Bản đồ vệ tinh Vinhomes Riverside 1:1 (0:27.55–1:03.00)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three/examples/jsm/"}}</script></head>
+<body><div id="wrap"><div id="stage"></div><div id="ui"></div></div>
+<script type="module">
+import * as THREE from 'three';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { initScene, ease, easeOutBack, W, H } from './engine.js';
+import { loadFonts } from './common.js';
+
+await loadFonts();
+await document.fonts.load('800 120px "Be Vietnam Pro"', 'ẬỜƯVINHOMESRIVERSIDEPHÚCLỢI');
+const M = await (await fetch('assets/nqs_map.json')).json();
+const G = await (await fetch('assets/ground.json')).json();
+
+const texLoader = new THREE.TextureLoader();
+const loadTex = (url, srgb = false) => new Promise((ok, no) => {
+  texLoader.load(url, t => {
+    t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+    t.anisotropy = 8;
+    t.minFilter = THREE.LinearFilter;
+    t.magFilter = THREE.LinearFilter;
+    ok(t);
+  }, undefined, no);
+});
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+// GLSL Photoshop "Color" blend mode (giữ nguyên độ sáng mái nhà/bóng cây ảnh vệ tinh, chỉ đổi Hue & Saturation!)
+const GLSL_COLOR_BLEND = `
+  float lum(vec3 c) { return dot(c, vec3(0.299, 0.587, 0.114)); }
+  vec3 clipColor(vec3 c) {
+    float l = lum(c);
+    float n = min(min(c.r, c.g), c.b);
+    float x = max(max(c.r, c.g), c.b);
+    if (n < 0.0) c = l + ((c - l) * l) / max(l - n, 0.0001);
+    if (x > 1.0) c = l + ((c - l) * (1.0 - l)) / max(x - l, 0.0001);
+    return clamp(c, 0.0, 1.0);
+  }
+  vec3 setLum(vec3 c, float l) {
+    float d = l - lum(c);
+    return clipColor(c + d);
+  }
+  vec3 blendColor(vec3 sat, vec3 zc) {
+    vec3 col = setLum(zc, lum(sat));
+    // Giữ độ sắc nét & ánh sáng nổi của mái biệt thự giống AE/GEOlayers Color mode
+    return clamp(mix(col, sat * zc * 1.45, 0.14), 0.0, 1.0);
+  }
+`;
+
+// Ranh tổng vàng gold sắc nét (chỉ vẽ viền vàng, không fill đặc)
+function makeGoldOutline(scene, ring, edgeWidth = 3.2, y = 5) {
+  const pts = [];
+  for (const p of ring) pts.push(p[0], y, -p[1]);
+  pts.push(ring[0][0], y, -ring[0][1]);
+  const lGeo = new LineGeometry(); lGeo.setPositions(pts);
+  const lMat = new LineMaterial({ color: 0xf6b026, linewidth: edgeWidth, transparent: true, opacity: 0, depthTest: false, toneMapped: false });
+  lMat.resolution.set(W, H);
+  const line = new Line2(lGeo, lMat);
+  line.renderOrder = 20;
+  scene.add(line);
+  return { set(a) { lMat.opacity = 0.96 * a; line.visible = a > 0.01; } };
+}
+
+// Ghim giọt nước trắng đặc chuẩn NQS (giống t48.jpg / t54.jpg 1:1)
+function drawNqsPin(ctx, p, label, a, sc = 1, fontSize = 13) {
+  if (a <= 0.01 || !p.vis) return;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(p.x, p.y);
+  ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 2;
+
+  ctx.save();
+  ctx.scale(sc, sc);
+  // Thân giọt nước trắng ngà đặc
+  ctx.fillStyle = '#e8ecf2';
+  ctx.strokeStyle = 'rgba(20,25,35,0.65)';
+  ctx.lineWidth = 1.4;
+  ctx.beginPath();
+  ctx.arc(0, -18, 9.2, Math.PI * 0.78, Math.PI * 2.22);
+  ctx.lineTo(0, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+  // Lỗ tròn đen giữa giọt nước
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.fillStyle = '#1b2028';
+  ctx.beginPath(); ctx.arc(0, -18, 3.6, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  if (label) {
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = `800 ${fontSize}px "Be Vietnam Pro"`;
+    ctx.lineWidth = 3.6; ctx.strokeStyle = 'rgba(0,0,0,0.92)';
+    const lines = label.split('\n');
+    const lh = fontSize + 3;
+    lines.forEach((ln, idx) => {
+      ctx.strokeText(ln, 0, 3 + idx * lh);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(ln, 0, 3 + idx * lh);
+    });
+  }
+  ctx.restore();
+}
+
+// Thanh thông số nền đỏ gạch đánh chữ dần phong cách NQS (góc trên trái)
+function drawRedStatBar(ctx, x, y, prefix, val, prog, fade) {
+  if (prog <= 0.01 || fade <= 0.01) return;
+  const full = prefix + val;
+  const nChars = Math.max(1, Math.round(full.length * clamp(prog, 0, 1)));
+  const shown = full.slice(0, nChars);
+  ctx.save();
+  ctx.globalAlpha = fade;
+  ctx.font = '800 13.5px "Be Vietnam Pro"';
+  const tw = ctx.measureText(shown).width + 20;
+  ctx.fillStyle = 'rgba(168, 28, 28, 0.94)';
+  ctx.beginPath(); ctx.roundRect(x, y, tw, 26, 4); ctx.fill();
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  const pLen = Math.min(prefix.length, shown.length);
+  const pStr = shown.slice(0, pLen);
+  const vStr = shown.slice(pLen);
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText(pStr, x + 10, y + 13.5);
+  if (vStr) {
+    ctx.fillStyle = '#ffd166';
+    ctx.fillText(vStr, x + 10 + ctx.measureText(pStr).width, y + 13.5);
+  }
+  ctx.restore();
+}
+
+function drawWardLabel(ctx, p, txt, a) {
+  if (a <= 0.01 || !p.vis) return;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = '800 13.5px "Be Vietnam Pro"';
+  ctx.lineWidth = 3.8; ctx.strokeStyle = 'rgba(0,0,0,0.92)';
+  ctx.strokeText(txt, p.x, p.y);
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText(txt, p.x, p.y);
+  ctx.restore();
+}
+
+// Tải trước các texture mặt nạ Color-blend
+const [tVhrSat, tMz0, tMz1, tMz2, tFarSat, tMWards] = await Promise.all([
+  loadTex('assets/vhr_sat.jpg', true),
+  loadTex('assets/mask_zones_0.png', false),
+  loadTex('assets/mask_zones_1.png', false),
+  loadTex('assets/mask_zones_2.png', false),
+  loadTex('assets/ground-far.jpg', true),
+  loadTex('assets/mask_wards.png', false),
+]);
+
+let goldOutline, wardMat, zoneMat;
+const hexToVec3 = h => {
+  const c = new THREE.Color(h);
+  return new THREE.Vector3(c.r, c.g, c.b);
+};
+
+await initScene({
+  id: 2,
+  title: 'NQS Bản đồ 1:1 · 0:27.55–1:03.00 · Vinhomes Riverside (Color-blend · Xoay -26°)',
+  duration: 35.45,
+  audioStart: 27.55,
+  keyframes: [
+    // 0.0 -> 8.1s (27.55 -> 35.65s): Tổng quan Vinhomes Riverside + 3 thanh đỏ (yaw=0)
+    { t: 0.00,  yaw: 0,   el: 86, distKm: 5.5,  ox: -650,  oy: 180 },
+    { t: 8.10,  yaw: 0,   el: 86, distKm: 5.1,  ox: -650,  oy: 180 },
+    // 8.5 -> 14.3s (36.05 -> 41.85s): Zoom rộng thấy 3 phường Phúc Đồng, Việt Hưng, Phúc Lợi
+    { t: 10.20, yaw: 0,   el: 88, distKm: 13.8, ox: -680,  oy: 200 },
+    { t: 13.80, yaw: 0,   el: 88, distKm: 13.8, ox: -680,  oy: 200 },
+    // 14.5 -> 22.5s (42.05 -> 50.05s): Xoay -26° thẳng đứng, ôm TRỌN Giai đoạn 1 (5 phân khu)
+    { t: 16.00, yaw: -26, el: 88, distKm: 4.15, ox: -410,  oy: 130 },
+    { t: 22.20, yaw: -26, el: 88, distKm: 4.05, ox: -390,  oy: 120 },
+    // 22.5 -> 27.2s (50.05 -> 54.75s): Lia mượt sang trái ôm TRỌN Giai đoạn 2 (The Harmony: 4 phân khu)
+    { t: 24.40, yaw: -26, el: 88, distKm: 3.45, ox: -1240, oy: 120 },
+    { t: 26.80, yaw: -26, el: 88, distKm: 3.45, ox: -1240, oy: 120 },
+    // 27.2 -> 31.2s (54.75 -> 58.75s): Zoom cận Giai đoạn 3 (Vinhomes Symphony xanh lá neon)
+    { t: 28.60, yaw: -26, el: 88, distKm: 1.75, ox: -110,  oy: 390 },
+    { t: 30.80, yaw: -26, el: 88, distKm: 1.75, ox: -110,  oy: 390 },
+    // 31.2 -> 35.45s (58.75 -> 63.00s): Kéo ra trọn Giai đoạn 1 + bật "3.000 CƯ DÂN / GIAI ĐOẠN 1"
+    { t: 32.50, yaw: -26, el: 88, distKm: 4.15, ox: -410,  oy: 130 },
+    { t: 35.45, yaw: -26, el: 88, distKm: 4.15, ox: -410,  oy: 130 }
+  ],
+  setup(st) {
+    // Nền vệ tinh sáng rõ chuẩn NQS / GEOlayers
+    for (const g of Object.values(st.ground)) g.mat.color.setScalar(0.68);
+
+    // 1. Lớp 3 Phường dùng hiệu ứng Color-blend thật (trên nền ground-far.jpg để Việt Hưng ôm trọn sông Đuống không cắt cạnh)
+    const lm = G.far;
+    wardMat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, toneMapped: false,
+      uniforms: {
+        uSat: { value: tFarSat },
+        uMask: { value: tMWards },
+        uBright: { value: 0.68 },
+        uOp: { value: new THREE.Vector3(0, 0, 0) }, // x=phuc_loi, y=phuc_dong, z=viet_hung
+        uC0: { value: hexToVec3(M.wards.phuc_loi.color) },
+        uC1: { value: hexToVec3(M.wards.phuc_dong.color) },
+        uC2: { value: hexToVec3(M.wards.viet_hung.color) },
+      },
+      vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+      fragmentShader: `
+        uniform sampler2D uSat, uMask;
+        uniform float uBright;
+        uniform vec3 uOp, uC0, uC1, uC2;
+        varying vec2 vUv;
+        ${GLSL_COLOR_BLEND}
+        void main() {
+          vec3 m = texture2D(uMask, vUv).rgb;
+          vec3 sat = texture2D(uSat, vUv).rgb * uBright;
+          float a0 = m.r * uOp.x * 0.82;
+          float a1 = m.g * uOp.y * 0.82;
+          float a2 = m.b * uOp.z * 0.82;
+          float a = clamp(a0 + a1 + a2, 0.0, 0.88);
+          if (a < 0.005) discard;
+          vec3 col = vec3(0.0);
+          float wSum = max(a0 + a1 + a2, 0.0001);
+          col = (blendColor(sat, uC0) * a0 + blendColor(sat, uC1) * a1 + blendColor(sat, uC2) * a2) / wSum;
+          gl_FragColor = vec4(col, a);
+        }
+      `
+    });
+    const wardMesh = new THREE.Mesh(new THREE.PlaneGeometry(lm.x1 - lm.x0, lm.y1 - lm.y0), wardMat);
+    wardMesh.rotation.x = -Math.PI / 2;
+    wardMesh.position.set((lm.x0 + lm.x1) / 2, 1.2, -(lm.y0 + lm.y1) / 2);
+    wardMesh.renderOrder = 8;
+    st.scene.add(wardMesh);
+
+    // 2. Lớp 10 Phân khu dùng mặt nạ đường/biệt thự lõm + hiệu ứng Color-blend thật (trên vhr_sat.jpg z17)
+    const vb = M.vhr_box;
+    const zCols = M.zones.map(z => hexToVec3(z.color));
+    zoneMat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, toneMapped: false,
+      uniforms: {
+        uSat: { value: tVhrSat },
+        uM0: { value: tMz0 },
+        uM1: { value: tMz1 },
+        uM2: { value: tMz2 },
+        uBright: { value: 0.72 },
+        uOp: { value: new Array(10).fill(0) },
+        uCols: { value: zCols },
+      },
+      vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+      fragmentShader: `
+        uniform sampler2D uSat, uM0, uM1, uM2;
+        uniform float uBright;
+        uniform float uOp[10];
+        uniform vec3 uCols[10];
+        varying vec2 vUv;
+        ${GLSL_COLOR_BLEND}
+        void main() {
+          vec4 m0 = texture2D(uM0, vUv);
+          vec4 m1 = texture2D(uM1, vUv);
+          vec4 m2 = texture2D(uM2, vUv);
+          float w[10];
+          w[0] = m0.r * uOp[0]; w[1] = m0.g * uOp[1]; w[2] = m0.b * uOp[2]; w[3] = m0.a * uOp[3];
+          w[4] = m1.r * uOp[4]; w[5] = m1.g * uOp[5]; w[6] = m1.b * uOp[6]; w[7] = m1.a * uOp[7];
+          w[8] = m2.r * uOp[8]; w[9] = m2.g * uOp[9];
+
+          vec3 sat = texture2D(uSat, vUv).rgb * uBright;
+          vec3 acc = sat;
+          float maxA = 0.0;
+          for (int i = 0; i < 10; i++) {
+            float a = clamp(w[i] * 0.92, 0.0, 0.92);
+            if (a > 0.004) {
+              vec3 bc = blendColor(sat, uCols[i]);
+              acc = mix(acc, bc, a);
+              maxA = max(maxA, a);
+            }
+          }
+          // Trong suốt hoàn toàn ngoài vùng phân khu -> KHÔNG bao giờ có đường cắt hình chữ nhật trên bản đồ!
+          if (maxA < 0.005) discard;
+          gl_FragColor = vec4(acc, maxA);
+        }
+      `
+    });
+    const zoneMesh = new THREE.Mesh(new THREE.PlaneGeometry(vb.x1 - vb.x0, vb.y1 - vb.y0), zoneMat);
+    zoneMesh.rotation.x = -Math.PI / 2;
+    zoneMesh.position.set((vb.x0 + vb.x1) / 2, 0.6, -(vb.y0 + vb.y1) / 2);
+    zoneMesh.renderOrder = 5;
+    st.scene.add(zoneMesh);
+
+    // 3. Viền ranh tổng vàng gold
+    goldOutline = makeGoldOutline(st.scene, M.master.ring, 3.2, 4.5);
+  },
+  update(t, st, c) {
+    goldOutline.set(ease((t - 0.1) / 0.6));
+
+    // 3 phường hiện từ t=9.8 -> 14.3s (Color-blend)
+    const wOut = 1 - ease((t - 13.7) / 0.7);
+    wardMat.uniforms.uOp.value.set(
+      ease((t - 9.8) / 0.45) * wOut,   // Phúc Lợi (đỏ)
+      ease((t - 10.6) / 0.45) * wOut,  // Phúc Đồng (xanh lá)
+      ease((t - 11.4) / 0.45) * wOut   // Việt Hưng (tím)
+    );
+
+    // 10 phân khu hiện tuần tự theo 3 giai đoạn
+    const starts = [
+      16.8, 17.5, 18.2, 18.9, 19.6,   // GĐ1: Bằng Lăng, Hoa Phượng, Anh Đào, Hoa Sữa, Hoa Lan
+      23.2, 23.9, 24.6, 25.3,         // GĐ2: Nguyệt Quế, Tulip, Phong Lan, Hướng Dương
+      28.0                            // GĐ3: Vinhomes Symphony
+    ];
+    for (let i = 0; i < 10; i++) {
+      zoneMat.uniforms.uOp.value[i] = ease((t - starts[i]) / 0.45);
+    }
+  },
+  overlay(t, ctx, st, c) {
+    // 1. Ghim trắng KĐT VINHOMES RIVERSIDE (giữ rõ ở tổng quan & 3 phường, mờ nhẹ khi zoom cận Symphony)
+    const pinFade = (1 - ease((t - 27.6) / 0.5)) * (1 - 0.85 * ease((t - 31.4) / 0.5));
+    drawNqsPin(ctx, st.project(M.master.at[0], M.master.at[1]), 'KĐT\nVINHOMES RIVERSIDE', ease((t - 0.3) / 0.5) * pinFade, 1.0, 13);
+
+    // 2. Ba thanh thông số đỏ đánh chữ dần góc trên trái (t=1.2 -> 8.5s)
+    const stFade = 1 - ease((t - 8.1) / 0.55);
+    drawRedStatBar(ctx, 54, 168, 'KHỞI CÔNG: ',     'THÁNG 5/2011', (t - 1.2) / 1.4, stFade);
+    drawRedStatBar(ctx, 54, 202, 'TỔNG DIỆN TÍCH: ', '> 185 HA',     (t - 3.8) / 1.2, stFade);
+    drawRedStatBar(ctx, 54, 236, 'VỐN ĐẦU TƯ: ',     '> 10.000 TỶ',  (t - 5.6) / 1.2, stFade);
+
+    // 3. Tên 3 phường (t=9.8 -> 14.2s)
+    const wOut = 1 - ease((t - 13.7) / 0.6);
+    drawWardLabel(ctx, st.project(M.wards.phuc_loi.at[0],  M.wards.phuc_loi.at[1]),  'PHÚC LỢI',  ease((t - 9.9) / 0.45) * wOut);
+    drawWardLabel(ctx, st.project(M.wards.phuc_dong.at[0], M.wards.phuc_dong.at[1]), 'PHÚC ĐỒNG', ease((t - 10.7) / 0.45) * wOut);
+    drawWardLabel(ctx, st.project(M.wards.viet_hung.at[0], M.wards.viet_hung.at[1]), 'VIỆT HƯNG', ease((t - 11.5) / 0.45) * wOut);
+
+    // 4. Ghim giọt nước nhỏ + Tên các phân khu (giống t48.jpg / t54.jpg / t57.jpg 1:1)
+    const starts = [16.8, 17.5, 18.2, 18.9, 19.6, 23.2, 23.9, 24.6, 25.3, 28.0];
+    const zDim = 1 - 0.55 * ease((t - 31.6) / 0.6);
+    M.zones.forEach((z, idx) => {
+      const a = ease((t - starts[idx]) / 0.45) * zDim;
+      const lbl = z.name === 'VINHOMES SYMPHONY' ? 'VINHOMES\nSYMPHONY' : z.name;
+      drawNqsPin(ctx, st.project(z.at[0], z.at[1]), lbl, a, 0.64, z.phase === 3 ? 11.5 : 10.5);
+    });
+
+    // 5. Kết đoạn 1 phút (t=31.6 -> 35.45s): Làm tối nhẹ nền + bật chữ lớn "3.000 CƯ DÂN / GIAI ĐOẠN 1"
+    const endDim = ease((t - 31.6) / 0.65);
+    if (endDim > 0.01) {
+      ctx.save();
+      ctx.fillStyle = `rgba(10, 14, 22, ${0.42 * endDim})`;
+      ctx.fillRect(0, 0, W, H);
+      const sc = Math.min(1.06, easeOutBack((t - 31.9) / 0.48));
+      ctx.translate(W / 2, 490);
+      ctx.scale(sc, sc);
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = 16;
+      ctx.font = '800 32px "Be Vietnam Pro"'; ctx.fillStyle = '#ffd166';
+      ctx.lineWidth = 5; ctx.strokeStyle = 'rgba(0,0,0,0.85)';
+      ctx.strokeText('3.000 CƯ DÂN', 0, -22);
+      ctx.fillText('3.000 CƯ DÂN', 0, -22);
+      ctx.font = '800 40px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+      ctx.strokeText('GIAI ĐOẠN 1', 0, 24);
+      ctx.fillText('GIAI ĐOẠN 1', 0, 24);
+      ctx.restore();
+    }
+  }
+});
+</script></body></html>

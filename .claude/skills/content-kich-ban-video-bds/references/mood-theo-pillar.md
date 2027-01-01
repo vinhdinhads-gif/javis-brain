@@ -21,7 +21,7 @@ Tỷ lệ là gợi ý ban đầu, chưa có số liệu kiểm chứng; chỉnh
 | Hạ tầng, quy hoạch đang thay đổi | Đầu tư dài hạn | 40 / 60 |
 | Chưa rõ | Thử cả hai | 50 / 50 |
 
-## Bảng 1: 18 mood
+## Bảng 1: 19 mood
 
 | Dạng | Mood | Cảm giác | Nhóm khách | Lối kể hợp | Giọng |
 |---|---|---|---|---|---|
@@ -43,9 +43,11 @@ Tỷ lệ là gợi ý ban đầu, chưa có số liệu kiểm chứng; chỉnh
 | Chuyển đổi | P · Tính cùng khách | Cụ thể, sòng phẳng | Cả hai | Hai nhân vật hai lựa chọn; trước và sau | Chuyên viên phân tích |
 | Chuyển đổi | Q · Chọn giúp | Tư vấn riêng | Cả hai | Hai nhân vật hai lựa chọn; tin nhắn | Sale xưng "em" |
 | Chuyển đổi | R · Bản tin đợt bán | Gọn, thời sự | Đầu tư | Đếm ngược; khách hỏi sale đáp | Người dẫn bản tin |
+| Chuyển đổi | S · Soi căn từ ngoài vào | Tư vấn trên sa bàn, bốc mái | Cả hai | Đi một vòng (từ ngoài vào trong) | Chuyên viên xưng "em" |
 
+- Mood S: cách viết và ưu điểm 8 hướng ở `mood-s-soi-can.md`; chưa có bài mẫu, viết bài thử trước.
 - A, B, C: cách dựng chi tiết ở `mood-brand.md`. J đến R chưa có bài mẫu: viết bài thử, Sếp duyệt rồi mới làm cả bộ.
-- Mood chuyển đổi (G, H, I, P, Q, R) đều giữ luật chuyển đổi trong SKILL.md: nhiều ưu điểm trước, giá sau, có đoạn nói thật nhược điểm. I mở bằng nỗi ngại, trả lời bằng ưu điểm có nguồn, chưa nêu giá.
+- Mood chuyển đổi (G, H, I, P, Q, R, S) đều giữ luật chuyển đổi trong SKILL.md: nhiều ưu điểm trước, giá sau, có đoạn nói thật nhược điểm. I mở bằng nỗi ngại, trả lời bằng ưu điểm có nguồn, chưa nêu giá.
 - H chỉ tả phòng, công năng, view khi mặt bằng và diện tích đã chốt.
 - B cần người thật đồng ý lên hình; chưa có thì báo và đề xuất A hoặc C. Không viết sẵn lời phỏng vấn, chỉ viết câu hỏi và cảnh, ghi "(lời người thật, ghi khi quay)".
 

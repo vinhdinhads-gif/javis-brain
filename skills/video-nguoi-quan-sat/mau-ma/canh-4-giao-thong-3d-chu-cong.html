@@ -1,0 +1,509 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 4 – Vị trí chiến lược & Giao thông thực tế KĐT Sala (0:00–0:29.50)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three/examples/jsm/"}}</script></head>
+<body><div id="wrap"><div id="stage"></div><div id="ui"></div></div>
+<script type="module">
+import * as THREE from 'three';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { initScene, ease, easeOutBack, W, H } from './engine.js';
+import { loadFonts } from './common.js';
+
+await loadFonts();
+await document.fonts.load('800 120px "Be Vietnam Pro"', 'ẬỜƯMAICHÍTHỌNGUYỄNCƠTHẠCHCẦUBASONQUẬN1CAOTỐC');
+const M = await (await fetch('assets/nqs_p3_roads.json')).json();
+const G = await (await fetch('assets/ground.json')).json();
+const HCMC_ROADS = await (await fetch('assets/hcmc_arterials.json')).json();
+
+const texLoader = new THREE.TextureLoader();
+const tNearSat = await new Promise((ok, no) => {
+  texLoader.load('assets/ground-near.jpg', t => {
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.anisotropy = 8;
+    t.minFilter = THREE.LinearFilter;
+    t.magFilter = THREE.LinearFilter;
+    ok(t);
+  }, undefined, no);
+});
+
+// Vẽ toàn bộ trục đường lớn TP.HCM màu xanh dương, opacity 25% (1 draw call siêu mượt)
+function addHcmcArterials(scene, roads, y = 4.2) {
+  const pos = [];
+  const idx = [];
+  let vBase = 0;
+  for (const r of roads) {
+    const pts = r.pts;
+    const hw = (r.w || 20) * 0.5;
+    if (!pts || pts.length < 2) continue;
+    for (let i = 0; i < pts.length; i++) {
+      const p0 = pts[Math.max(0, i - 1)];
+      const p1 = pts[Math.min(pts.length - 1, i + 1)];
+      const dx = p1[0] - p0[0], dy = p1[1] - p0[1];
+      const len = Math.hypot(dx, dy) || 1;
+      const nx = -dy / len, ny = dx / len;
+      const [px, py] = pts[i];
+      pos.push(px + nx * hw, y, -(py + ny * hw));
+      pos.push(px - nx * hw, y, -(py - ny * hw));
+      if (i < pts.length - 1) {
+        const vi = vBase + i * 2;
+        idx.push(vi, vi + 1, vi + 2, vi + 1, vi + 3, vi + 2);
+      }
+    }
+    vBase += pts.length * 2;
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setIndex(idx);
+  const mat = new THREE.MeshBasicMaterial({
+    color: 0x3b82f6,
+    transparent: true,
+    opacity: 0.25,
+    depthWrite: false,
+    depthTest: false,
+    side: THREE.DoubleSide,
+    toneMapped: false,
+  });
+  const mesh = new THREE.Mesh(geo, mat);
+  mesh.renderOrder = 16;
+  scene.add(mesh);
+  return mat;
+}
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+function makeGoldOutline(scene, ring, edgeWidth = 3.2, y = 5) {
+  const pts = [];
+  for (const p of ring) pts.push(p[0], y, -p[1]);
+  pts.push(ring[0][0], y, -ring[0][1]);
+  const lGeo = new LineGeometry(); lGeo.setPositions(pts);
+  const lMat = new LineMaterial({ color: 0xfbbf24, linewidth: edgeWidth, transparent: true, opacity: 0.98, depthTest: false, toneMapped: false });
+  lMat.resolution.set(W, H);
+  const line = new Line2(lGeo, lMat);
+  line.renderOrder = 22;
+  scene.add(line);
+
+  // Vùng khoanh KĐT Sala sáng rực nổi bật trên nền vệ tinh thật (UV khớp 1:1 với ground-near.jpg)
+  const sh = new THREE.Shape();
+  ring.forEach((p, i) => i === 0 ? sh.moveTo(p[0], p[1]) : sh.lineTo(p[0], p[1]));
+  sh.closePath();
+  const fGeo = new THREE.ShapeGeometry(sh);
+  const posAttr = fGeo.attributes.position;
+  const uvArr = new Float32Array(posAttr.count * 2);
+  const nb = G.near;
+  for (let i = 0; i < posAttr.count; i++) {
+    const x = posAttr.getX(i);
+    const yEnu = posAttr.getY(i);
+    uvArr[i * 2 + 0] = (x - nb.x0) / (nb.x1 - nb.x0);
+    uvArr[i * 2 + 1] = (yEnu - nb.y0) / (nb.y1 - nb.y0);
+  }
+  fGeo.setAttribute('uv', new THREE.BufferAttribute(uvArr, 2));
+  const fMat = new THREE.MeshBasicMaterial({
+    map: tNearSat,
+    color: new THREE.Color(1.08, 1.05, 0.96), // sáng nổi bật hơn nền bản đồ tối (-1.5 EV)
+    transparent: true,
+    opacity: 0.0,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+    toneMapped: false,
+  });
+  const spotMesh = new THREE.Mesh(fGeo, fMat);
+  spotMesh.rotation.x = -Math.PI / 2;
+  spotMesh.position.y = 3.2;
+  spotMesh.renderOrder = 14;
+  scene.add(spotMesh);
+
+  // Lớp ánh vàng ấm siêu nhẹ phủ trong vùng khoanh để tăng độ nổi khối
+  const tintMat = new THREE.MeshBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.14, depthWrite: false, side: THREE.DoubleSide });
+  const tintMesh = new THREE.Mesh(fGeo, tintMat);
+  tintMesh.rotation.x = -Math.PI / 2;
+  tintMesh.position.y = 3.5;
+  tintMesh.renderOrder = 15;
+  scene.add(tintMesh);
+
+  return {
+    setSpotlight(s) {
+      fMat.opacity = clamp(s, 0, 1);
+      spotMesh.visible = s > 0.01;
+      tintMat.opacity = 0.12 + 0.08 * clamp(s, 0, 1);
+    }
+  };
+}
+
+// Dải băng đường 3D theo BỀ RỘNG THỰC TẾ (mét) phủ kín mặt đường trên ảnh vệ tinh, vẽ chạy dần 1 chiều A -> B!
+function makeProgressiveRibbon(scene, pts, colorHex, widthM = 46, y = 6.5) {
+  if (!pts || pts.length < 2) return { set() {} };
+  const n = pts.length;
+  const cum = [0];
+  for (let i = 1; i < n; i++) {
+    cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  }
+  const total = cum[n - 1] || 1;
+
+  // Compute smooth perpendicular normals along the polyline
+  const normals = [];
+  for (let i = 0; i < n; i++) {
+    const p0 = pts[Math.max(0, i - 1)];
+    const p1 = pts[Math.min(n - 1, i + 1)];
+    const dx = p1[0] - p0[0], dy = p1[1] - p0[1];
+    const len = Math.hypot(dx, dy) || 1;
+    normals.push([-dy / len, dx / len]);
+  }
+
+  function buildRibbonMesh(halfW, col, yPos, renderOrder, opMax) {
+    const positions = new Float32Array(n * 2 * 3);
+    const uvs = new Float32Array(n * 2 * 2);
+    const indices = [];
+    for (let i = 0; i < n; i++) {
+      const [px, py] = pts[i];
+      const [nx, ny] = normals[i];
+      const u = cum[i] / total;
+      const vi = i * 2;
+      positions[vi * 3 + 0] = px + nx * halfW;
+      positions[vi * 3 + 1] = yPos;
+      positions[vi * 3 + 2] = -(py + ny * halfW);
+      positions[(vi + 1) * 3 + 0] = px - nx * halfW;
+      positions[(vi + 1) * 3 + 1] = yPos;
+      positions[(vi + 1) * 3 + 2] = -(py - ny * halfW);
+      uvs[vi * 2 + 0] = u; uvs[vi * 2 + 1] = 0;
+      uvs[(vi + 1) * 2 + 0] = u; uvs[(vi + 1) * 2 + 1] = 1;
+      if (i < n - 1) {
+        indices.push(vi, vi + 1, vi + 2, vi + 1, vi + 3, vi + 2);
+      }
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    geo.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+    geo.setIndex(indices);
+    const mat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide, toneMapped: false,
+      uniforms: {
+        uColor: { value: new THREE.Color(col) },
+        uProg: { value: 0.0 },
+        uAlpha: { value: opMax },
+      },
+      vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+      fragmentShader: `
+        uniform vec3 uColor;
+        uniform float uProg, uAlpha;
+        varying vec2 vUv;
+        void main() {
+          if (vUv.x > uProg) discard;
+          // Làm mềm nhẹ 2 mép dải đường cho sắc nét, không răng cưa
+          float edge = smoothstep(0.0, 0.12, vUv.y) * smoothstep(1.0, 0.88, vUv.y);
+          float tip = smoothstep(uProg, max(0.0, uProg - 0.015), vUv.x);
+          gl_FragColor = vec4(uColor, uAlpha * edge * tip);
+        }
+      `
+    });
+    const mesh = new THREE.Mesh(geo, mat);
+    mesh.renderOrder = renderOrder;
+    scene.add(mesh);
+    return { mesh, mat };
+  }
+
+  // Lớp viền tối rộng hơn + lớp màu chính phủ kín mặt đường thật
+  const border = buildRibbonMesh(widthM * 0.64, 0x090d14, y - 0.3, 24, 0.82);
+  const core   = buildRibbonMesh(widthM * 0.50, colorHex, y,       25, 0.94);
+
+  return {
+    set(prog, alpha = 1) {
+      const p = clamp(prog, 0, 1);
+      const vis = p > 0.005 && alpha > 0.01;
+      border.mesh.visible = core.mesh.visible = vis;
+      border.mat.uniforms.uProg.value = core.mat.uniforms.uProg.value = p;
+      border.mat.uniforms.uAlpha.value = 0.82 * alpha;
+      core.mat.uniforms.uAlpha.value = 0.94 * alpha;
+    }
+  };
+}
+
+function drawNqsPin(ctx, p, label, a, sc = 1, fontSize = 12.5) {
+  if (a <= 0.01 || !p.vis) return;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(p.x, p.y);
+  ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 2;
+
+  ctx.save();
+  ctx.scale(sc, sc);
+  ctx.fillStyle = '#e8ecf2';
+  ctx.strokeStyle = 'rgba(20,25,35,0.68)';
+  ctx.lineWidth = 1.4;
+  ctx.beginPath();
+  ctx.arc(0, -18, 9.2, Math.PI * 0.78, Math.PI * 2.22);
+  ctx.lineTo(0, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.fillStyle = '#1b2028';
+  ctx.beginPath(); ctx.arc(0, -18, 3.6, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  if (label) {
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = `800 ${fontSize}px "Be Vietnam Pro"`;
+    ctx.lineWidth = 3.6; ctx.strokeStyle = 'rgba(0,0,0,0.94)';
+    const lines = label.split('\n');
+    const lh = fontSize + 3;
+    lines.forEach((ln, idx) => {
+      ctx.strokeText(ln, 0, 3 + idx * lh);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(ln, 0, 3 + idx * lh);
+    });
+  }
+  ctx.restore();
+}
+
+function drawRedStatBar(ctx, x, y, prefix, val, prog, fade) {
+  if (prog <= 0.01 || fade <= 0.01) return;
+  const full = prefix + val;
+  const nChars = Math.max(1, Math.round(full.length * clamp(prog, 0, 1)));
+  const shown = full.slice(0, nChars);
+  ctx.save();
+  ctx.globalAlpha = fade;
+  ctx.font = '800 12.5px "Be Vietnam Pro"';
+  const tw = ctx.measureText(shown).width + 18;
+  ctx.fillStyle = 'rgba(168, 28, 28, 0.94)';
+  ctx.beginPath(); ctx.roundRect(x, y, tw, 25, 4); ctx.fill();
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  const pLen = Math.min(prefix.length, shown.length);
+  const pStr = shown.slice(0, pLen);
+  const vStr = shown.slice(pLen);
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText(pStr, x + 9, y + 13);
+  if (vStr) {
+    ctx.fillStyle = '#ffd166';
+    ctx.fillText(vStr, x + 9 + ctx.measureText(pStr).width, y + 13);
+  }
+  ctx.restore();
+}
+
+// Nhãn tên tuyến đường UỐN CONG BÁM SÁT & NẰM TRỰC TIẾP TRÊN TUYẾN ĐƯỜNG (3D Curved Ribbon Texture)
+function makeCurvedRoadLabel(scene, pts, text, sStartFrac, sEndFrac, bandWidthM = 125, color = '#ffffff', y = 8.2) {
+  if (!pts || pts.length < 2) return { set() {} };
+  const cum = [0];
+  for (let i = 1; i < pts.length; i++) {
+    cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  }
+  const total = cum[cum.length - 1] || 1;
+  const s0 = clamp(sStartFrac, 0, 1) * total;
+  const s1 = clamp(sEndFrac, 0, 1) * total;
+
+  // Lấy mẫu đều N điểm dọc đúng đoạn cong [s0..s1] của tim đường
+  const N = 40;
+  function sampleAt(s) {
+    let idx = 0;
+    while (idx < cum.length - 2 && cum[idx + 1] < s) idx++;
+    const seg = Math.max(1e-6, cum[idx + 1] - cum[idx]);
+    const f = clamp((s - cum[idx]) / seg, 0, 1);
+    return [
+      pts[idx][0] + f * (pts[idx + 1][0] - pts[idx][0]),
+      pts[idx][1] + f * (pts[idx + 1][1] - pts[idx][1]),
+    ];
+  }
+  let sub = [];
+  for (let i = 0; i < N; i++) sub.push(sampleAt(s0 + (s1 - s0) * (i / (N - 1))));
+
+  // Đảo chiều nếu đoạn đường chạy từ phải sang trái để chữ luôn đọc thuận chiều (không lộn ngược)
+  if (sub[N - 1][0] < sub[0][0] - 80) sub.reverse();
+
+  // Tính khoảng cách tích lũy của đoạn cong con để map UV đều, không bị méo chữ
+  const subCum = [0];
+  for (let i = 1; i < N; i++) {
+    subCum.push(subCum[i - 1] + Math.hypot(sub[i][0] - sub[i - 1][0], sub[i][1] - sub[i - 1][1]));
+  }
+  const subLen = subCum[N - 1] || 1;
+
+  // Vẽ chữ sắc nét đúng tỷ lệ khung (subLen / bandWidthM) để chữ không bị kéo dãn
+  const cvH = 192;
+  const cvW = Math.min(2048, Math.max(512, Math.round(cvH * (subLen / bandWidthM))));
+  const cv = document.createElement('canvas');
+  cv.width = cvW; cv.height = cvH;
+  const c = cv.getContext('2d');
+  c.clearRect(0, 0, cvW, cvH);
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  // Tự co cỡ chữ vừa gọn trong chiều dài đoạn đường
+  let fz = 104;
+  c.font = `800 ${fz}px "Be Vietnam Pro"`;
+  while (c.measureText(text).width > cvW * 0.90 && fz > 32) {
+    fz -= 4;
+    c.font = `800 ${fz}px "Be Vietnam Pro"`;
+  }
+  c.lineJoin = 'round';
+  c.lineWidth = Math.max(12, Math.round(fz * 0.22));
+  c.strokeStyle = 'rgba(8, 12, 20, 0.96)';
+  c.strokeText(text, cvW / 2, cvH / 2 + 2);
+  c.fillStyle = color;
+  c.fillText(text, cvW / 2, cvH / 2 + 2);
+
+  const tex = new THREE.CanvasTexture(cv);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+
+  // Dựng lưới dải băng cong 3D bám sát chính giữa tim đường
+  const positions = new Float32Array(N * 2 * 3);
+  const uvs = new Float32Array(N * 2 * 2);
+  const indices = [];
+  const halfW = bandWidthM * 0.5;
+  for (let i = 0; i < N; i++) {
+    const p0 = sub[Math.max(0, i - 1)];
+    const p1 = sub[Math.min(N - 1, i + 1)];
+    const dx = p1[0] - p0[0], dy = p1[1] - p0[1];
+    const len = Math.hypot(dx, dy) || 1;
+    // Normal hướng lên trên (v=1) theo góc nhìn từ trên xuống (ENU: +Y là Bắc)
+    const nx = -dy / len, ny = dx / len;
+    const [px, py] = sub[i];
+    const u = subCum[i] / subLen;
+    const vi = i * 2;
+    // v=0 (mép dưới chữ), v=1 (mép trên chữ)
+    positions[vi * 3 + 0] = px - nx * halfW;
+    positions[vi * 3 + 1] = y;
+    positions[vi * 3 + 2] = -(py - ny * halfW);
+    positions[(vi + 1) * 3 + 0] = px + nx * halfW;
+    positions[(vi + 1) * 3 + 1] = y;
+    positions[(vi + 1) * 3 + 2] = -(py + ny * halfW);
+    uvs[vi * 2 + 0] = u; uvs[vi * 2 + 1] = 0;
+    uvs[(vi + 1) * 2 + 0] = u; uvs[(vi + 1) * 2 + 1] = 1;
+    if (i < N - 1) indices.push(vi, vi + 1, vi + 2, vi + 1, vi + 3, vi + 2);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  geo.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+  geo.setIndex(indices);
+  const mat = new THREE.MeshBasicMaterial({
+    map: tex,
+    transparent: true,
+    opacity: 0,
+    depthWrite: false,
+    depthTest: false,
+    side: THREE.DoubleSide,
+    toneMapped: false,
+  });
+  const mesh = new THREE.Mesh(geo, mat);
+  mesh.renderOrder = 28;
+  scene.add(mesh);
+  return {
+    set(a) {
+      mat.opacity = clamp(a, 0, 1);
+      mesh.visible = a > 0.01;
+    }
+  };
+}
+
+const roadObjs = {};
+const roadLabels = {};
+let salaSpotlight = null;
+let groundLayers = null;
+
+await initScene({
+  id: 4,
+  title: 'NQS Cảnh 4 · 0:00–0:29.50 · Vị trí chiến lược & Giao thông (Map -1.5 EV · Sala Spotlight)',
+  duration: 29.50,
+  audioStart: 0.0,
+  keyframes: [
+    // 0.0 -> 4.6s: Hook câu hỏi trên nền KĐT Sala
+    { t: 0.00,  yaw: 0,   el: 84, distKm: 4.4,  ox: 200,   oy: 0    },
+    { t: 4.50,  yaw: 0,   el: 82, distKm: 4.8,  ox: 120,   oy: 40   },
+    // 4.6 -> 15.2s: Giao lộ Mai Chí Thọ – Nguyễn Cơ Thạch, nghiêng nhẹ 3D thấy trọn 2 trục huyết mạch
+    { t: 10.50, yaw: -8,  el: 72, distKm: 5.5,  ox: -80,   oy: 120  },
+    { t: 15.00, yaw: -10, el: 68, distKm: 6.4,  ox: -550,  oy: 220  },
+    // 15.2 -> 22.8s: Nghiêng góc 3D (el=62°) ôm trọn Sala -> Hầm Sông Sài Gòn & Cầu Ba Son -> Quận 1
+    { t: 17.50, yaw: -12, el: 62, distKm: 7.6,  ox: -980,  oy: 300  },
+    { t: 22.80, yaw: -10, el: 62, distKm: 7.8,  ox: -920,  oy: 320  },
+    // 22.8 -> 29.50s: Lia & xoay camera (yaw=+14°, el=56°) ôm trọn toàn tuyến từ Sala dọc Mai Chí Thọ -> Cao tốc Long Thành
+    { t: 25.40, yaw: 14,  el: 56, distKm: 12.2, ox: 2050,  oy: 1350 },
+    { t: 29.50, yaw: 16,  el: 55, distKm: 12.8, ox: 2250,  oy: 1450 },
+  ],
+  setup(st) {
+    groundLayers = Object.values(st.ground);
+    for (const g of groundLayers) g.mat.color.setScalar(0.64);
+    addHcmcArterials(st.scene, HCMC_ROADS, 4.2);
+    salaSpotlight = makeGoldOutline(st.scene, M.master, 3.2, 5.0);
+    const rdById = {};
+    for (const rd of M.roads) {
+      rdById[rd.id] = rd;
+      roadObjs[rd.id] = makeProgressiveRibbon(st.scene, rd.pts, rd.color, rd.widthM || 46, 6.5);
+    }
+    // 4 nhãn tên tuyến đường UỐN CONG BÁM SÁT TRỰC TIẾP TRÊN TUYẾN ĐƯỜNG (bỏ chữ "Đường" ở đường thường!)
+    roadLabels['mai_chi_tho']     = makeCurvedRoadLabel(st.scene, rdById['mai_chi_tho'].pts,     'ĐẠI LỘ MAI CHÍ THỌ',          0.52, 0.88, 185, '#ffffff', 8.2);
+    roadLabels['nguyen_co_thach'] = makeCurvedRoadLabel(st.scene, rdById['nguyen_co_thach'].pts, 'NGUYỄN CƠ THẠCH',             0.08, 0.56, 130, '#ffffff', 8.2);
+    roadLabels['cau_ba_son']      = makeCurvedRoadLabel(st.scene, rdById['cau_ba_son'].pts,      'CẦU BA SON',                  0.42, 0.78, 120, '#ffffff', 8.2);
+    roadLabels['cao_toc_ltdg']    = makeCurvedRoadLabel(st.scene, rdById['cao_toc_ltdg'].pts,    'CAO TỐC LONG THÀNH – DẦU GIÂY', 0.03, 0.34, 155, '#ffffff', 8.4);
+  },
+  update(t) {
+    // Khi bắt đầu vẽ tuyến đường (~10.2s): giảm độ sáng map nền xuống -1.5 EV (0.64 -> 0.24),
+    // đồng thời bật vùng khoanh KĐT Sala sáng nổi bật hẳn lên!
+    const dimP = ease((t - 10.2) / 1.1);
+    const mapBright = 0.64 - 0.40 * dimP; // 0.64 -> 0.24 (~ -1.45 EV)
+    if (groundLayers) {
+      for (const g of groundLayers) g.mat.color.setScalar(mapBright);
+    }
+    if (salaSpotlight) {
+      salaSpotlight.setSpotlight(ease((t - 4.2) / 0.9));
+    }
+
+    roadObjs['mai_chi_tho'].set(ease((t - 11.0) / 2.4), 1);
+    roadObjs['nguyen_co_thach'].set(ease((t - 12.6) / 1.8), 1);
+    roadObjs['cau_ba_son'].set(ease((t - 17.6) / 2.0), 1);
+    roadObjs['cao_toc_ltdg'].set(ease((t - 24.4) / 2.4), 1);
+
+    roadLabels['mai_chi_tho'].set(ease((t - 12.0) / 0.8));
+    roadLabels['nguyen_co_thach'].set(ease((t - 13.2) / 0.8));
+    roadLabels['cau_ba_son'].set(ease((t - 18.4) / 0.8));
+    roadLabels['cao_toc_ltdg'].set(ease((t - 25.4) / 0.9));
+  },
+  overlay(t, ctx, st) {
+    // 1. Hook mở đầu (0.0 -> 4.6s)
+    const hookFade = 1 - ease((t - 4.0) / 0.6);
+    if (hookFade > 0.01) {
+      ctx.fillStyle = `rgba(10, 14, 22, ${0.58 * hookFade})`;
+      ctx.fillRect(0, 0, W, H);
+      ctx.save();
+      ctx.globalAlpha = hookFade;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.shadowColor = 'rgba(0,0,0,0.88)'; ctx.shadowBlur = 18;
+      const s1 = easeOutBack((t - 0.15) / 0.45);
+      const s2 = easeOutBack((t - 0.90) / 0.45);
+      const s3 = easeOutBack((t - 1.75) / 0.45);
+      if (s1 > 0.01) {
+        ctx.save(); ctx.translate(W / 2, 415); ctx.scale(Math.min(1.06, s1), Math.min(1.06, s1));
+        ctx.font = '800 25px "Be Vietnam Pro"'; ctx.fillStyle = '#e2e8f0';
+        ctx.fillText('LÝ DO NÀO KHIẾN', 0, 0);
+        ctx.restore();
+      }
+      if (s2 > 0.01) {
+        ctx.save(); ctx.translate(W / 2, 470); ctx.scale(Math.min(1.06, s2), Math.min(1.06, s2));
+        ctx.font = '800 48px "Be Vietnam Pro"'; ctx.fillStyle = '#ffd166';
+        ctx.fillText('KĐT SALA', 0, 0);
+        ctx.restore();
+      }
+      if (s3 > 0.01) {
+        ctx.save(); ctx.translate(W / 2, 526); ctx.scale(Math.min(1.05, s3), Math.min(1.05, s3));
+        ctx.font = '800 23px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+        ctx.fillText('HẤP DẪN GIỚI THƯỢNG LƯU?', 0, 0);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+
+    // 2. Ghim bản đồ bật đúng nhịp lời đọc (ẩn ghim caotoc vì tên đã nằm cong trực tiếp trên cao tốc)
+    const pinTimes = { sala: 4.6, ham: 17.0, bason: 18.4, q1: 19.6 };
+    for (const pn of M.pins) {
+      if (pinTimes[pn.id] === undefined) continue;
+      const a = ease((t - pinTimes[pn.id]) / 0.55);
+      if (a > 0.01) {
+        const p = st.project(pn.pos[0], pn.pos[1], 10);
+        drawNqsPin(ctx, p, pn.name, a, pn.sc, pn.id === 'sala' ? 13 : 11.5);
+      }
+    }
+
+    // 3. 3 Thanh thông số đỏ góc trên trái
+    drawRedStatBar(ctx, 18, 72,  '01 · VỊ TRÍ: ',    'GIAO LỘ MAI CHÍ THỌ – NGUYỄN CƠ THẠCH', (t - 10.6) / 1.2, 1);
+    drawRedStatBar(ctx, 18, 105, 'KẾT NỐI QUẬN 1: ', '5 PHÚT (HẦM THỦ THIÊM · CẦU BA SON)',   (t - 16.4) / 1.2, 1);
+    drawRedStatBar(ctx, 18, 138, 'KẾT NỐI VÙNG: ',   'CAO TỐC TP.HCM – LONG THÀNH – DẦU GIÂY',(t - 24.4) / 1.2, 1);
+  }
+});
+</script></body></html>

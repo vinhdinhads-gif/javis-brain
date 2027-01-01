@@ -1,0 +1,262 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 1 – Intro: Đô thị sinh thái → TP. Hồ Chí Minh (0:00–0:19.40)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,600;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+<style>
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; background: #121418; }
+  #stage canvas { position: absolute; left: 0; top: 0; width: 540px; height: 960px; }
+</style></head>
+<body><div id="wrap"><div id="stage"></div><div id="ui"></div></div>
+<script type="module">
+const W = 540, H = 960;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const easeOutCubic = x => { x = clamp(x, 0, 1); return 1 - Math.pow(1 - x, 3); };
+const easeOutBack = x => { x = clamp(x, 0, 1); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const loadImg = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+
+await document.fonts.load('800 32px "Be Vietnam Pro"', 'ẬỜƯĐôthịsinhtháiTP.HồChíMinhGiớisiêugiàu');
+await document.fonts.load('italic 700 32px "Be Vietnam Pro"', 'ẬỜƯĐôthịsinhthái');
+const [imMB, imPD, imGN] = await Promise.all([
+  'assets/photos/marina_bay.jpg', 'assets/photos/pudong.jpg', 'assets/photos/gangnam.jpg'
+].map(loadImg));
+
+const stage = document.getElementById('stage');
+const PR = window.__PR || 2;
+const bgCv = Object.assign(document.createElement('canvas'), { width: W * PR, height: H * PR });
+const fgCv = Object.assign(document.createElement('canvas'), { width: W * PR, height: H * PR });
+stage.appendChild(bgCv); stage.appendChild(fgCv);
+const bg = bgCv.getContext('2d'); bg.scale(PR, PR);
+const fg = fgCv.getContext('2d'); fg.scale(PR, PR);
+
+function drawGrid(ctx) {
+  ctx.fillStyle = '#121418';
+  ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(255,255,255,0.045)';
+  ctx.lineWidth = 1;
+  const step = 36;
+  ctx.beginPath();
+  for (let x = 0; x <= W; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+  for (let y = 0; y <= H; y += step) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+  ctx.stroke();
+  const vg = ctx.createRadialGradient(W / 2, H / 2, 120, W / 2, H / 2, 620);
+  vg.addColorStop(0, 'rgba(0,0,0,0)');
+  vg.addColorStop(1, 'rgba(0,0,0,0.62)');
+  ctx.fillStyle = vg;
+  ctx.fillRect(0, 0, W, H);
+}
+
+function drawAirplane(ctx, x, y, angRad, sc) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(angRad);
+  ctx.scale(sc, sc);
+  ctx.shadowColor = 'rgba(0,0,0,0.6)';
+  ctx.shadowBlur = 14;
+  ctx.fillStyle = '#f1f5f9';
+  ctx.beginPath();
+  ctx.moveTo(34, 0);
+  ctx.quadraticCurveTo(22, -4.5, 6, -5);
+  ctx.lineTo(-10, -32); ctx.lineTo(-18, -32); ctx.lineTo(-9, -5);
+  ctx.lineTo(-24, -4); ctx.lineTo(-32, -14); ctx.lineTo(-36, -14); ctx.lineTo(-31, -2);
+  ctx.lineTo(-31, 2); ctx.lineTo(-36, 14); ctx.lineTo(-32, 14); ctx.lineTo(-24, 4);
+  ctx.lineTo(-9, 5); ctx.lineTo(-18, 32); ctx.lineTo(-10, 32);
+  ctx.lineTo(6, 5); ctx.quadraticCurveTo(22, 4.5, 34, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawPolaroid(ctx, img, cx, cy, w, h, rotDeg, title, p) {
+  if (p <= 0.001) return;
+  const s = easeOutBack(p);
+  const a = ease(p * 1.4);
+  const dy = (1 - easeOutCubic(p)) * 70;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(cx, cy + dy);
+  ctx.rotate(rotDeg * Math.PI / 180);
+  ctx.scale(s, s);
+
+  // Drop shadow + white Polaroid border
+  ctx.shadowColor = 'rgba(0,0,0,0.65)';
+  ctx.shadowBlur = 22; ctx.shadowOffsetY = 10;
+  ctx.fillStyle = '#f8fafc';
+  ctx.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 30);
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+
+  // Image cover
+  const ir = Math.max(w / img.width, h / img.height);
+  const iw = img.width * ir, ih = img.height * ir;
+  ctx.save();
+  ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.clip();
+  ctx.drawImage(img, -iw / 2, -ih / 2, iw, ih);
+  const tg = ctx.createLinearGradient(0, -h / 2, 0, h / 2);
+  tg.addColorStop(0, 'rgba(0,0,0,0.16)');
+  tg.addColorStop(0.5, 'rgba(0,0,0,0.36)');
+  tg.addColorStop(1, 'rgba(0,0,0,0.22)');
+  ctx.fillStyle = tg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.restore();
+
+  // Gold-outlined bold label across center (NQS style)
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = '800 18px "Be Vietnam Pro"';
+  ctx.lineWidth = 4.5; ctx.strokeStyle = 'rgba(10,12,18,0.88)';
+  ctx.strokeText(title, 0, 2);
+  ctx.fillStyle = '#ffd166';
+  ctx.fillText(title, 0, 2);
+
+  // Source tag top-right
+  ctx.font = '600 9px "Be Vietnam Pro"';
+  ctx.textAlign = 'right'; ctx.fillStyle = 'rgba(255,255,255,0.72)';
+  ctx.fillText('Minh họa', w / 2 - 4, -h / 2 - 14);
+
+  // Metallic paperclip top-left
+  ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.roundRect(-w / 2 + 12, -h / 2 - 22, 14, 34, 7);
+  ctx.stroke();
+  ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.roundRect(-w / 2 + 15, -h / 2 - 16, 8, 22, 4);
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+const easeInCubic = x => { x = clamp(x, 0, 1); return x * x * x; };
+const easeOutBounce = x => {
+  x = clamp(x, 0, 1);
+  const n1 = 7.5625, d1 = 2.75;
+  if (x < 1 / d1) return n1 * x * x;
+  if (x < 2 / d1) return n1 * (x -= 1.5 / d1) * x + 0.75;
+  if (x < 2.5 / d1) return n1 * (x -= 2.25 / d1) * x + 0.9375;
+  return n1 * (x -= 2.625 / d1) * x + 0.984375;
+};
+
+function render(t) {
+  const blurAmt = ease((t - 13.9) / 0.85) * 9;
+  bg.save();
+  bg.clearRect(0, 0, W, H);
+  if (blurAmt > 0.1) bg.filter = `blur(${blurAmt.toFixed(1)}px)`;
+  drawGrid(bg);
+
+  // Phase 1 (0.0 -> 3.0s):
+  //   0.00 -> 1.75s: Máy bay bay chéo từ dưới-trái lên trên-phải, KÉO dòng chữ "Đô thị sinh thái" bay ở phía sau.
+  //   Đúng t = 1.75s: Dòng chữ chạm CHÍNH GIỮA khung hình (270, 390) -> TÁCH khỏi máy bay!
+  //   1.75 -> 2.95s: Máy bay KHÔNG dừng mà bay tiếp ra góc trên-phải;
+  //                  Dòng chữ vừa tách sẽ RỚT XUỐNG (390 -> 425) và xoay về NẰM NGANG ngay hàng (0°).
+  //   Từ 4.2s trở đi: Hai dòng chữ phía dưới ("VỊ THẾ CỦA" & "GIỚI TINH HOA") hiện lên hoàn chỉnh bộ chữ.
+  const T_DETACH = 1.75;
+  const dxVec = 460, dyVec = -599;
+  const ang = Math.atan2(dyVec, dxVec); // ~ -52.5°
+  const trailDx = -125, trailDy = 163;  // chữ bay ngay phía sau đuôi máy bay theo đúng góc bay
+
+  // Vị trí máy bay đi liên tục theo trục chéo
+  const pPlane = t / T_DETACH; // 0 tại t=0, 1 tại t=1.75s (lúc chữ vào chính giữa)
+  const ax = -65 + pPlane * dxVec;
+  const ay = 826 + pPlane * dyVec;
+  if (ax < W + 90 && ay > -90) {
+    drawAirplane(bg, ax, ay, ang, 1.38);
+  }
+
+  // Dòng chữ "Đô thị sinh thái" + 2 dòng phía dưới
+  if (t < T_DETACH) {
+    // Đang bay bám phía sau máy bay
+    const tx = ax + trailDx;
+    const ty = ay + trailDy;
+    bg.save();
+    bg.translate(tx, ty);
+    bg.rotate(ang);
+    bg.textAlign = 'center'; bg.textBaseline = 'middle';
+    bg.font = 'italic 700 26px "Be Vietnam Pro"';
+    bg.fillStyle = '#f5c451';
+    bg.fillText('“Đô thị sinh thái”', 0, 0);
+    bg.restore();
+  } else {
+    // Đã tách khỏi máy bay tại (270, 390): rớt xuống (390 -> 425) & xoay ngang về 0°
+    const dropP = clamp((t - T_DETACH) / 0.95, 0, 1);
+    const dropY = 390 + easeOutBounce(dropP) * 35;
+    const dropRot = ang * (1 - easeOutCubic(dropP));
+
+    const p2 = ease((t - 4.2) / 0.50);
+    const p3 = ease((t - 5.4) / 0.55);
+    const slideUp = ease((t - 7.3) / 0.75);
+    const baseY = (dropP < 1 ? dropY : 425) - slideUp * 250;
+
+    bg.save();
+    bg.textAlign = 'center'; bg.textBaseline = 'middle';
+
+    // Dòng 1: "Đô thị sinh thái"
+    bg.save();
+    bg.translate(W / 2, baseY);
+    bg.rotate(dropRot);
+    bg.font = 'italic 700 26px "Be Vietnam Pro"';
+    bg.fillStyle = '#f5c451';
+    bg.fillText('“Đô thị sinh thái”', 0, 0);
+    bg.restore();
+
+    // Dòng 2 & 3 hiện lên phía dưới sau khi dòng 1 đã nằm ngay hàng
+    if (p2 > 0.01) {
+      bg.globalAlpha = p2;
+      bg.font = '800 22px "Be Vietnam Pro"';
+      bg.fillStyle = '#e2e8f0';
+      bg.fillText('VỊ THẾ CỦA', W / 2, baseY + 36);
+    }
+    if (p3 > 0.01) {
+      bg.globalAlpha = p3;
+      bg.font = '800 28px "Be Vietnam Pro"';
+      bg.fillStyle = '#ffd166';
+      bg.fillText('“GIỚI TINH HOA”', W / 2, baseY + 72);
+    }
+    bg.restore();
+  }
+
+  // Phase 3 (8.0 -> 19.40s): 3 Polaroids cascade in synced to voiceover
+  drawPolaroid(bg, imMB, 235, 395, 290, 175, -2.5, 'MARINA BAY · SINGAPORE', (t - 8.1)  / 0.65);
+  drawPolaroid(bg, imPD, 315, 535, 290, 175,  2.2, 'PHỐ ĐÔNG · THƯỢNG HẢI',  (t - 10.0) / 0.65);
+  drawPolaroid(bg, imGN, 215, 680, 290, 175, -1.8, 'GANGNAM · SEOUL',        (t - 11.8) / 0.65);
+
+  bg.restore();
+
+  // Foreground (unblurred) Phase 4 (14.0 -> 19.40s): "TP. HỒ CHÍ MINH / BIỂU TƯỢNG SỐNG CỦA / GIỚI SIÊU GIÀU"
+  fg.clearRect(0, 0, W, H);
+  const fDim = ease((t - 13.9) / 0.65);
+  if (fDim > 0.01) {
+    fg.fillStyle = `rgba(10, 12, 18, ${0.50 * fDim})`;
+    fg.fillRect(0, 0, W, H);
+
+    const s1 = easeOutBack((t - 14.2) / 0.45);
+    const s2 = easeOutBack((t - 15.6) / 0.45);
+    const s3 = easeOutBack((t - 17.2) / 0.50);
+
+    fg.save();
+    fg.textAlign = 'center'; fg.textBaseline = 'middle';
+    fg.shadowColor = 'rgba(0,0,0,0.85)'; fg.shadowBlur = 18;
+
+    if (s1 > 0.01) {
+      fg.save(); fg.translate(W / 2, 420); fg.scale(Math.min(1.06, s1), Math.min(1.06, s1));
+      fg.font = '800 40px "Be Vietnam Pro"'; fg.fillStyle = '#ffffff';
+      fg.fillText('TP. HỒ CHÍ MINH', 0, 0);
+      fg.restore();
+    }
+    if (s2 > 0.01) {
+      fg.save(); fg.translate(W / 2, 474); fg.scale(Math.min(1.05, s2), Math.min(1.05, s2));
+      fg.font = '800 24px "Be Vietnam Pro"'; fg.fillStyle = '#e2e8f0';
+      fg.fillText('BIỂU TƯỢNG SỐNG CỦA', 0, 0);
+      fg.restore();
+    }
+    if (s3 > 0.01) {
+      fg.save(); fg.translate(W / 2, 528); fg.scale(Math.min(1.06, s3), Math.min(1.06, s3));
+      fg.font = '800 35px "Be Vietnam Pro"'; fg.fillStyle = '#ffd166';
+      fg.fillText('“GIỚI SIÊU GIÀU”', 0, 0);
+      fg.restore();
+    }
+    fg.restore();
+  }
+}
+
+window.__S = { id: 1, duration: 19.40, audioStart: 0.0 };
+window.renderAt = t => { render(t); return {}; };
+render(0);
+window.READY = 1;
+</script></body></html>

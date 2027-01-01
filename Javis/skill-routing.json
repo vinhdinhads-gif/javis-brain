@@ -3,7 +3,7 @@
  "skills": {
   "javis-builder": {
    "learned": [],
-   "shown": 161,
+   "shown": 164,
    "used": 0
   },
   "html-to-webcake": {
@@ -48,7 +48,7 @@
   },
   "ops-don-dung-luong-o-c": {
    "learned": [],
-   "shown": 138,
+   "shown": 142,
    "used": 0
   },
   "video": {
@@ -73,7 +73,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 46,
+   "shown": 47,
    "used": 0
   },
   "design-web-artifacts-builder": {
@@ -83,7 +83,7 @@
   },
   "query-wiki": {
    "learned": [],
-   "shown": 51,
+   "shown": 53,
    "used": 0
   },
   "dev-skill-creator": {
@@ -118,7 +118,7 @@
   },
   "finance-ke-toan-misa": {
    "learned": [],
-   "shown": 37,
+   "shown": 38,
    "used": 0
   },
   "dev-build-agent": {
@@ -168,7 +168,7 @@
   },
   "dev-agent-self-evaluation": {
    "learned": [],
-   "shown": 75,
+   "shown": 77,
    "used": 0
   },
   "sales-team-pipeline": {
@@ -203,7 +203,7 @@
   },
   "legal-contract-review": {
    "learned": [],
-   "shown": 2,
+   "shown": 5,
    "used": 0
   },
   "design-brand-review": {
@@ -258,17 +258,17 @@
   },
   "video-fk-sound-design": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "ads-chay-chuyen-doi-du-an-bds": {
    "learned": [],
-   "shown": 58,
+   "shown": 62,
    "used": 0
   },
   "content-kich-ban-video-bds": {
    "learned": [],
-   "shown": 53,
+   "shown": 59,
    "used": 0
   },
   "ads-google": {
@@ -278,7 +278,7 @@
   },
   "plan-lap-media-du-an-bds": {
    "learned": [],
-   "shown": 52,
+   "shown": 53,
    "used": 0
   },
   "content-copy-editing": {
@@ -288,12 +288,12 @@
   },
   "content-community-marketing": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "video-fk-gen-chain-videos": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "video-fk-create-project": {
@@ -318,7 +318,7 @@
   },
   "video-fk-doctor": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "video-fk-character-bible": {
@@ -348,7 +348,7 @@
   },
   "video-fk-gen-tts-template": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "video-fk-gen-narrator": {
@@ -368,7 +368,7 @@
   },
   "video-fk-switch-project": {
    "learned": [],
-   "shown": 4,
+   "shown": 5,
    "used": 0
   },
   "video-fk-add-material": {
@@ -388,7 +388,7 @@
   },
   "video-fk-research": {
    "learned": [],
-   "shown": 9,
+   "shown": 11,
    "used": 0
   },
   "video-fk-youtube-upload": {
@@ -433,7 +433,7 @@
   },
   "ads-setup": {
    "learned": [],
-   "shown": 34,
+   "shown": 37,
    "used": 0
   },
   "content-engine": {
@@ -463,7 +463,7 @@
   },
   "video-fk-youtube-seo": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "dev-test-driven-development": {
@@ -473,7 +473,7 @@
   },
   "video-fk-monitor": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "sales-update-opportunity": {
@@ -508,7 +508,7 @@
   },
   "video-fk-dashboard": {
    "learned": [],
-   "shown": 5,
+   "shown": 7,
    "used": 0
   },
   "seo-audit": {
@@ -558,7 +558,7 @@
   },
   "video-fk-upload-image": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "video-fk-camera-guide": {
@@ -592,6 +592,71 @@
    "used": 0
   },
   "video-fk-thumbnail": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-use": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "seo-google": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "data-attribution": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-tong-quat": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-concat": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-remotion-best-practices": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-kho-hieu-ung": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "video-dung-web-can-ho-3d": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-gan-mo-hinh-3d-len-ban-do": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-metro-route-3d": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-nguoi-quan-sat": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-autoedit": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-talking-head": {
    "learned": [],
    "shown": 1,
    "used": 0

@@ -1,0 +1,1070 @@
+{
+  "version": 1,
+  "historyId": "24b85649-0603-4129-9165-8d02df221a54",
+  "currentRevision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+  "pendingChanges": false,
+  "files": {
+    "assets/can.jpg": {
+      "hash": "304b6b60503c6d1c272c6ce24fff00fd0ad7a34c49084f2ab62dcb55e5d36548",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\30\\304b6b60503c6d1c272c6ce24fff00fd0ad7a34c49084f2ab62dcb55e5d36548"
+    },
+    "assets/l00.mp3": {
+      "hash": "bca562a0bfbd15165a64f1ba9ed1696ad53dbbced63a4cab55a59ff534cffbd4",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\bc\\bca562a0bfbd15165a64f1ba9ed1696ad53dbbced63a4cab55a59ff534cffbd4"
+    },
+    "assets/l01.mp3": {
+      "hash": "315f02075f994730c4d8964435354432114d30f40a60f7a262e23d007300594d",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\31\\315f02075f994730c4d8964435354432114d30f40a60f7a262e23d007300594d"
+    },
+    "assets/l02.mp3": {
+      "hash": "77cd722f9b25277683d653dceaea18fb9c9fc534c1fcd5192701c7e034af60df",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\77\\77cd722f9b25277683d653dceaea18fb9c9fc534c1fcd5192701c7e034af60df"
+    },
+    "assets/l03.mp3": {
+      "hash": "710ce60f79c83605d96d5bdf21b6fff0e9ee5492c62105700bd7c57664bfee63",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\71\\710ce60f79c83605d96d5bdf21b6fff0e9ee5492c62105700bd7c57664bfee63"
+    },
+    "assets/l04.mp3": {
+      "hash": "df0089697570f1fefef58cd2719264af228b8798c0cdc402f65a5a545a8cb556",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\df\\df0089697570f1fefef58cd2719264af228b8798c0cdc402f65a5a545a8cb556"
+    },
+    "assets/l05.mp3": {
+      "hash": "ff3491ff2907a9782e62233eb63cf6a49abbf63492846fdec022703abbe426d5",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\ff\\ff3491ff2907a9782e62233eb63cf6a49abbf63492846fdec022703abbe426d5"
+    },
+    "assets/l06.mp3": {
+      "hash": "5f6a68af863bd88e0744fa515a938feaec98b0da7e0dba1e9b1d9b123e0c618e",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\5f\\5f6a68af863bd88e0744fa515a938feaec98b0da7e0dba1e9b1d9b123e0c618e"
+    },
+    "assets/l07.mp3": {
+      "hash": "2931f6d46ff0bed1da2b825e2581f577e55c0d3b14bd359064faa10dd9a1c2d8",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\29\\2931f6d46ff0bed1da2b825e2581f577e55c0d3b14bd359064faa10dd9a1c2d8"
+    },
+    "assets/l08.mp3": {
+      "hash": "1821bc2b73dc11a4c9b7f42da615983f1b3c0ff7516388ea082dd375cca20aff",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\18\\1821bc2b73dc11a4c9b7f42da615983f1b3c0ff7516388ea082dd375cca20aff"
+    },
+    "assets/l09.mp3": {
+      "hash": "047d6b1d0993e002b4d29ddd8905677161493aa88e1790903e7e267763d6e342",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\04\\047d6b1d0993e002b4d29ddd8905677161493aa88e1790903e7e267763d6e342"
+    },
+    "assets/l10.mp3": {
+      "hash": "6cb3a9f9b6e679725987339454cd64810f251c36fd582d7d5a8fe4fd750f1b38",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\6c\\6cb3a9f9b6e679725987339454cd64810f251c36fd582d7d5a8fe4fd750f1b38"
+    },
+    "assets/l11.mp3": {
+      "hash": "3b4c8bb0d2a3e02e3be0f96deda56efb225c5597e1d87a6e70870573d7c6d1f8",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\3b\\3b4c8bb0d2a3e02e3be0f96deda56efb225c5597e1d87a6e70870573d7c6d1f8"
+    },
+    "assets/l12.mp3": {
+      "hash": "1254198c2cabafbdc811aa1fdcc4030b945e21512f13c4ac6f2bb6ed029f5166",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\12\\1254198c2cabafbdc811aa1fdcc4030b945e21512f13c4ac6f2bb6ed029f5166"
+    },
+    "assets/mat-bang-tang-22-penthouse-duplex-s1.jpg": {
+      "hash": "2b022f7b3763583727b1a7512d5409b08031b60caa59dbc2d93413ee0f625648",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\2b\\2b022f7b3763583727b1a7512d5409b08031b60caa59dbc2d93413ee0f625648"
+    },
+    "assets/penthouse-ban-cong-view-song.jpg": {
+      "hash": "7a8fd82fdcab886045d4d1fdaeae5a146ceb55408095d497c9ef0a912c02251b",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\7a\\7a8fd82fdcab886045d4d1fdaeae5a146ceb55408095d497c9ef0a912c02251b"
+    },
+    "assets/penthouse-phong-khach-thong-tang.jpg": {
+      "hash": "f022d5c9eb21461249fe1a97d12c7e50ad19dbee39fe1f780267b9fc9851759e",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\f0\\f022d5c9eb21461249fe1a97d12c7e50ad19dbee39fe1f780267b9fc9851759e"
+    },
+    "assets/penthouse-phong-ngu-view-dem.jpg": {
+      "hash": "c117a36e95410d803f8463c8fa73cd37d08127aaa01c6d529a8bd840fdc3fed0",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c1\\c117a36e95410d803f8463c8fa73cd37d08127aaa01c6d529a8bd840fdc3fed0"
+    },
+    "assets/phoi-canh-spana-tower-song-cam-le.jpg": {
+      "hash": "5de366543062af9baaa4724806171a0019baed09db7e9bab3493699a0bc60fe1",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\5d\\5de366543062af9baaa4724806171a0019baed09db7e9bab3493699a0bc60fe1"
+    },
+    "assets/sat17.jpg": {
+      "hash": "1c0647efd77f27078d89a807e8913c0e97f2543a3f8fa57671703148cbabfea1",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\1c\\1c0647efd77f27078d89a807e8913c0e97f2543a3f8fa57671703148cbabfea1"
+    },
+    "assets/view-song-cam-le-cau-hoa-xuan.jpg": {
+      "hash": "a36743fbac30054fcc747df093117b2eb3bdb9bd29e1ad0b9ad9017e681c73fe",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a3\\a36743fbac30054fcc747df093117b2eb3bdb9bd29e1ad0b9ad9017e681c73fe"
+    },
+    "assets/voice.mp3": {
+      "hash": "49e0f83a54632a6f7208daf30bddbefa30e21b487a3f8351dc044d05f70f33fe",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\49\\49e0f83a54632a6f7208daf30bddbefa30e21b487a3f8351dc044d05f70f33fe"
+    },
+    "dung.py": {
+      "hash": "a2deb2498d99f06268f1dd69f57bf3ad677de48750a40c80c10dab905f419e78",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a2\\a2deb2498d99f06268f1dd69f57bf3ad677de48750a40c80c10dab905f419e78"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "a8f9e9a69640d959f2e22c5518b3fd7c5f8036ff2a52ea091a90ce7173206f1f",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a8\\a8f9e9a69640d959f2e22c5518b3fd7c5f8036ff2a52ea091a90ce7173206f1f"
+    },
+    "package.json": {
+      "hash": "4357c5d80f2e74485f58100fcd4d40a03d3c63e93d4daf6064697acd03536022",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\43\\4357c5d80f2e74485f58100fcd4d40a03d3c63e93d4daf6064697acd03536022"
+    },
+    "khung-xem-thu/tong-hop.jpg": {
+      "hash": "7eb4a07d28c4cbf92e6085c89ea2526019a3dffa4038ceca7e925218e9941ada",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\7e\\7eb4a07d28c4cbf92e6085c89ea2526019a3dffa4038ceca7e925218e9941ada"
+    },
+    "khung-xem-thu/ba-muc-gia.png": {
+      "hash": "cc4c0320bc0c20765123a38f1114b146fbd7a8d17195bb6b3d9f278b7626308d",
+      "content": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\cc\\cc4c0320bc0c20765123a38f1114b146fbd7a8d17195bb6b3d9f278b7626308d"
+    }
+  },
+  "revisions": {
+    "b6ab4607-2a4b-464b-964f-7fb4196b331b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798734129938,
+      "endedAt": 1798734130076,
+      "files": {
+        "assets/l00.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\8f\\8fa5c1e78c8d2d534f748c5f596c67a2960587d1934692e12a0f9e1495cf92de",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\22\\224e4854ff3fc1404561a9201360c9361f2c2083edc30edc2b19787801f6dd7c"
+        },
+        "assets/l01.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\1d\\1d7595aca671a47918b91d2f6efa715a6700b898c338383530ced9d26663f44b",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c9\\c93cd15f498a8c656ac718604957954b7f78380413601a296916c94819087a58"
+        },
+        "assets/l02.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\37\\37e12104c53e83513c5ef5e01bd78d5e306931ca641f61a156144957911d9ffc",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\85\\8501696d042579e74ce4569608ccc1cc1d21ea81e344db0fe1a772a26953d452"
+        },
+        "assets/l03.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\4c\\4c3fc4136182620be909fdfae17209b60fb6b15fe22ee7f4fb2377a86cf7aa40",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\75\\75094b5b2a876256e53b20a2cfeebd24f9e6d26fb4f00d998b5110b6b3434fd6"
+        },
+        "assets/l04.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c7\\c7d3e5efba62e0eb8188779b671f64389258ce35ca9cae8706c6c17118e83b25",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\8b\\8b721cbacc435452fffb3b6f6df2542c76c26012512aa4a2671591c0525fe117"
+        },
+        "assets/l05.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\6f\\6f52e58e93ed08b6d0fa616fb83b5a21f5918d80aadb672da9951e65df483f46",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c3\\c35ea87fd5347729531d3a4bc876a4831a33e322557537da66ce8540162b051e"
+        },
+        "assets/l06.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a7\\a76ff1812382525b33d36dd1d0a08ed70c0bac333568bfa4786ba301190a8176",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\21\\210616788a5f246025c2bce03ecfe74be107a30d1290527d1912f16b06fc0bd4"
+        },
+        "assets/l07.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\f3\\f3e541b740c7af6522007dbfb3d8c3da1e38b2f5d87683e8b3e6408d377643c8",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\fb\\fb4366daafe0971c07f8476e86881894ee12a3a6d8562fb0ea3a6f630b00e95a"
+        },
+        "assets/l08.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\06\\0653568a1d2751e9f53591c5b2272551d03a2f6b33db7fcd8ed1b700fa43e95c",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\36\\366f850421bca7de1d565bb50eda27a4590971b5af6151ba235ddc2499c770ca"
+        },
+        "assets/l09.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\52\\521d88e38617724103f8a0de9883dbbeb7bc05863208a0fea23c0acf304b8d03",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\27\\27abea9ccf478d0ecd8bdde2eed75baa2b18322d844aaa84fba981df0b7f187f"
+        },
+        "assets/l10.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\f7\\f751e6de44d0a0fbd492ec3d4ff269f7ddea8f8a2c71f85710eb0fef98e8ecf9",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\6e\\6e26f3b6cc9e480bd6ac689148a015b7b254b334a8b03496a4daf77f5943c5da"
+        },
+        "assets/l11.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\1c\\1ca1e6e19c47ed4c8ae4cfacf0a940586f3002c67b763ef899eb1f42f32cde5b",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\1c\\1c13ca3ab3d09e2fa403d175e618a105c1369e94b586f510de732f13847540ec"
+        },
+        "assets/l12.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\05\\05b788f333210130692fb38131c355cd48886e9e765c2d78bea18306b4e6cf83",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\72\\7299c70b665822a78e6a7b1b0fb02925e7c6f1ca083dca0c64f160c57ca5c3da"
+        },
+        "assets/voice.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\3a\\3af4a81d7f51534eb5a758449071374c9cdfa19ef855955f40fcc6d1805c4c5d",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\0a\\0a479be7dfb74baffa015c766998f18ddb43506ac2c2bcfa35fe8042e6b27e96"
+        },
+        "dung.py": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\22\\22c783222a6bcd285085dbcd3ab4710145506dfa05cc5d2b60a3d47946df638d",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\51\\5120468e7593a08771185fb2d511059143ef34149f4c5838cf67172b711a0c5a"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\ad\\ad6e2b71519ed1aa4723b00bd86dbe7ca8a3feff82b1da02e0847c018cd71b66",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\dd\\dd891b5f41fc2225d9ce8740bf3efd2edf9603d6ac2082536239e84a168d7a8c"
+        },
+        "khung-xem-thu/tong-hop.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\30\\30234a5b7f49d8c9c2057f671a0162f686bf75aa86f9cccf4c02b1397b867fe4"
+        }
+      }
+    },
+    "dabd7d27-4b30-4b07-b01e-57239f682fef": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798734196216,
+      "endedAt": 1798734196218,
+      "files": {
+        "khung-xem-thu/tong-hop.jpg": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\30\\30234a5b7f49d8c9c2057f671a0162f686bf75aa86f9cccf4c02b1397b867fe4",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\7e\\7eb4a07d28c4cbf92e6085c89ea2526019a3dffa4038ceca7e925218e9941ada"
+        }
+      }
+    },
+    "6d9d595a-133a-45cd-ab49-cc1bc61e3274": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798734246014,
+      "endedAt": 1798734246111,
+      "files": {
+        "assets/l00.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\22\\224e4854ff3fc1404561a9201360c9361f2c2083edc30edc2b19787801f6dd7c",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\bc\\bca562a0bfbd15165a64f1ba9ed1696ad53dbbced63a4cab55a59ff534cffbd4"
+        },
+        "assets/l01.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c9\\c93cd15f498a8c656ac718604957954b7f78380413601a296916c94819087a58",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\31\\315f02075f994730c4d8964435354432114d30f40a60f7a262e23d007300594d"
+        },
+        "assets/l02.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\85\\8501696d042579e74ce4569608ccc1cc1d21ea81e344db0fe1a772a26953d452",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\77\\77cd722f9b25277683d653dceaea18fb9c9fc534c1fcd5192701c7e034af60df"
+        },
+        "assets/l03.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\75\\75094b5b2a876256e53b20a2cfeebd24f9e6d26fb4f00d998b5110b6b3434fd6",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\71\\710ce60f79c83605d96d5bdf21b6fff0e9ee5492c62105700bd7c57664bfee63"
+        },
+        "assets/l04.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\8b\\8b721cbacc435452fffb3b6f6df2542c76c26012512aa4a2671591c0525fe117",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\df\\df0089697570f1fefef58cd2719264af228b8798c0cdc402f65a5a545a8cb556"
+        },
+        "assets/l05.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\c3\\c35ea87fd5347729531d3a4bc876a4831a33e322557537da66ce8540162b051e",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\ff\\ff3491ff2907a9782e62233eb63cf6a49abbf63492846fdec022703abbe426d5"
+        },
+        "assets/l06.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\21\\210616788a5f246025c2bce03ecfe74be107a30d1290527d1912f16b06fc0bd4",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\5f\\5f6a68af863bd88e0744fa515a938feaec98b0da7e0dba1e9b1d9b123e0c618e"
+        },
+        "assets/l07.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\fb\\fb4366daafe0971c07f8476e86881894ee12a3a6d8562fb0ea3a6f630b00e95a",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\29\\2931f6d46ff0bed1da2b825e2581f577e55c0d3b14bd359064faa10dd9a1c2d8"
+        },
+        "assets/l08.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\36\\366f850421bca7de1d565bb50eda27a4590971b5af6151ba235ddc2499c770ca",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\18\\1821bc2b73dc11a4c9b7f42da615983f1b3c0ff7516388ea082dd375cca20aff"
+        },
+        "assets/l09.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\27\\27abea9ccf478d0ecd8bdde2eed75baa2b18322d844aaa84fba981df0b7f187f",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\04\\047d6b1d0993e002b4d29ddd8905677161493aa88e1790903e7e267763d6e342"
+        },
+        "assets/l10.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\6e\\6e26f3b6cc9e480bd6ac689148a015b7b254b334a8b03496a4daf77f5943c5da",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\6c\\6cb3a9f9b6e679725987339454cd64810f251c36fd582d7d5a8fe4fd750f1b38"
+        },
+        "assets/l11.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\1c\\1c13ca3ab3d09e2fa403d175e618a105c1369e94b586f510de732f13847540ec",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\3b\\3b4c8bb0d2a3e02e3be0f96deda56efb225c5597e1d87a6e70870573d7c6d1f8"
+        },
+        "assets/l12.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\72\\7299c70b665822a78e6a7b1b0fb02925e7c6f1ca083dca0c64f160c57ca5c3da",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\12\\1254198c2cabafbdc811aa1fdcc4030b945e21512f13c4ac6f2bb6ed029f5166"
+        },
+        "assets/voice.mp3": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\0a\\0a479be7dfb74baffa015c766998f18ddb43506ac2c2bcfa35fe8042e6b27e96",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\49\\49e0f83a54632a6f7208daf30bddbefa30e21b487a3f8351dc044d05f70f33fe"
+        },
+        "dung.py": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\51\\5120468e7593a08771185fb2d511059143ef34149f4c5838cf67172b711a0c5a",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a2\\a2deb2498d99f06268f1dd69f57bf3ad677de48750a40c80c10dab905f419e78"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\dd\\dd891b5f41fc2225d9ce8740bf3efd2edf9603d6ac2082536239e84a168d7a8c",
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\a8\\a8f9e9a69640d959f2e22c5518b3fd7c5f8036ff2a52ea091a90ce7173206f1f"
+        },
+        "khung-xem-thu/ba-muc-gia.png": {
+          "before": null,
+          "after": "C:\\Users\\Admin\\.cache\\hyperframes\\history\\24b85649-0603-4129-9165-8d02df221a54\\blobs\\cc\\cc4c0320bc0c20765123a38f1114b146fbd7a8d17195bb6b3d9f278b7626308d"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+      "id": "20d3d3b2-901b-4962-b8b9-7c0ebdf01bbe"
+    },
+    "revisions": {
+      "b6ab4607-2a4b-464b-964f-7fb4196b331b": [
+        {
+          "id": "0f64293d-1158-4b78-9818-cb5a38d600df",
+          "scope": "project",
+          "report": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\checks\\0f64293d-1158-4b78-9818-cb5a38d600df.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798734172581,
+          "contentHash": "b0af392236a2caebfcdcf077a6e6b895d4df67ddba95eb5248a479c0f0e1a928",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "6d9d595a-133a-45cd-ab49-cc1bc61e3274": [
+        {
+          "id": "20d3d3b2-901b-4962-b8b9-7c0ebdf01bbe",
+          "scope": "project",
+          "report": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\checks\\20d3d3b2-901b-4962-b8b9-7c0ebdf01bbe.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798734262244,
+          "contentHash": "b2c49696599d5e1357d1680d235c66d5c3217b041c41b4e330352eb3f754099a",
+          "revision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+          "inputFingerprint": "50dcb1a1e310119d61840735fbc2f3ea576be36ec67ed49b48998af4d4d00a0d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "c0437e80-fa2f-47ba-8cdd-b9dd694bc0e0",
+        "scope": "project",
+        "report": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\checks\\c0437e80-fa2f-47ba-8cdd-b9dd694bc0e0.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798734045747,
+        "contentHash": "1e84a8b2738d165b8afe39c42292c0e2c8a3d48199435e1a245b179cd594e37c",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+      "id": "157656db-ac04-4e37-84b6-8d9ce3786a7d-1"
+    },
+    "revisions": {
+      "b6ab4607-2a4b-464b-964f-7fb4196b331b": [
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-0",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-00-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187190,
+          "contentHash": "743e4747318f74bea246d5fadfbc69764ebf2c1c5146796ed6ab97b127714001",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-1",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-01-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187191,
+          "contentHash": "5c0a6983996f6af3e98039075d74487c3d5a697968c213b92e34de46d696b60b",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-2",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-02-at-19s.png",
+          "time": 19,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187192,
+          "contentHash": "9f65c996616e8f40add9b9d7c9a76b07c50d7a2ea039b701d3a052e6bec19b94",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-3",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-03-at-26s.png",
+          "time": 26,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187193,
+          "contentHash": "7b195bc7078a557fafda36279761d3f71c714fef50b5436148d89ff3cd7a28ef",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-4",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-04-at-33s.png",
+          "time": 33,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187193,
+          "contentHash": "1f7a51f236301a6bfdef4609d141f4763e67a8499dfaf3e107307b24ba773c98",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-5",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-05-at-42s.png",
+          "time": 42,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187194,
+          "contentHash": "ba48d4385cff6347d843f769d9cac35e0643695b117b81fe0146fdcb93646194",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-6",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-06-at-50s.png",
+          "time": 50,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187195,
+          "contentHash": "52d4a67208a65bf69e6d74e14222a8f7d629d0e6e061fff815410ba294a29c54",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-7",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-07-at-60s.png",
+          "time": 60,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187196,
+          "contentHash": "000977b2f65f9cc9f2fc14f2f8160328b966ea81c207cd267ed99da66e6a1160",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-8",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-08-at-68s.png",
+          "time": 68,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187198,
+          "contentHash": "a0caec92ab9730b7d359e355e0f8a7c89d2c8d4e2140d4a10b0b3a19cf23a3eb",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-9",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-09-at-78s.png",
+          "time": 78,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187199,
+          "contentHash": "73577b725e730625c7bc48e1da045d7037c5faf6263839f3316027da2cc8b274",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-10",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-10-at-85s.png",
+          "time": 85,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187200,
+          "contentHash": "274bb94446107245601f0e19912ef6981bd5bcba0fd15c830441069b75d5640b",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-11",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-11-at-93s.png",
+          "time": 93,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187201,
+          "contentHash": "3e5e9b64aa825f78baf30a6684e12db7f22788d3199256b08fa4a2902d68fb36",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-12",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-12-at-101s.png",
+          "time": 101,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187202,
+          "contentHash": "e7b5ca8f4ac3a2761e87db466320baf03a6d1f8a9c4757a3b8b932b0b1130d1a",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "408f1e60-043c-47aa-951c-4595db99d3be-13",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\853a4b3b-287d-4629-98c9-2fda1417a7f7\\frame-13-at-102.45s.png",
+          "time": 102.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734187203,
+          "contentHash": "e7e3d38e7abfad18b60e878435640fc11f8b0ba960e92ffcd3244b563f7cdfac",
+          "revision": "b6ab4607-2a4b-464b-964f-7fb4196b331b",
+          "inputFingerprint": "a1ffaeff4988af08c65fd27e3eda9097b59cb9f92535985b00f57e9b05f07d14",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "dabd7d27-4b30-4b07-b01e-57239f682fef": [
+        {
+          "scope": "full",
+          "id": "6a2e38e1-1001-43ca-9f0d-c095cd1371c5-0",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\7caca497-3e26-4e2d-95eb-7b701ab90018\\frame-00-at-91.5s.png",
+          "time": 91.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734200558,
+          "contentHash": "cc4c0320bc0c20765123a38f1114b146fbd7a8d17195bb6b3d9f278b7626308d",
+          "revision": "dabd7d27-4b30-4b07-b01e-57239f682fef",
+          "inputFingerprint": "45fd5cd90d23fdbafad2aaa504d4e1ccdd6c913b142e4347d91ebbbde9c90be8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6a2e38e1-1001-43ca-9f0d-c095cd1371c5-1",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\7caca497-3e26-4e2d-95eb-7b701ab90018\\frame-01-at-102.45s.png",
+          "time": 102.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734200560,
+          "contentHash": "e7e3d38e7abfad18b60e878435640fc11f8b0ba960e92ffcd3244b563f7cdfac",
+          "revision": "dabd7d27-4b30-4b07-b01e-57239f682fef",
+          "inputFingerprint": "45fd5cd90d23fdbafad2aaa504d4e1ccdd6c913b142e4347d91ebbbde9c90be8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "6d9d595a-133a-45cd-ab49-cc1bc61e3274": [
+        {
+          "scope": "full",
+          "id": "157656db-ac04-4e37-84b6-8d9ce3786a7d-0",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\1d78fb32-8664-4166-9913-f63f66413ee3\\frame-00-at-91.5s.png",
+          "time": 91.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734269255,
+          "contentHash": "4a059d0da8cd303496c34fe3057fe5c5d40af33c5c1c2163a3a36445250262f7",
+          "revision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+          "inputFingerprint": "50dcb1a1e310119d61840735fbc2f3ea576be36ec67ed49b48998af4d4d00a0d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "157656db-ac04-4e37-84b6-8d9ce3786a7d-1",
+          "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\1d78fb32-8664-4166-9913-f63f66413ee3\\frame-01-at-102.45s.png",
+          "time": 102.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798734269256,
+          "contentHash": "e7e3d38e7abfad18b60e878435640fc11f8b0ba960e92ffcd3244b563f7cdfac",
+          "revision": "6d9d595a-133a-45cd-ab49-cc1bc61e3274",
+          "inputFingerprint": "50dcb1a1e310119d61840735fbc2f3ea576be36ec67ed49b48998af4d4d00a0d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-0",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-00-at-6s.png",
+        "time": 6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083912,
+        "contentHash": "74a066eeff1470acfd24c910def0755c63e86fd3d76fb192cca59ad97024df43",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-1",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-01-at-13s.png",
+        "time": 13,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083912,
+        "contentHash": "5fa53ad0dfe2bb5a79fab7880c04c2772ab2398164b3512633c2d3773587b5b2",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-2",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-02-at-19s.png",
+        "time": 19,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083913,
+        "contentHash": "282c52425dd14d3df541bb42c429ef781ce6b28ece6a3ca5592c15c3148fbab1",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-3",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-03-at-26s.png",
+        "time": 26,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083913,
+        "contentHash": "db1c5ac28807daace741a4473f85c07cbac413e30929221747fd56d0a7ad7a9a",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-4",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-04-at-33s.png",
+        "time": 33,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083913,
+        "contentHash": "674d1af869b1e11638225f12a5403fe851321d16d7ca6d2cccd53ec64d184e9a",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-5",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-05-at-42s.png",
+        "time": 42,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083914,
+        "contentHash": "bad5911477e50f0c71ce5a076ee694a782ef5871ea9df2e5acdbe5460773e98d",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-6",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-06-at-50s.png",
+        "time": 50,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083914,
+        "contentHash": "34decd82124ca32d0791ce43c7a1f0f805412a826370107728524b6d577fecfa",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-7",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-07-at-60s.png",
+        "time": 60,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083914,
+        "contentHash": "c2760a3e17d0b983dbb4fb2dc2992d0c3d48c976487f1c11ce56e8e30202cc92",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-8",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-08-at-68s.png",
+        "time": 68,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083915,
+        "contentHash": "59089e14c280398ec598a9e88da729171dc6333ae1a65c00c0df2b561a2eab36",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-9",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-09-at-78s.png",
+        "time": 78,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083916,
+        "contentHash": "cc6242ff8cbd7e72135e76556ac71f02873cecfb57106188d8814ead7c3da7b2",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-10",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-10-at-85s.png",
+        "time": 85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083916,
+        "contentHash": "2af0269fc2779e3507002c58af65ee166d67f6a9bbd8417c19ba9359fd27cb91",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-11",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-11-at-92s.png",
+        "time": 92,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083917,
+        "contentHash": "86b07c7243da0b09a73b822c615ead6754df43699e0c56811f38ab0a87c4af8d",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-12",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-12-at-101s.png",
+        "time": 101,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083918,
+        "contentHash": "0f6abdc920c55068ac34d67128f2c7547b1a1278d85b49457d52665a8f63fc28",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "14404476-47b5-4007-9370-2ac7ce6df4f5-13",
+        "image": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\.hyperframes\\artifacts\\snapshots\\5b55ba5e-0713-44fe-a3c6-92d3391f803e\\frame-13-at-102.45s.png",
+        "time": 102.45,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798734083919,
+        "contentHash": "6023d85d4f6fa24abce70902686caeee1dc9e51f5307eed6656ead26398b3865",
+        "revision": null,
+        "inputFingerprint": "6f859d60b4d3a0ddd153c6b6b74dea31cec0f2d54e35a7323e264acf9df32940",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

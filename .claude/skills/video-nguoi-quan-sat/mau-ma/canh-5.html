@@ -1,0 +1,192 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 5 – Bản đồ Quận Long Biên & Kết nối giao thông (1:47.96–2:08.50)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three/examples/jsm/"}}</script></head>
+<body><div id="wrap"><div id="stage"></div><div id="ui"></div></div>
+<script type="module">
+import * as THREE from 'three';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { initScene, ease, W, H } from './engine.js';
+import { loadFonts } from './common.js';
+
+await loadFonts();
+await document.fonts.load('800 80px "Be Vietnam Pro"', 'QUẬN LONG BIÊN CẦU VĨNH TUY QUỐC LỘ 5B');
+const M = await (await fetch('assets/nqs_map.json')).json();
+const P2 = await (await fetch('assets/nqs_p2_map.json')).json();
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+// Dùng 100% ranh Quận Long Biên thực tế (115 đỉnh Shapely union 4 phường OSM) & 100% tuyến huyết mạch OSM thật!
+
+function makeOutline(scene, ring, colorHex, lw = 2.6, fillOp = 0.08, y = 4) {
+  const shape = new THREE.Shape();
+  ring.forEach((p, i) => { if (i === 0) shape.moveTo(p[0], p[1]); else shape.lineTo(p[0], p[1]); });
+  shape.closePath();
+  const geo = new THREE.ShapeGeometry(shape); geo.rotateX(-Math.PI / 2);
+  const fMat = new THREE.MeshBasicMaterial({ color: colorHex, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
+  const fill = new THREE.Mesh(geo, fMat); fill.position.y = y; fill.renderOrder = 8; scene.add(fill);
+
+  const pts = [];
+  for (const p of ring) pts.push(p[0], y + 2, -p[1]);
+  pts.push(ring[0][0], y + 2, -ring[0][1]);
+  const lGeo = new LineGeometry(); lGeo.setPositions(pts);
+  const lMat = new LineMaterial({ color: colorHex, linewidth: lw, transparent: true, opacity: 0, depthTest: false, toneMapped: false });
+  lMat.resolution.set(W, H);
+  const line = new Line2(lGeo, lMat); line.renderOrder = 14; scene.add(line);
+  return {
+    set(a) { fMat.opacity = fillOp * a; lMat.opacity = 0.92 * a; fill.visible = line.visible = a > 0.01; }
+  };
+}
+
+// Tạo tuyến đường vẽ chạy dần mượt mà (progressive draw-in GEOlayers) từ tim đường OSRM đơn sạch
+function makeAnimRoad(scene, chains, colorHex, lw = 2.6, y = 12) {
+  const items = [];
+  for (const ch of chains || []) {
+    if (!ch || ch.length < 2) continue;
+    const lMat = new LineMaterial({ color: colorHex, linewidth: lw, transparent: true, opacity: 0, depthTest: false, toneMapped: false });
+    lMat.resolution.set(W, H);
+    const lGeo = new LineGeometry();
+    lGeo.setPositions([ch[0][0], y, -ch[0][1], ch[1][0], y, -ch[1][1]]);
+    const line = new Line2(lGeo, lMat); line.renderOrder = 18; scene.add(line);
+    items.push({ line, lMat, ch, lastK: -1 });
+  }
+  return {
+    set(prog, op = 1.0) {
+      const p = clamp(prog, 0, 1);
+      for (const it of items) {
+        it.lMat.opacity = 0.95 * op * clamp(p * 6, 0, 1);
+        it.line.visible = p > 0.01 && op > 0.01;
+        if (!it.line.visible) continue;
+        const n = it.ch.length;
+        const f = p * (n - 1);
+        const k = Math.max(1, Math.min(n - 1, Math.floor(f)));
+        const frac = f - k;
+        const pts = [];
+        for (let i = 0; i <= k; i++) pts.push(it.ch[i][0], y, -it.ch[i][1]);
+        if (k < n - 1 && frac > 0.001) {
+          const ax = it.ch[k][0], ay = it.ch[k][1], bx = it.ch[k + 1][0], by = it.ch[k + 1][1];
+          pts.push(ax + (bx - ax) * frac, y, -(ay + (by - ay) * frac));
+        }
+        it.line.geometry.dispose();
+        const ng = new LineGeometry(); ng.setPositions(pts);
+        it.line.geometry = ng;
+      }
+    }
+  };
+}
+
+function drawNqsPin(ctx, p, label, a, sc = 0.85, fontSize = 12) {
+  if (a <= 0.01 || !p.vis) return;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(p.x, p.y);
+  ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 2;
+
+  ctx.save(); ctx.scale(sc, sc);
+  ctx.fillStyle = '#e8ecf2'; ctx.strokeStyle = 'rgba(15,20,30,0.65)'; ctx.lineWidth = 1.4;
+  ctx.beginPath(); ctx.arc(0, -18, 9.2, Math.PI * 0.78, Math.PI * 2.22); ctx.lineTo(0, 0); ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.fillStyle = '#1b2028'; ctx.beginPath(); ctx.arc(0, -18, 3.6, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  if (label) {
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = `800 ${fontSize}px "Be Vietnam Pro"`;
+    ctx.lineWidth = 3.6; ctx.strokeStyle = 'rgba(0,0,0,0.92)';
+    const lines = label.split('\n');
+    lines.forEach((ln, i) => {
+      ctx.strokeText(ln, 0, 3 + i * (fontSize + 3));
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(ln, 0, 3 + i * (fontSize + 3));
+    });
+  }
+  ctx.restore();
+}
+
+function drawLabel(ctx, p, txt, a, size = 14, col = '#ffffff') {
+  if (a <= 0.01 || !p.vis) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = `800 ${size}px "Be Vietnam Pro"`;
+  ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(0,0,0,0.92)';
+  ctx.strokeText(txt, p.x, p.y);
+  ctx.fillStyle = col; ctx.fillText(txt, p.x, p.y);
+  ctx.restore();
+}
+
+let vhrPoly, lbPoly, rCyan = [], rRed = [];
+await initScene({
+  id: 5,
+  title: 'NQS Cảnh 5 · 1:47.96–2:08.50 · Quận Long Biên · 3 Cầu & Tuyến huyết mạch',
+  duration: 20.54,
+  audioStart: 107.96,
+  keyframes: [
+    // 0 -> 3.0s: Từ Vinhomes Riverside kéo rộng ra Quận Long Biên
+    { t: 0.00,  yaw: 0, el: 86, distKm: 5.8,  ox: -650,  oy: 180   },
+    { t: 3.40,  yaw: 0, el: 88, distKm: 18.5, ox: -2100, oy: -400  },
+    { t: 9.80,  yaw: 0, el: 88, distKm: 18.5, ox: -2100, oy: -400  },
+    // 10.5 -> 16.5s: Lia sang Tây Nam thấy Minh Khai, Nguyễn Khoái, Kim Ngưu + 3 Cầu lớn
+    { t: 11.80, yaw: 0, el: 88, distKm: 14.5, ox: -4500, oy: -3100 },
+    { t: 15.80, yaw: 0, el: 88, distKm: 15.8, ox: -3800, oy: -2800 },
+    // 16.5 -> 20.54s: Kéo rộng thấy đủ 3 cầu + Quốc lộ 5A & Quốc lộ 5B chạy sang Đông
+    { t: 17.80, yaw: 0, el: 88, distKm: 24.5, ox: -1950, oy: -2200 },
+    { t: 20.54, yaw: 0, el: 88, distKm: 25.5, ox: -1750, oy: -2400 }
+  ],
+  setup(st) {
+    for (const g of Object.values(st.ground)) g.mat.color.setScalar(0.62);
+    vhrPoly = makeOutline(st.scene, M.master.ring, 0xffffff, 2.6, 0.14, 5);
+    lbPoly  = makeOutline(st.scene, P2.long_bien, 0xffffff, 2.4, 0.10, 3);
+    rCyan = [
+      makeAnimRoad(st.scene, P2.roads.minh_khai,    0x22d3ee, 2.6, 12),
+      makeAnimRoad(st.scene, P2.roads.nguyen_khoai, 0x38bdf8, 2.6, 12),
+      makeAnimRoad(st.scene, P2.roads.kim_nguu,     0x22d3ee, 2.4, 12),
+    ];
+    rRed = [
+      makeAnimRoad(st.scene, P2.roads.ql5a, 0xef4444, 3.0, 13),
+      makeAnimRoad(st.scene, P2.roads.ql5b, 0xf43f5e, 3.4, 14),
+    ];
+  },
+  update(t) {
+    vhrPoly.set(ease((t - 0.1) / 0.5));
+    const lbOut = 1 - ease((t - 10.6) / 0.8);
+    lbPoly.set(ease((t - 2.2) / 0.8) * lbOut);
+
+    // Các tuyến đường huyết mạch cyan vẽ chạy dần (t=11.0 -> 16.5s)
+    const cFade = 1 - 0.55 * ease((t - 16.8) / 0.8);
+    rCyan[0].set(ease((t - 11.0) / 1.1), cFade);
+    rCyan[1].set(ease((t - 11.8) / 1.3), cFade);
+    rCyan[2].set(ease((t - 12.6) / 1.0), cFade);
+
+    // Cao tốc Quốc lộ 5A & 5B đỏ vẽ chạy dần (t=16.2 -> 20.54s)
+    rRed[0].set(ease((t - 16.2) / 1.5), 1.0);
+    rRed[1].set(ease((t - 17.0) / 1.5), 1.0);
+  },
+  overlay(t, ctx, st) {
+    // Ghim VINHOMES RIVERSIDE
+    drawNqsPin(ctx, st.project(M.master.at[0], M.master.at[1]), 'VINHOMES RIVERSIDE', ease((t - 0.2) / 0.5), 0.9, 12);
+
+    // Nhãn QUẬN LONG BIÊN (t=3.0 -> 10.6s)
+    const lbA = ease((t - 3.0) / 0.6) * (1 - ease((t - 10.4) / 0.6));
+    drawLabel(ctx, st.project(-2400, -1800), 'QUẬN LONG BIÊN', lbA, 15.5, '#ffffff');
+
+    // Nhãn 3 tuyến phố nội đô (t=11.5 -> 16.5s)
+    const rLblOut = 1 - ease((t - 16.2) / 0.6);
+    drawLabel(ctx, st.project(-6500, -5400), 'MINH KHAI',    ease((t - 11.4) / 0.5) * rLblOut, 11, '#67e8f9');
+    drawLabel(ctx, st.project(-5200, -4100), 'NGUYỄN KHOÁI', ease((t - 12.2) / 0.5) * rLblOut, 11, '#7dd3fc');
+    drawLabel(ctx, st.project(-6300, -4400), 'KIM NGƯU',     ease((t - 13.0) / 0.5) * rLblOut, 11, '#67e8f9');
+
+    // Ghim 3 cây cầu lớn (t=14.0 -> 20.54s)
+    const br = P2.bridges;
+    drawNqsPin(ctx, st.project(br.chuong_duong.at[0], br.chuong_duong.at[1]), 'CẦU CHƯƠNG DƯƠNG', ease((t - 14.2) / 0.5), 0.78, 11);
+    drawNqsPin(ctx, st.project(br.vinh_tuy.at[0],     br.vinh_tuy.at[1]),     'CẦU VĨNH TUY',     ease((t - 14.8) / 0.5), 0.78, 11);
+    drawNqsPin(ctx, st.project(br.thanh_tri.at[0],    br.thanh_tri.at[1]),    'CẦU THANH TRÌ',    ease((t - 15.4) / 0.5), 0.78, 11);
+
+    // Nhãn QUỐC LỘ 5A & QUỐC LỘ 5B (t=17.0 -> 20.54s)
+    drawLabel(ctx, st.project(2100, -2800), 'QUỐC LỘ 5A', ease((t - 16.8) / 0.5), 12.5, '#fca5a5');
+    drawLabel(ctx, st.project(1200, -6400), 'QUỐC LỘ 5B', ease((t - 17.5) / 0.5), 13.5, '#fda4af');
+  }
+});
+</script></body></html>

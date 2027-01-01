@@ -1,0 +1,3337 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 20,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 3 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 5 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#sc1\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#sc1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 9.35s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#rd0\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#rd0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 71.51s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#rd1\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#rd1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 71.96s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#rd2\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#rd2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 72.41s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 13 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc0\"> is a timeline element that contains nested <img id=\"bg0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc5\"> is a timeline element that contains nested <img id=\"bg5\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc7\"> is a timeline element that contains nested <img id=\"bg7\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc7",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc8\"> is a timeline element that contains nested <img id=\"bg8\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc8",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc9\"> is a timeline element that contains nested <div id=\"map\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc9",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc10\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc10",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc11\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc11",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sc12\"> is a timeline element that contains nested <img id=\"bg12\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sc12",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Admin\\javis-os\\brains\\Brain Default\\du-an\\spana-tower\\video-hieu-ung-s1-22-31\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sc12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 35,
+    "infoCount": 6,
+    "findings": [
+      {
+        "selector": "#sc0 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 156.36,
+          "y": 148,
+          "width": 767.27,
+          "height": 66
+        },
+        "time": 5.706,
+        "rect": {
+          "left": 156.36,
+          "top": 148,
+          "right": 923.63,
+          "bottom": 214,
+          "width": 767.27,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "S1.22.31 · 67,4 M² · TRẦN 7 M",
+        "message": "<div> \"S1.22.31 · 67,4 M² · TRẦN 7 M\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "selector": "#sc0 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 95.17,
+          "y": 1102,
+          "width": 889.66,
+          "height": 291
+        },
+        "time": 5.706,
+        "rect": {
+          "left": 95.17,
+          "top": 1102,
+          "right": 984.83,
+          "bottom": 1393,
+          "width": 889.66,
+          "height": 291
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TỶ 6,15",
+        "message": "<div> \"TỶ 6,15\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "selector": "#sc0 > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 159.88,
+          "y": 1368,
+          "width": 760.23,
+          "height": 48
+        },
+        "time": 5.706,
+        "rect": {
+          "left": 159.88,
+          "top": 1368,
+          "right": 920.11,
+          "bottom": 1416,
+          "width": 760.23,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "giá thanh toán sớm, chưa xác nhận VAT",
+        "message": "<div> \"giá thanh toán sớm, chưa xác nhận VAT\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "selector": "#sc0 > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 298.3,
+          "y": 1796,
+          "width": 483.39,
+          "height": 34
+        },
+        "time": 5.706,
+        "rect": {
+          "left": 298.3,
+          "top": 1796,
+          "right": 781.69,
+          "bottom": 1830,
+          "width": 483.39,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Nội thất minh họa · căn bàn giao thô",
+        "message": "<div> \"Nội thất minh họa · căn bàn giao thô\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "selector": "#s0_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 173.39,
+          "y": 1605,
+          "width": 733.22,
+          "height": 56
+        },
+        "time": 5.706,
+        "rect": {
+          "left": 173.39,
+          "top": 1605,
+          "right": 906.61,
+          "bottom": 1661,
+          "width": 733.22,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "trần cao bảy mét, giá thanh toán",
+        "message": "<div> \"trần cao bảy mét, giá thanh toán\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "selector": "#sc2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 71,
+          "y": 221,
+          "width": 292.34,
+          "height": 46
+        },
+        "time": 17.117,
+        "rect": {
+          "left": 71,
+          "top": 221,
+          "right": 363.34,
+          "bottom": 267,
+          "width": 292.34,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TÂY BẮC: SÔNG",
+        "message": "<div> \"TÂY BẮC: SÔNG\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.117,
+        "lastSeen": 17.117,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.117
+        ]
+      },
+      {
+        "selector": "#sc2 > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 257.69,
+          "y": 1796,
+          "width": 564.62,
+          "height": 34
+        },
+        "time": 17.117,
+        "rect": {
+          "left": 257.69,
+          "top": 1796,
+          "right": 822.31,
+          "bottom": 1830,
+          "width": 564.62,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hướng theo bản vẽ, cần đối chiếu thực địa",
+        "message": "<div> \"Hướng theo bản vẽ, cần đối chiếu thực địa\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.117,
+        "lastSeen": 17.117,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.117
+        ]
+      },
+      {
+        "selector": "#s2_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250.56,
+          "y": 1605,
+          "width": 578.88,
+          "height": 56
+        },
+        "time": 17.117,
+        "rect": {
+          "left": 250.56,
+          "top": 1605,
+          "right": 829.44,
+          "bottom": 1661,
+          "width": 578.88,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Mở cửa sổ phía Tây Bắc là",
+        "message": "<div> \"Mở cửa sổ phía Tây Bắc là\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.117,
+        "lastSeen": 17.117,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.117
+        ]
+      },
+      {
+        "selector": "#sc4 > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 143.13,
+          "y": 127,
+          "width": 793.75,
+          "height": 96
+        },
+        "time": 28.528,
+        "rect": {
+          "left": 143.13,
+          "top": 127,
+          "right": 936.88,
+          "bottom": 223,
+          "width": 793.75,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "DƯỚI: 2 PHÒNG NGỦ",
+        "message": "<div> \"DƯỚI: 2 PHÒNG NGỦ\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.528,
+        "lastSeen": 28.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.528
+        ]
+      },
+      {
+        "selector": "#sc4 > div:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 256.89,
+          "y": 1796,
+          "width": 566.22,
+          "height": 34
+        },
+        "time": 28.528,
+        "rect": {
+          "left": 256.89,
+          "top": 1796,
+          "right": 823.11,
+          "bottom": 1830,
+          "width": 566.22,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Trích mặt bằng tầng 22 tòa S1 · tham khảo",
+        "message": "<div> \"Trích mặt bằng tầng 22 tòa S1 · tham khảo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.528,
+        "lastSeen": 28.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.528
+        ]
+      },
+      {
+        "selector": "#s4_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 151.52,
+          "y": 1605,
+          "width": 776.95,
+          "height": 56
+        },
+        "time": 28.528,
+        "rect": {
+          "left": 151.52,
+          "top": 1605,
+          "right": 928.47,
+          "bottom": 1661,
+          "width": 776.95,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tầng dưới có hai phòng ngủ, phòng",
+        "message": "<div> \"Tầng dưới có hai phòng ngủ, phòng\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.528,
+        "lastSeen": 28.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.528
+        ]
+      },
+      {
+        "selector": "#sc5 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 219.58,
+          "y": 147,
+          "width": 640.84,
+          "height": 167.59
+        },
+        "time": 39.939,
+        "rect": {
+          "left": 219.58,
+          "top": 147,
+          "right": 860.42,
+          "bottom": 314.59,
+          "width": 640.84,
+          "height": 167.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "LỬNG: NGỦ CHÍNH+ GÓC LÀM VIỆC",
+        "message": "<div> \"LỬNG: NGỦ CHÍNH+ GÓC LÀM VIỆC\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "selector": "#q2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.58,
+          "y": 1224,
+          "width": 118.83,
+          "height": 53
+        },
+        "time": 39.939,
+        "rect": {
+          "left": 480.58,
+          "top": 1224,
+          "right": 599.41,
+          "bottom": 1277,
+          "width": 118.83,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tủ đồ",
+        "message": "<div> \"Tủ đồ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "selector": "#q3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 390.23,
+          "y": 1349,
+          "width": 299.52,
+          "height": 53
+        },
+        "time": 39.939,
+        "rect": {
+          "left": 390.23,
+          "top": 1349,
+          "right": 689.75,
+          "bottom": 1402,
+          "width": 299.52,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Nhà tắm riêng",
+        "message": "<div> \"Nhà tắm riêng\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "selector": "#sc5 > div:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 287.97,
+          "y": 1796,
+          "width": 504.05,
+          "height": 34
+        },
+        "time": 39.939,
+        "rect": {
+          "left": 287.97,
+          "top": 1796,
+          "right": 792.02,
+          "bottom": 1830,
+          "width": 504.05,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hình ảnh minh họa · bố trí lửng là gợi ý",
+        "message": "<div> \"Hình ảnh minh họa · bố trí lửng là gợi ý\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "selector": "#s5_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 186.8,
+          "y": 1605,
+          "width": 706.39,
+          "height": 56
+        },
+        "time": 39.939,
+        "rect": {
+          "left": 186.8,
+          "top": 1605,
+          "right": 893.19,
+          "bottom": 1661,
+          "width": 706.39,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "và nhà tắm riêng. Đóng cửa họp",
+        "message": "<div> \"và nhà tắm riêng. Đóng cửa họp\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "selector": "#sc6 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 66.2,
+          "y": 127,
+          "width": 947.58,
+          "height": 96
+        },
+        "time": 51.35,
+        "rect": {
+          "left": 66.2,
+          "top": 127,
+          "right": 1013.78,
+          "bottom": 223,
+          "width": 947.58,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ĐƯỜNG GIÓ XUYÊN CĂN",
+        "message": "<div> \"ĐƯỜNG GIÓ XUYÊN CĂN\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 51.35,
+        "lastSeen": 51.35,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          51.35
+        ]
+      },
+      {
+        "selector": "#sc6 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 255.38,
+          "y": 1796,
+          "width": 569.25,
+          "height": 34
+        },
+        "time": 51.35,
+        "rect": {
+          "left": 255.38,
+          "top": 1796,
+          "right": 824.63,
+          "bottom": 1830,
+          "width": 569.25,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hình ảnh minh họa · luồng gió suy từ bản vẽ",
+        "message": "<div> \"Hình ảnh minh họa · luồng gió suy từ bản vẽ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 51.35,
+        "lastSeen": 51.35,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          51.35
+        ]
+      },
+      {
+        "selector": "#s6_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 248.16,
+          "y": 1605,
+          "width": 583.67,
+          "height": 56
+        },
+        "time": 51.35,
+        "rect": {
+          "left": 248.16,
+          "top": 1605,
+          "right": 831.83,
+          "bottom": 1661,
+          "width": 583.67,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "thấy đường gió đi hết căn.",
+        "message": "<div> \"thấy đường gió đi hết căn.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 51.35,
+        "lastSeen": 51.35,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          51.35
+        ]
+      },
+      {
+        "selector": "#sc8 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 67.23,
+          "y": 147,
+          "width": 945.54,
+          "height": 96
+        },
+        "time": 62.761,
+        "rect": {
+          "left": 67.23,
+          "top": 147,
+          "right": 1012.77,
+          "bottom": 243,
+          "width": 945.54,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TIỆN ÍCH SPANA TOWER",
+        "message": "<div> \"TIỆN ÍCH SPANA TOWER\" is outside the safe area: TikTok (left and top and right edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 62.761,
+        "lastSeen": 62.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          62.761
+        ]
+      },
+      {
+        "selector": "#sc8 > div:nth-of-type(9)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 246.7,
+          "y": 1796,
+          "width": 586.58,
+          "height": 34
+        },
+        "time": 62.761,
+        "rect": {
+          "left": 246.7,
+          "top": 1796,
+          "right": 833.28,
+          "bottom": 1830,
+          "width": 586.58,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Phối cảnh minh họa · theo tài liệu chủ đầu tư",
+        "message": "<div> \"Phối cảnh minh họa · theo tài liệu chủ đầu tư\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 62.761,
+        "lastSeen": 62.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          62.761
+        ]
+      },
+      {
+        "selector": "#s8_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 189.86,
+          "y": 1605,
+          "width": 700.27,
+          "height": 56
+        },
+        "time": 62.761,
+        "rect": {
+          "left": 189.86,
+          "top": 1605,
+          "right": 890.13,
+          "bottom": 1661,
+          "width": 700.27,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Dưới nhà có hồ bơi, phòng gym,",
+        "message": "<div> \"Dưới nhà có hồ bơi, phòng gym,\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 62.761,
+        "lastSeen": 62.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          62.761
+        ]
+      },
+      {
+        "selector": "#h1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 81,
+          "y": 191,
+          "width": 691.11,
+          "height": 46
+        },
+        "time": 74.172,
+        "rect": {
+          "left": 81,
+          "top": 191,
+          "right": 772.11,
+          "bottom": 237,
+          "width": 691.11,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NÚT GIAO CHÂN CẦU: ĐÃ KHỞI CÔNG",
+        "message": "<div> \"NÚT GIAO CHÂN CẦU: ĐÃ KHỞI CÔNG\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 74.172,
+        "lastSeen": 74.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          74.172
+        ]
+      },
+      {
+        "selector": "#sc9 > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70.17,
+          "y": 1762,
+          "width": 939.66,
+          "height": 68
+        },
+        "time": 74.172,
+        "rect": {
+          "left": 70.17,
+          "top": 1762,
+          "right": 1009.83,
+          "bottom": 1830,
+          "width": 939.66,
+          "height": 68
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ảnh Esri · đường theo OpenStreetMap · vị trí tươ",
+        "message": "<div> \"Ảnh Esri · đường theo OpenStreetMap · vị trí tươ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 74.172,
+        "lastSeen": 74.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          74.172
+        ]
+      },
+      {
+        "selector": "#s9_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 178.38,
+          "y": 1605,
+          "width": 723.23,
+          "height": 56
+        },
+        "time": 74.172,
+        "rect": {
+          "left": 178.38,
+          "top": 1605,
+          "right": 901.61,
+          "bottom": 1661,
+          "width": 723.23,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "cầu đã khởi công, còn Aeon Mall",
+        "message": "<div> \"cầu đã khởi công, còn Aeon Mall\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 74.172,
+        "lastSeen": 74.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          74.172
+        ]
+      },
+      {
+        "selector": "#sc10 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 178.03,
+          "y": 228,
+          "width": 723.92,
+          "height": 78
+        },
+        "time": 85.583,
+        "rect": {
+          "left": 178.03,
+          "top": 228,
+          "right": 901.95,
+          "bottom": 306,
+          "width": 723.92,
+          "height": 78
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "GIÁ THANH TOÁN SỚM",
+        "message": "<div> \"GIÁ THANH TOÁN SỚM\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 85.583,
+        "lastSeen": 85.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.583
+        ]
+      },
+      {
+        "selector": "#g10",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 253.73,
+          "y": 551,
+          "width": 572.54,
+          "height": 604
+        },
+        "time": 85.583,
+        "rect": {
+          "left": 253.73,
+          "top": 551,
+          "right": 826.27,
+          "bottom": 1155,
+          "width": 572.54,
+          "height": 604
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "6,15 TỶ",
+        "message": "<div> \"6,15 TỶ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 85.583,
+        "lastSeen": 85.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.583
+        ]
+      },
+      {
+        "selector": "#o1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 294.84,
+          "y": 1169,
+          "width": 490.32,
+          "height": 122
+        },
+        "time": 85.583,
+        "rect": {
+          "left": 294.84,
+          "top": 1169,
+          "right": 785.16,
+          "bottom": 1291,
+          "width": 490.32,
+          "height": 122
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ĐÓNG chậm nhất 95% 25/1/2027",
+        "message": "<div> \"ĐÓNG chậm nhất 95% 25/1/2027\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 85.583,
+        "lastSeen": 85.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.583
+        ]
+      },
+      {
+        "selector": "#sc10 > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 170.91,
+          "y": 1796,
+          "width": 738.18,
+          "height": 34
+        },
+        "time": 85.583,
+        "rect": {
+          "left": 170.91,
+          "top": 1796,
+          "right": 909.09,
+          "bottom": 1830,
+          "width": 738.18,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Theo poster booking · chưa xác nhận VAT và phí b",
+        "message": "<div> \"Theo poster booking · chưa xác nhận VAT và phí b\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 85.583,
+        "lastSeen": 85.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.583
+        ]
+      },
+      {
+        "selector": "#s10_3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 211.33,
+          "y": 1605,
+          "width": 657.33,
+          "height": 56
+        },
+        "time": 85.583,
+        "rect": {
+          "left": 211.33,
+          "top": 1605,
+          "right": 868.66,
+          "bottom": 1661,
+          "width": 657.33,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ngày hai mươi lăm tháng một.",
+        "message": "<div> \"ngày hai mươi lăm tháng một.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 85.583,
+        "lastSeen": 85.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.583
+        ]
+      },
+      {
+        "selector": "#g12",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.11,
+          "y": 657,
+          "width": 757.77,
+          "height": 106
+        },
+        "time": 96.994,
+        "rect": {
+          "left": 161.11,
+          "top": 657,
+          "right": 918.88,
+          "bottom": 763,
+          "width": 757.77,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NHẬN BẢNG TÍNH",
+        "message": "<div> \"NHẬN BẢNG TÍNH\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      },
+      {
+        "selector": "#z1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 143.08,
+          "y": 929,
+          "width": 793.83,
+          "height": 188
+        },
+        "time": 96.994,
+        "rect": {
+          "left": 143.08,
+          "top": 929,
+          "right": 936.91,
+          "bottom": 1117,
+          "width": 793.83,
+          "height": 188
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3 cách thanh toán của căn bản vẽ tầng lửngthuế v",
+        "message": "<div> \"3 cách thanh toán của căn bản vẽ tầng lửngthuế v\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      },
+      {
+        "selector": "#sc12 > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 155.41,
+          "y": 1248,
+          "width": 769.17,
+          "height": 56
+        },
+        "time": 96.994,
+        "rect": {
+          "left": 155.41,
+          "top": 1248,
+          "right": 924.58,
+          "bottom": 1304,
+          "width": 769.17,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Spana Tower · Hòa Xuân · Đà Nẵng",
+        "message": "<div> \"Spana Tower · Hòa Xuân · Đà Nẵng\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      },
+      {
+        "selector": "#sc12 > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 418.22,
+          "y": 1796,
+          "width": 243.55,
+          "height": 34
+        },
+        "time": 96.994,
+        "rect": {
+          "left": 418.22,
+          "top": 1796,
+          "right": 661.77,
+          "bottom": 1830,
+          "width": 243.55,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hình ảnh minh họa",
+        "message": "<div> \"Hình ảnh minh họa\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      },
+      {
+        "selector": "#s12_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 195.47,
+          "y": 1605,
+          "width": 689.05,
+          "height": 56
+        },
+        "time": 96.994,
+        "rect": {
+          "left": 195.47,
+          "top": 1605,
+          "right": 884.52,
+          "bottom": 1661,
+          "width": 689.05,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "đúng căn này, kèm bản vẽ tầng",
+        "message": "<div> \"đúng căn này, kèm bản vẽ tầng\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.706,
+        "selector": "#bg0",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -32.4,
+          "top": -57.6,
+          "right": 1112.4,
+          "bottom": 1977.6,
+          "width": 1144.8,
+          "height": 2035.2
+        },
+        "containerSelector": "#sc0",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 32.4,
+          "right": 32.4,
+          "top": 57.6,
+          "bottom": 57.6
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "bg0",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -32.4,
+          "y": -57.6,
+          "width": 1144.8,
+          "height": 2035.2
+        },
+        "firstSeen": 5.706,
+        "lastSeen": 5.706,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.706
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 39.939,
+        "selector": "#bg5",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -90.29,
+          "top": -160.51,
+          "right": 1170.29,
+          "bottom": 2080.51,
+          "width": 1260.58,
+          "height": 2241.02
+        },
+        "containerSelector": "#sc5",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 90.29,
+          "right": 90.29,
+          "top": 160.51,
+          "bottom": 160.51
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "bg5",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -90.29,
+          "y": -160.51,
+          "width": 1260.58,
+          "height": 2241.02
+        },
+        "firstSeen": 39.939,
+        "lastSeen": 39.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.939
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 62.761,
+        "selector": "#bg8",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -141.05,
+          "top": -53.38,
+          "right": 999,
+          "bottom": 1973.38,
+          "width": 1140.05,
+          "height": 2026.75
+        },
+        "containerSelector": "#sc8",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 141.05,
+          "top": 53.38,
+          "bottom": 53.38
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "bg8",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -141.05,
+          "y": -53.38,
+          "width": 1140.05,
+          "height": 2026.75
+        },
+        "firstSeen": 62.761,
+        "lastSeen": 62.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          62.761
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 74.172,
+        "selector": "#map",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -24.73,
+          "top": -43.97,
+          "right": 1104.73,
+          "bottom": 1963.97,
+          "width": 1129.46,
+          "height": 2007.94
+        },
+        "containerSelector": "#sc9",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 24.73,
+          "right": 24.73,
+          "top": 43.97,
+          "bottom": 43.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -24.73,
+          "y": -43.97,
+          "width": 1129.46,
+          "height": 2007.94
+        },
+        "firstSeen": 74.172,
+        "lastSeen": 74.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          74.172
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 74.172,
+        "selector": "#rd",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 181.29,
+          "top": 748.75,
+          "right": 1401.74,
+          "bottom": 1788.27,
+          "width": 1220.45,
+          "height": 1039.53
+        },
+        "containerSelector": "#map > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -24.73,
+          "top": -43.97,
+          "right": 1104.73,
+          "bottom": 1963.97,
+          "width": 1129.46,
+          "height": 2007.94
+        },
+        "overflow": {
+          "right": 297.01
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 181.29,
+          "y": 748.75,
+          "width": 1220.45,
+          "height": 1039.53
+        },
+        "firstSeen": 74.172,
+        "lastSeen": 74.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          74.172
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 96.994,
+        "selector": "#bg12",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -30.94,
+          "top": -55.01,
+          "right": 1110.94,
+          "bottom": 1975.01,
+          "width": 1141.88,
+          "height": 2030.02
+        },
+        "containerSelector": "#sc12",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 30.94,
+          "right": 30.94,
+          "top": 55.01,
+          "bottom": 55.01
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "bg12",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -30.94,
+          "y": -55.01,
+          "width": 1141.88,
+          "height": 2030.02
+        },
+        "firstSeen": 96.994,
+        "lastSeen": 96.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          96.994
+        ]
+      }
+    ],
+    "duration": 102.7,
+    "samples": [
+      5.706,
+      17.117,
+      28.528,
+      39.939,
+      51.35,
+      62.761,
+      74.172,
+      85.583,
+      96.994
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 41,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.92:1; WCAG AA requires 3:1.",
+        "text": "6,15 TỶ",
+        "fg": "rgb(255,209,102)",
+        "bg": "rgb(147,119,80)",
+        "ratio": 2.92,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(60,49,24)",
+        "large": true,
+        "selector": "#g0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 50,
+          "y": 1110,
+          "width": 980,
+          "height": 276
+        },
+        "time": 5.706,
+        "times": [
+          5.706
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      5.706,
+      28.528,
+      51.35,
+      74.172,
+      96.994
+    ],
+    "checked": 25,
+    "passed": 24
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 16,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 13 text elements stay under it for 0.5 s or more, the smallest \"Nội thất minh họa · căn bàn giao thô\" at 27 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Nội thất minh họa · căn bàn giao thô",
+        "selector": "#sc0 > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 298.3,
+          "y": 1796,
+          "width": 483.39,
+          "height": 34
+        },
+        "time": 0,
+        "times": [
+          0,
+          8.573,
+          15.602,
+          22.289,
+          28.29,
+          35.491,
+          45.092,
+          52.293,
+          62.58,
+          69.61,
+          79.725,
+          86.755,
+          93.099
+        ],
+        "fontPx": 27,
+        "floorPx": 28,
+        "seconds": 8.572,
+        "elements": [
+          {
+            "selector": "#sc0 > div:nth-of-type(5)",
+            "text": "Nội thất minh họa · căn bàn giao thô",
+            "fontPx": 27,
+            "time": 0,
+            "seconds": 8.572
+          },
+          {
+            "selector": "#root > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "Tầng lửng theo gợi ý trên bản vẽ, chỉ mang tính tham khảo",
+            "fontPx": 27,
+            "time": 8.573,
+            "seconds": 1.542
+          },
+          {
+            "selector": "#sc2 > div:nth-of-type(4)",
+            "text": "Hướng theo bản vẽ, cần đối chiếu thực địa",
+            "fontPx": 27,
+            "time": 15.602,
+            "seconds": 6.686
+          },
+          {
+            "selector": "#sc3 > div:nth-of-type(6)",
+            "text": "Trích mặt bằng tầng 22 tòa S1 · tham khảo",
+            "fontPx": 27,
+            "time": 22.289,
+            "seconds": 6
+          },
+          {
+            "selector": "#sc4 > div:nth-of-type(7)",
+            "text": "Trích mặt bằng tầng 22 tòa S1 · tham khảo",
+            "fontPx": 27,
+            "time": 28.29,
+            "seconds": 7.2
+          },
+          {
+            "selector": "#sc5 > div:nth-of-type(7)",
+            "text": "Hình ảnh minh họa · bố trí lửng là gợi ý",
+            "fontPx": 27,
+            "time": 35.491,
+            "seconds": 9.601
+          },
+          {
+            "selector": "#sc6 > div:nth-of-type(3)",
+            "text": "Hình ảnh minh họa · luồng gió suy từ bản vẽ",
+            "fontPx": 27,
+            "time": 45.092,
+            "seconds": 7.201
+          },
+          {
+            "selector": "#sc7 > div:nth-of-type(6)",
+            "text": "Hình ảnh minh họa",
+            "fontPx": 27,
+            "time": 52.293,
+            "seconds": 10.287
+          },
+          {
+            "selector": "#sc8 > div:nth-of-type(9)",
+            "text": "Phối cảnh minh họa · theo tài liệu chủ đầu tư",
+            "fontPx": 27,
+            "time": 62.58,
+            "seconds": 7.029
+          },
+          {
+            "selector": "#sc9 > div:nth-of-type(5)",
+            "text": "Ảnh Esri · đường theo OpenStreetMap · vị trí tương đối · không cam kết tăng giá",
+            "fontPx": 27,
+            "time": 69.61,
+            "seconds": 10.115
+          },
+          {
+            "selector": "#sc10 > div:nth-of-type(5)",
+            "text": "Theo poster booking · chưa xác nhận VAT và phí bảo trì",
+            "fontPx": 27,
+            "time": 79.725,
+            "seconds": 7.029
+          },
+          {
+            "selector": "#sc11 > div:nth-of-type(12)",
+            "text": "Theo poster booking · chưa xác nhận VAT và phí bảo trì",
+            "fontPx": 27,
+            "time": 86.755,
+            "seconds": 6.343
+          },
+          {
+            "selector": "#sc12 > div:nth-of-type(5)",
+            "text": "Hình ảnh minh họa",
+            "fontPx": 27,
+            "time": 93.099,
+            "seconds": 9.601
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tầng lửng theo gợi ý trên bản vẽ, chỉ mang tính tham khảo\" (13 words) is on screen 1.33 s (±0.01 s), under its 3.30 s floor: hold it about 0.5 s + 0.3 s a word (4.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tầng lửng theo gợi ý trên bản vẽ, chỉ mang tính tham khảo",
+        "selector": "#root > div:nth-of-type(2) > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 153.77,
+          "y": 1796,
+          "width": 772.45,
+          "height": 34
+        },
+        "time": 8.573,
+        "words": 13,
+        "seconds": 1.328,
+        "floorSeconds": 3.3,
+        "measured": [
+          {
+            "time": 8.058,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.23,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.401,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.573,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 8.744,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 8.916,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.087,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.258,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.43,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.601,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.773,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.944,
+            "opacity": 1,
+            "heightPx": 9
+          },
+          {
+            "time": 10.116,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.287,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Vì trần cao, bản vẽ gợi ý\" (7 words) is on screen 1.61 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Vì trần cao, bản vẽ gợi ý",
+        "selector": "#s1_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 268.78,
+          "y": 1605,
+          "width": 542.44,
+          "height": 56
+        },
+        "time": 8.669,
+        "words": 7,
+        "seconds": 1.607,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 8.23,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.401,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.573,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.744,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 8.916,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 9.087,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 9.258,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 9.601,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 9.773,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 9.944,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 10.116,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 10.287,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.459,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.63,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mét, để chỗ ngủ và chỗ làm\" (7 words) is on screen 1.67 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "mét, để chỗ ngủ và chỗ làm",
+        "selector": "#s1_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 236.97,
+          "y": 1605,
+          "width": 606.06,
+          "height": 56
+        },
+        "time": 12.27,
+        "words": 7,
+        "seconds": 1.672,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 11.83,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.002,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.173,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.345,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 12.516,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 12.687,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 12.859,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 13.373,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 13.545,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 13.716,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 13.888,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 14.059,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.231,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.402,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Từ cửa vào là bếp chạy dọc\" (7 words) is on screen 1.83 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Từ cửa vào là bếp chạy dọc",
+        "selector": "#s3_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 235.8,
+          "y": 1605,
+          "width": 608.3900000000001,
+          "height": 56
+        },
+        "time": 22.31,
+        "words": 7,
+        "seconds": 1.832,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 21.946,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.289,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.46,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 22.632,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 22.803,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 22.975,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.489,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.66,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.832,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 24.003,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 24.175,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.346,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.518,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"có em bé hay đón ba mẹ\" (7 words) is on screen 1.60 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "có em bé hay đón ba mẹ",
+        "selector": "#s4_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 273.2,
+          "y": 1605,
+          "width": 533.5999999999999,
+          "height": 56
+        },
+        "time": 32.608,
+        "words": 7,
+        "seconds": 1.596,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 32.233,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.405,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.576,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.747,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 32.919,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 33.09,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 33.262,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 33.605,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 33.776,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 33.948,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.119,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.29,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.462,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.633,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"vào vẫn có chỗ.\" (4 words) is on screen 1.10 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "vào vẫn có chỗ.",
+        "selector": "#s4_3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 364.14,
+          "y": 1605,
+          "width": 351.69999999999993,
+          "height": 56
+        },
+        "time": 34.204,
+        "words": 4,
+        "seconds": 1.104,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 33.776,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.948,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.119,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.29,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.462,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.633,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.805,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 34.976,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 35.148,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 35.319,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.491,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.662,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Giá thanh toán sớm sáu phẩy một\" (7 words) is on screen 1.70 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Giá thanh toán sớm sáu phẩy một",
+        "selector": "#s10_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 168.48,
+          "y": 1605,
+          "width": 743.04,
+          "height": 56
+        },
+        "time": 79.8,
+        "words": 7,
+        "seconds": 1.704,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 79.382,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 79.554,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 79.725,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 79.897,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 80.068,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 80.24,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 80.411,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 80.926,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.097,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.268,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.44,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.611,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.783,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.954,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"lăm tỷ áp dụng khi đóng chín\" (7 words) is on screen 1.53 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "lăm tỷ áp dụng khi đóng chín",
+        "selector": "#s10_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 221.36,
+          "y": 1605,
+          "width": 637.27,
+          "height": 56
+        },
+        "time": 81.504,
+        "words": 7,
+        "seconds": 1.532,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 81.097,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.268,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.44,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.611,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.783,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 81.954,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 82.126,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 82.469,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 82.64,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 82.812,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 82.983,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 83.154,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 83.326,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 83.497,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mươi lăm phần trăm, chốt muộn nhất\" (7 words) is on screen 1.86 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "mươi lăm phần trăm, chốt muộn nhất",
+        "selector": "#s10_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132.84,
+          "y": 1605,
+          "width": 814.32,
+          "height": 56
+        },
+        "time": 83.036,
+        "words": 7,
+        "seconds": 1.865,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 82.64,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 82.812,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 82.983,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 83.154,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 83.326,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 83.497,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 83.669,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 84.355,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 84.526,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 84.697,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 84.869,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 85.04,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 85.212,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 85.383,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ngày hai mươi lăm tháng một.\" (6 words) is on screen 1.53 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "ngày hai mươi lăm tháng một.",
+        "selector": "#s10_3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 211.33,
+          "y": 1605,
+          "width": 657.33,
+          "height": 56
+        },
+        "time": 84.901,
+        "words": 6,
+        "seconds": 1.532,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 84.526,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 84.697,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 84.869,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 85.04,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 85.212,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 85.383,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 85.555,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 85.898,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 86.069,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 86.241,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 86.412,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 86.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 86.755,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 86.926,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"độ không vay là sáu phẩy bốn\" (7 words) is on screen 1.83 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "độ không vay là sáu phẩy bốn",
+        "selector": "#s11_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 211.53,
+          "y": 1605,
+          "width": 656.92,
+          "height": 56
+        },
+        "time": 88.801,
+        "words": 7,
+        "seconds": 1.833,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 88.298,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 88.469,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 88.641,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 88.812,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 88.984,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 89.155,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 89.327,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.013,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.184,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.355,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.527,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.698,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 90.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 91.041,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tám tỷ, có vay là sáu phẩy\" (7 words) is on screen 1.71 s (±0.09 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "tám tỷ, có vay là sáu phẩy",
+        "selector": "#s11_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 249.55,
+          "y": 1605,
+          "width": 580.8900000000001,
+          "height": 56
+        },
+        "time": 90.698,
+        "words": 7,
+        "seconds": 1.715,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 90.184,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 90.355,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 90.527,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 90.698,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 90.87,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 91.041,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 91.213,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 91.727,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 91.898,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 92.07,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 92.241,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 92.413,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.584,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.756,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anh chị để lại số, em gửi\" (7 words) is on screen 1.54 s (±0.09 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anh chị để lại số, em gửi",
+        "selector": "#s12_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 270.2,
+          "y": 1605,
+          "width": 539.5799999999999,
+          "height": 56
+        },
+        "time": 93.27,
+        "words": 7,
+        "seconds": 1.543,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 92.756,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.927,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.099,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.27,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 93.442,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 93.613,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 93.784,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 94.127,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 94.299,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 94.47,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 94.642,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 94.813,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 94.985,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 95.156,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"đúng căn này, kèm bản vẽ tầng\" (7 words) is on screen 1.89 s (±0.09 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "đúng căn này, kèm bản vẽ tầng",
+        "selector": "#s12_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 195.47,
+          "y": 1605,
+          "width": 689.05,
+          "height": 56
+        },
+        "time": 96.871,
+        "words": 7,
+        "seconds": 1.886,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 96.356,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 96.528,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 96.699,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 96.871,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 97.042,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 97.214,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 97.385,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.071,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.242,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.414,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.585,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.757,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 98.928,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 99.099,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"lửng, thuế và phí bảo trì, để\" (7 words) is on screen 1.71 s (±0.09 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "lửng, thuế và phí bảo trì, để",
+        "selector": "#s12_3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 232.84,
+          "y": 1605,
+          "width": 614.3,
+          "height": 56
+        },
+        "time": 98.757,
+        "words": 7,
+        "seconds": 1.715,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 98.242,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 98.414,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 98.585,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 98.757,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 98.928,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 99.099,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 99.271,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 99.785,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 99.957,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 100.128,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 100.3,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 100.471,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 100.643,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 100.814,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.17100000000000648,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

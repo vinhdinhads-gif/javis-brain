@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 9 – An ninh khép kín 3 lớp 24/24 (2:47.50–2:59.50)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #101216; overflow: hidden; }
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; background: #101216; }
+  canvas { display: block; width: 540px; height: 960px; }
+</style></head>
+<body><div id="stage"><canvas id="cv"></canvas></div>
+<script type="module">
+const W = 540, H = 960;
+const cv = document.getElementById('cv');
+const PR = window.__PR || 2;
+cv.width = W * PR; cv.height = H * PR;
+const ctx = cv.getContext('2d');
+ctx.scale(PR, PR);
+
+await document.fonts.load('800 22px "Be Vietnam Pro"', 'AN NINH 3 LỚP LUÔN ĐƯỢC THẮT CHẶT 24/24');
+const loadImg = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+const [imVilla, imGate1, imGate2] = await Promise.all([
+  loadImg('assets/photos/vhr_villa.jpg'),
+  loadImg('assets/photos/security_gate.jpg'),
+  loadImg('assets/photos/vhr_gate.jpg'),
+]);
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => { const x = clamp(t, 0, 1); return x * x * (3 - 2 * x); };
+const easeOut = t => { const x = clamp(t, 0, 1); return 1 - Math.pow(1 - x, 3); };
+
+function drawFrame(img, x, y, w, h, a) {
+  if (a <= 0.01) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 8;
+  ctx.fillStyle = '#1b1f27'; ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.fill();
+  ctx.restore();
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.clip();
+  if (img) ctx.drawImage(img, x, y, w, h);
+  ctx.restore();
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 1.2;
+  ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.stroke();
+  ctx.restore();
+}
+
+function render(t) {
+  ctx.save();
+  ctx.fillStyle = '#101216'; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(255,255,255,0.038)'; ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 36) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+  for (let y = 0; y < H; y += 36) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+
+  // Giai đoạn 1 (0..6.5s): Ảnh biệt thự ven sông ở giữa -> trượt lên trên khi hiện 2 ảnh an ninh bên dưới
+  const shift = ease((t - 6.4) / 0.9);
+  const topY = 250 - 135 * shift;
+  drawFrame(imVilla, 70, topY, 400, 224, easeOut(t / 0.7));
+
+  ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  ctx.globalAlpha = ease((t - 0.6) / 0.6);
+  ctx.font = '800 15.5px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+  ctx.fillText('VINHOMES RIVERSIDE', W / 2, topY + 240);
+  ctx.fillText('ĐƯỢC NHIỀU CHỦ NHÂN ƯU TÚ', W / 2, topY + 262);
+  ctx.fillStyle = '#f5c542';
+  ctx.fillText('"CHỌN MẶT GỬI VÀNG"', W / 2, topY + 284);
+
+  const subA = ease((t - 3.6) / 0.65);
+  ctx.globalAlpha = subA;
+  ctx.font = '800 17px "Be Vietnam Pro"'; ctx.fillStyle = '#4ade80';
+  ctx.fillText('SỰ KHÉP KÍN · ĐẢM BẢO SỰ RIÊNG TƯ', W / 2, topY + 318);
+  ctx.restore();
+
+  // Giai đoạn 2 (t=7.0..12.0s): Hai ảnh cổng an ninh 3 lớp + chốt 24/24
+  const g1A = easeOut((t - 7.0) / 0.7);
+  const g2A = easeOut((t - 8.2) / 0.7);
+  drawFrame(imGate1, 46,  495 + (1 - g1A) * 35, 220, 156, g1A);
+  drawFrame(imGate2, 274, 525 + (1 - g2A) * 35, 220, 156, g2A);
+
+  const endA = ease((t - 9.0) / 0.65);
+  if (endA > 0.01) {
+    ctx.save(); ctx.globalAlpha = endA;
+    ctx.fillStyle = 'rgba(168, 28, 28, 0.92)';
+    ctx.beginPath(); ctx.roundRect(62, 728, 416, 68, 8); ctx.fill();
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '800 17px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+    ctx.fillText('HÀNG RÀO CÂY XANH & AN NINH 3 LỚP', W / 2, 750);
+    ctx.font = '800 19px "Be Vietnam Pro"'; ctx.fillStyle = '#ffd166';
+    ctx.fillText('LUÔN ĐƯỢC THẮT CHẶT 24/24', W / 2, 776);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+window.renderAt = render;
+window.READY = 1;
+render(0);
+</script></body></html>

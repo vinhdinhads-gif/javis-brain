@@ -1,0 +1,236 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 1 – Intro: Cư dân tinh hoa → Hà Nội (0:00–0:17.12)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,600;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+<style>
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; background: #121418; }
+  #stage canvas { position: absolute; left: 0; top: 0; width: 540px; height: 960px; }
+</style></head>
+<body><div id="wrap"><div id="stage"></div><div id="ui"></div></div>
+<script type="module">
+const W = 540, H = 960;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+const easeOutCubic = x => { x = clamp(x, 0, 1); return 1 - Math.pow(1 - x, 3); };
+const easeOutBack = x => { x = clamp(x, 0, 1); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const loadImg = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+
+await document.fonts.load('800 32px "Be Vietnam Pro"', 'ẬỜƯCưdântinhhoaHàNội');
+await document.fonts.load('italic 700 32px "Be Vietnam Pro"', 'ẬỜƯCưdântinhhoa');
+const [imGN, imPK, imBH] = await Promise.all([
+  'assets/photos/gangnam.jpg', 'assets/photos/thepeak.jpg', 'assets/photos/beverly.jpg'
+].map(loadImg));
+
+const stage = document.getElementById('stage');
+const PR = window.__PR || 2;
+const bgCv = Object.assign(document.createElement('canvas'), { width: W * PR, height: H * PR });
+const fgCv = Object.assign(document.createElement('canvas'), { width: W * PR, height: H * PR });
+stage.appendChild(bgCv); stage.appendChild(fgCv);
+const bg = bgCv.getContext('2d'); bg.scale(PR, PR);
+const fg = fgCv.getContext('2d'); fg.scale(PR, PR);
+
+function drawGrid(ctx) {
+  ctx.fillStyle = '#121418';
+  ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(255,255,255,0.045)';
+  ctx.lineWidth = 1;
+  const step = 36;
+  ctx.beginPath();
+  for (let x = 0; x <= W; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+  for (let y = 0; y <= H; y += step) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+  ctx.stroke();
+  const vg = ctx.createRadialGradient(W / 2, H / 2, 120, W / 2, H / 2, 620);
+  vg.addColorStop(0, 'rgba(0,0,0,0)');
+  vg.addColorStop(1, 'rgba(0,0,0,0.62)');
+  ctx.fillStyle = vg;
+  ctx.fillRect(0, 0, W, H);
+}
+
+function drawAirplane(ctx, x, y, angRad, sc) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(angRad);
+  ctx.scale(sc, sc);
+  ctx.shadowColor = 'rgba(0,0,0,0.6)';
+  ctx.shadowBlur = 14;
+  ctx.fillStyle = '#f1f5f9';
+  ctx.beginPath();
+  // Stylized crisp top-down jetliner pointing +X
+  ctx.moveTo(34, 0);
+  ctx.quadraticCurveTo(22, -4.5, 6, -5);
+  ctx.lineTo(-10, -32); ctx.lineTo(-18, -32); ctx.lineTo(-9, -5);
+  ctx.lineTo(-24, -4); ctx.lineTo(-32, -14); ctx.lineTo(-36, -14); ctx.lineTo(-31, -2);
+  ctx.lineTo(-31, 2); ctx.lineTo(-36, 14); ctx.lineTo(-32, 14); ctx.lineTo(-24, 4);
+  ctx.lineTo(-9, 5); ctx.lineTo(-18, 32); ctx.lineTo(-10, 32);
+  ctx.lineTo(6, 5); ctx.quadraticCurveTo(22, 4.5, 34, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawPolaroid(ctx, img, cx, cy, w, h, rotDeg, title, p) {
+  if (p <= 0.001) return;
+  const s = easeOutBack(p);
+  const a = ease(p * 1.4);
+  const dy = (1 - easeOutCubic(p)) * 70;
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(cx, cy + dy);
+  ctx.rotate(rotDeg * Math.PI / 180);
+  ctx.scale(s, s);
+
+  // Drop shadow + white Polaroid border
+  ctx.shadowColor = 'rgba(0,0,0,0.65)';
+  ctx.shadowBlur = 22; ctx.shadowOffsetY = 10;
+  ctx.fillStyle = '#f8fafc';
+  ctx.fillRect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 30);
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+
+  // Image cover
+  const ir = Math.max(w / img.width, h / img.height);
+  const iw = img.width * ir, ih = img.height * ir;
+  ctx.save();
+  ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.clip();
+  ctx.drawImage(img, -iw / 2, -ih / 2, iw, ih);
+  // Subtle dark gradient for crisp caption contrast
+  const tg = ctx.createLinearGradient(0, -h / 2, 0, h / 2);
+  tg.addColorStop(0, 'rgba(0,0,0,0.18)');
+  tg.addColorStop(0.5, 'rgba(0,0,0,0.38)');
+  tg.addColorStop(1, 'rgba(0,0,0,0.25)');
+  ctx.fillStyle = tg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.restore();
+
+  // Gold-outlined bold label across center (NQS style)
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = '800 18px "Be Vietnam Pro"';
+  ctx.lineWidth = 4.5; ctx.strokeStyle = 'rgba(10,12,18,0.88)';
+  ctx.strokeText(title, 0, 2);
+  ctx.fillStyle = '#ffd166';
+  ctx.fillText(title, 0, 2);
+
+  // Source tag top-right
+  ctx.font = '600 9px "Be Vietnam Pro"';
+  ctx.textAlign = 'right'; ctx.fillStyle = 'rgba(255,255,255,0.72)';
+  ctx.fillText('Nguồn: Internet', w / 2 - 4, -h / 2 - 14);
+
+  // Metallic paperclip top-left
+  ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.roundRect(-w / 2 + 12, -h / 2 - 22, 14, 34, 7);
+  ctx.stroke();
+  ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.roundRect(-w / 2 + 15, -h / 2 - 16, 8, 22, 4);
+  ctx.stroke();
+
+  ctx.restore();
+}
+
+function render(t) {
+  const blurAmt = ease((t - 13.0) / 0.85) * 9;
+  bg.save();
+  bg.clearRect(0, 0, W, H);
+  if (blurAmt > 0.1) bg.filter = `blur(${blurAmt.toFixed(1)}px)`;
+  drawGrid(bg);
+
+  // Phase 1 (0.0 -> 3.6s): Airplane sweeps diagonally trailing "Cư dân tinh hoa"
+  if (t < 4.4) {
+    const u = easeOutCubic(t / 3.2);
+    const ax = -60 + u * 660;
+    const ay = 940 - u * 860;
+    const ang = Math.atan2(-860, 660);
+
+    // Trailing diagonal text behind plane
+    const tFade = 1 - ease((t - 3.3) / 0.65);
+    if (tFade > 0.01) {
+      bg.save();
+      bg.globalAlpha = tFade;
+      bg.translate(ax - 115, ay + 150);
+      bg.rotate(ang);
+      bg.textAlign = 'center'; bg.textBaseline = 'middle';
+      bg.font = 'italic 700 26px "Be Vietnam Pro"';
+      bg.fillStyle = '#f5c451';
+      bg.fillText('“Cư dân tinh hoa”', 0, 0);
+      bg.restore();
+    }
+    if (ax < W + 90) drawAirplane(bg, ax, ay, ang, 1.35);
+  }
+
+  // Phase 2 (3.6 -> 17.12s): Horizontal header settles at top
+  if (t >= 3.5) {
+    const p1 = ease((t - 3.5) / 0.55);
+    const p2 = ease((t - 4.7) / 0.45);
+    const p3 = ease((t - 5.3) / 0.55);
+    const slideUp = ease((t - 6.4) / 0.75);
+    const baseY = 390 - slideUp * 215;
+
+    bg.save();
+    bg.textAlign = 'center'; bg.textBaseline = 'middle';
+    bg.globalAlpha = p1;
+    bg.font = 'italic 700 24px "Be Vietnam Pro"';
+    bg.fillStyle = '#f5c451';
+    bg.fillText('“Cư dân tinh hoa”', W / 2, baseY);
+
+    if (p2 > 0.01) {
+      bg.globalAlpha = p2;
+      bg.font = '800 22px "Be Vietnam Pro"';
+      bg.fillStyle = '#e2e8f0';
+      bg.fillText('CHỌN', W / 2, baseY + 34);
+    }
+    if (p3 > 0.01) {
+      bg.globalAlpha = p3;
+      bg.font = '800 26px "Be Vietnam Pro"';
+      bg.fillStyle = '#ffd166';
+      bg.fillText('“NƠI SỐNG TINH HOA”', W / 2, baseY + 68);
+    }
+    bg.restore();
+  }
+
+  // Phase 3 (6.8 -> 17.12s): 3 Polaroids cascade in (Gangnam, The Peak, Beverly Hills)
+  drawPolaroid(bg, imGN, 240, 395, 290, 175, -2.5, 'GANGNAM · SEOUL',      (t - 6.9) / 0.65);
+  drawPolaroid(bg, imPK, 315, 530, 290, 175,  2.2, 'THE PEAK · HONGKONG',  (t - 9.0) / 0.65);
+  drawPolaroid(bg, imBH, 210, 675, 290, 175, -1.8, 'BEVERLY HILLS · L.A.', (t - 11.0) / 0.65);
+
+  bg.restore();
+
+  // Foreground (unblurred) Phase 4 (13.1 -> 17.12s): "HÀ NỘI CÓ MỘT NƠI CHO GIỚI SIÊU GIÀU"
+  fg.clearRect(0, 0, W, H);
+  const fDim = ease((t - 13.0) / 0.65);
+  if (fDim > 0.01) {
+    fg.fillStyle = `rgba(10, 12, 18, ${0.48 * fDim})`;
+    fg.fillRect(0, 0, W, H);
+
+    const s1 = easeOutBack((t - 13.2) / 0.45);
+    const s2 = easeOutBack((t - 14.0) / 0.45);
+    const s3 = easeOutBack((t - 14.8) / 0.50);
+
+    fg.save();
+    fg.textAlign = 'center'; fg.textBaseline = 'middle';
+    fg.shadowColor = 'rgba(0,0,0,0.8)'; fg.shadowBlur = 16;
+
+    if (s1 > 0.01) {
+      fg.save(); fg.translate(W / 2, 425); fg.scale(Math.min(1.06, s1), Math.min(1.06, s1));
+      fg.font = '800 44px "Be Vietnam Pro"'; fg.fillStyle = '#ffffff';
+      fg.fillText('HÀ NỘI', 0, 0);
+      fg.restore();
+    }
+    if (s2 > 0.01) {
+      fg.save(); fg.translate(W / 2, 476); fg.scale(Math.min(1.05, s2), Math.min(1.05, s2));
+      fg.font = '800 26px "Be Vietnam Pro"'; fg.fillStyle = '#e2e8f0';
+      fg.fillText('CÓ MỘT NƠI CHO', 0, 0);
+      fg.restore();
+    }
+    if (s3 > 0.01) {
+      fg.save(); fg.translate(W / 2, 528); fg.scale(Math.min(1.06, s3), Math.min(1.06, s3));
+      fg.font = '800 34px "Be Vietnam Pro"'; fg.fillStyle = '#ffd166';
+      fg.fillText('“GIỚI SIÊU GIÀU”', 0, 0);
+      fg.restore();
+    }
+    fg.restore();
+  }
+}
+
+window.__S = { id: 1, duration: 17.12, audioStart: 0.0 };
+window.renderAt = t => { render(t); return {}; };
+render(0);
+window.READY = 1;
+</script></body></html>

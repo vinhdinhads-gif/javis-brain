@@ -1,0 +1,12 @@
+{
+  "_ghi_chu": "Thứ tự ga theo hướng đi (đầu tuyến -> cuối tuyến). Toạ độ gần đúng; KML thường chỉ có đường tuyến. portalBetween=[chỉ số ga ngầm cuối, tỉ lệ 0..1 tới ga kế] = vị trí cửa hầm.",
+  "reverse": true,
+  "portalBetween": [2, 0.3],
+  "stations": [
+    ["Bến Thành",10.7722,106.6985],["Nhà hát TP",10.7766,106.7032],["Ba Son",10.7852,106.7113],
+    ["Văn Thánh",10.7955,106.7148],["Tân Cảng",10.7985,106.7192],["Thảo Điền",10.8006,106.7341],
+    ["An Phú",10.803,106.7478],["Rạch Chiếc",10.8068,106.7548],["Phước Long",10.8197,106.7575],
+    ["Bình Thái",10.8329,106.7626],["Thủ Đức",10.8446,106.7706],["Khu CNC",10.8566,106.7842],
+    ["ĐH Quốc gia",10.8666,106.8016],["Suối Tiên",10.879,106.8139]
+  ]
+}

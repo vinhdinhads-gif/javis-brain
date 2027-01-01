@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 6 – Mật độ cây xanh vs Singapore (2:21.50–2:29.50)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #101216; overflow: hidden; }
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; background: #101216; }
+  canvas { display: block; width: 540px; height: 960px; }
+</style></head>
+<body><div id="stage"><canvas id="cv"></canvas></div>
+<script type="module">
+const W = 540, H = 960;
+const cv = document.getElementById('cv');
+const PR = window.__PR || 2;
+cv.width = W * PR; cv.height = H * PR;
+const ctx = cv.getContext('2d');
+ctx.scale(PR, PR);
+
+await document.fonts.load('800 24px "Be Vietnam Pro"', 'MẬT ĐỘ CÂY XANH LỚN QUỐC GIA XANH NHẤT CHÂU Á');
+const loadImg = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+const [imgVhr, imgSg] = await Promise.all([
+  loadImg('assets/photos/vhr_green.jpg'),
+  loadImg('assets/photos/singapore_green.jpg'),
+]);
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => { const x = clamp(t, 0, 1); return x * x * (3 - 2 * x); };
+const easeOut = t => { const x = clamp(t, 0, 1); return 1 - Math.pow(1 - x, 3); };
+
+function drawPhotoCard(img, x, y, w, h, srcTxt, a) {
+  if (a <= 0.01) return;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.shadowColor = 'rgba(0,0,0,0.65)'; ctx.shadowBlur = 22; ctx.shadowOffsetY = 10;
+  ctx.fillStyle = '#1b1f27';
+  ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.fill();
+  ctx.restore();
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.clip();
+  if (img) ctx.drawImage(img, x, y, w, h);
+  ctx.restore();
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = 1.2;
+  ctx.beginPath(); ctx.roundRect(x, y, w, h, 6); ctx.stroke();
+  ctx.textAlign = 'right'; ctx.font = '600 10px "Be Vietnam Pro"'; ctx.fillStyle = '#9ca3af';
+  ctx.fillText(srcTxt, x + w, y - 7);
+  ctx.restore();
+}
+
+function render(t) {
+  ctx.save();
+  ctx.fillStyle = '#101216'; ctx.fillRect(0, 0, W, H);
+  // Nền lưới kỹ thuật NQS
+  ctx.strokeStyle = 'rgba(255,255,255,0.038)'; ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 36) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+  for (let y = 0; y < H; y += 36) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+
+  // Giai đoạn 1 (0..4.0s): Ảnh Vinhomes Riverside ở giữa; Giai đoạn 2 (4.0..8.0s): đẩy lên trên để hiện Singapore bên dưới
+  const shift = ease((t - 3.6) / 0.9);
+  const topY = 305 - 155 * shift;
+  const topA = easeOut(t / 0.7);
+  drawPhotoCard(imgVhr, 54, topY, 432, 240, 'Nguồn: Vinhomes', topA);
+
+  // Chữ dưới thẻ 1 (gõ dần)
+  const cap1A = ease((t - 0.5) / 0.6);
+  if (cap1A > 0.01) {
+    ctx.save(); ctx.globalAlpha = cap1A;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = '800 18px "Be Vietnam Pro"'; ctx.fillStyle = '#f5c542';
+    ctx.fillText('MẬT ĐỘ CÂY XANH LỚN', W / 2, topY + 256);
+    const subA = ease((t - 1.5) / 0.6);
+    ctx.globalAlpha = subA;
+    ctx.font = '800 20px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+    ctx.fillText('60 – 70 M² / NGƯỜI', W / 2, topY + 282);
+    ctx.restore();
+  }
+
+  // Thẻ 2: Singapore trượt lên từ dưới (t=4.0..8.0s)
+  const sgA = easeOut((t - 4.0) / 0.8);
+  if (sgA > 0.01) {
+    const sgY = 505 + (1 - sgA) * 45;
+    drawPhotoCard(imgSg, 54, sgY, 432, 240, 'Nguồn: Internet', sgA);
+    const cap2A = ease((t - 4.7) / 0.6);
+    ctx.save(); ctx.globalAlpha = cap2A;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = '800 18px "Be Vietnam Pro"'; ctx.fillStyle = '#ffffff';
+    ctx.fillText('TƯƠNG ĐƯƠNG SINGAPORE', W / 2, sgY + 256);
+    ctx.font = '800 19px "Be Vietnam Pro"'; ctx.fillStyle = '#4ade80';
+    ctx.fillText('QUỐC GIA "XANH NHẤT" CHÂU Á', W / 2, sgY + 282);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+window.renderAt = render;
+window.READY = 1;
+render(0);
+</script></body></html>

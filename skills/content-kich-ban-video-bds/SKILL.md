@@ -1,7 +1,9 @@
 ---
 name: content-kich-ban-video-bds
-description: "Viết kịch bản video dự án bất động sản theo bảng dựng: thời gian, lời đọc, hình, chữ trên màn hình, SFX, nhịp, nguồn. Hai dạng: brand gồm hai loại (phim 2-5 phút và hệ thống nội dung social theo tuyến, pillar, angle) và chuyển đổi bán hàng cho quảng cáo lấy lead, mỗi video từ 1 phút 30 giây, chuyển đổi tối đa 3 phút. Dùng khi cần kịch bản video, TVC ngắn, reels, kịch bản căn hộ, kịch bản chạy ads dự án."
+description: 'Viết kịch bản video dự án bất động sản theo bảng dựng: thời gian, lời đọc, hình, chữ trên màn hình, SFX, nhịp, nguồn. Hai dạng: brand gồm hai loại (phim 2-5 phút và hệ thống nội dung social theo tuyến, pillar, angle) và chuyển đổi bán hàng cho quảng cáo lấy lead, mỗi video từ 1 phút 30 giây, chuyển đổi tối đa 3 phút. Dùng khi cần kịch bản video, TVC ngắn, reels, kịch bản căn hộ, kịch bản chạy ads dự án.'
 group: Content
+updated: '2026-12-31'
+learned_updated: '2026-12-31'
 ---
 ## Khi nào dùng
 "Viết kịch bản cho căn X", "làm bộ CD cho dự án", "kịch bản brand, kịch bản chuyển đổi".
@@ -66,9 +68,10 @@ Bảng dữ kiện có mã và ngày. Số nào không có trong bảng thì kh�
 ## Mood, nhóm khách theo dạng và pillar (Sếp duyệt 29/12/2026)
 - Brand phim: A phim đời, B tài liệu, C điện ảnh thơ, J hài đời thường, K lá thư, L thời gian.
 - Brand social: D sổ tay tính, E soi thật, F đi cùng, M hỏi nhanh đáp gọn, N bàn cân, O nhật ký.
-- Chuyển đổi: G sale nói thẳng, H đi xem căn, I gỡ nỗi lo, P tính cùng khách, Q chọn giúp, R bản tin đợt bán.
+- Chuyển đổi: G sale nói thẳng, H đi xem căn, I gỡ nỗi lo, P tính cùng khách, Q chọn giúp, R bản tin đợt bán, S soi căn từ ngoài vào (đứng ngoài chỉ vị trí, hướng, tầng, view, bốc mái xem gió và phong thủy; cách viết ở `references/mood-s-soi-can.md`).
 - Mọi tuyến, pillar đều xét hai nhóm khách: mua ở và đầu tư. Mỗi video nhắm một nhóm, ghi ở đầu bài (mục Người xem).
-- Trước khi đề xuất hoặc viết, đọc `references/mood-theo-pillar.md`: chọn nhóm khách theo dự án, 18 mood, 12 lối kể, 9 giọng và bảng 28 góc. Sếp chốt rồi mới viết, ghi mã và tên mood ở đầu bài.
+- Trước khi đề xuất hoặc viết, đọc `references/mood-theo-pillar.md`: chọn nhóm khách theo dự án, 19 mood, 12 lối kể, 9 giọng và bảng 28 góc. Sếp chốt rồi mới viết, ghi mã và tên mood ở đầu bài.
+- **Ghi rõ mood là mood gì (Sếp chốt 31/12/2026):** mỗi lần nhắc tới mood (câu hỏi chốt, đề xuất, đầu bài, nút bấm, báo cáo) không ghi trơ chữ cái. Ghi đủ mã, tên và một câu nói mood đó làm gì, ví dụ "Mood H, Đi xem căn: cảm giác thấy tận nơi, sale xưng em dẫn khách đi một vòng trong căn". Liệt kê nhiều mood thì mood nào cũng kèm giải nghĩa.
 - Bài mẫu mood (nếu có) nằm ở `du-an/<dự án>/mau-kich-ban/` của đúng dự án, không dùng chéo dự án.
 
 ## Phân tích chi tiết theo loại căn
@@ -125,3 +128,10 @@ Ba quy tắc đi kèm:
 - Không khung tòa án, phán quyết, kiện tụng.
 - Không cam kết tăng giá, lợi nhuận, view giữ nguyên. Cái đang xây ghi là dự kiến.
 - Cột Nguồn phải dò tay theo bảng dữ kiện.
+
+## Bổ sung (tự học)
+- Trước khi ghi độ dài ở đầu bài hoặc báo Sếp, phải đếm thật số âm tiết của lời đọc phiên âm trong đúng bản đang nộp rồi chia 3,7 ra số giây, không ước theo số cảnh hay cột Thời gian.
+- Nếu số đếm được dưới 1:30 thì viết dày thêm lời đọc trước khi trình duyệt, và kiểm lại cột Thời gian cho khớp với số đếm.
+
+## Lịch sử (tự học)
+- [2026-12-31] Bài F212A27 được ghi độ dài 1:48 và Sếp đã duyệt, nhưng khi đếm lại lời đọc chỉ khoảng 1:09, dưới mức tối thiểu 1:30. Skill đã có hệ số 3,7 âm tiết mỗi giây nhưng chưa bắt buộc đếm trước khi báo.

@@ -31,6 +31,11 @@ Cột "Mức": **Bảng hàng** = lấy từ bảng hàng/CSBH; **Báo** = kịc
 | S11 | F21208: cánh ngoài tòa F2; view phía sông Cổ Cò, Hyde Park, chếch trái Ngũ Hành Sơn; trước mặt nhà thấp tầng, đất trống có thể xây thêm; góc đa năng, WC 3 ngăn | 17/10 | N1 | Kiểm (cần flycam) |
 | S12 | F212A19: góc phía Tây, thoáng Tây Bắc + Tây Nam, nhìn ra ngã tư; có nắng chiều, đối diện đường là tòa cùng dự án | 24/12 | N2 | Kiểm (cần flycam) |
 | S13 | Đơn giá hai studio cùng bảng hàng: 63,2 và 71,8 tr/m²; F212A28 gần sảnh thang máy, lô gia nhìn sang căn bên | 17/10 | N2 | Kiểm |
+| S14 | F212A27: studio, tầng 12A, 32,6 m² thông thủy, **2.059.379.788 đ** (~63,2 tr/m²), gồm VAT và kinh phí bảo trì | chưa rõ (nhận 31/12) | Hình bảng hàng Sếp gửi | Bảng hàng |
+| S15 | Căn 27 tầng 8-19: tim tường 36,8 m²; phòng tắm cạnh cửa, bếp một hàng, ô lô gia máy giặt và cục nóng, sofa, giường đôi cạnh cửa sổ; cửa sổ Đông Nam, nhìn sang cánh đối diện | 31/12 | [Mặt bằng tầng 8-19](https://drive.google.com/file/d/1GigsZlxZz-v7t0PvGtaLhzH0NBQ6h61e/view) | Kiểm (hướng, view cần flycam) |
+| S16 | F21709: studio, tầng 17, 33,2 m² thông thủy (38,2 m² tim tường), **2.383.025.833 đ** (~71,8 tr/m²); cao hơn F212A27 khoảng 324 triệu. Mặt bằng: phòng tắm và bếp một hàng ở lối vào, sofa, vách ngăn, giường đôi, lô gia có máy giặt; hướng Đông Nam, mặt ngoài | CSBH 17/10, nhận 31/12 | Hình bảng hàng Sếp gửi; mặt bằng tầng 8-19 | Bảng hàng (giá); Kiểm (hướng, view) |
+| S17 | F21701: 1PN, tầng 17, 41,8 m² thông thủy (46,5 m² tim tường), **2.355.067.481 đ** (~56,3 tr/m²). Mặt bằng: bếp chữ L, bàn ăn 4, sofa 3, phòng ngủ riêng có cửa sổ, lô gia có máy giặt; hướng Tây Bắc, mặt trong | CSBH 17/10, nhận 31/12 | Như S16 | Bảng hàng (giá); Kiểm (hướng, view) |
+| S18 | F203A07: 1PN+, tầng 3A, 53 m² thông thủy (58,4 m² tim tường), **2.840.412.951 đ** (~53,6 tr/m²); thấp hơn F21208 khoảng 382 triệu. Mặt bằng: nhà tắm tách ba phần, bếp chữ L, bàn ăn 4, sofa 3, góc đa năng, phòng ngủ có cửa sổ và bàn làm việc, lô gia có máy giặt; hướng Đông Nam, mặt ngoài | CSBH 17/10, nhận 31/12 | Hình bảng hàng Sếp gửi; [mặt bằng tầng 3A](https://drive.google.com/file/d/1oN1pPbTjmtnzhRSc2CbpzGiEXjkkwOqt/view) | Bảng hàng (giá); Kiểm (hướng, view) |
 
 ## Chính sách và pháp lý
 | Mã | Dữ kiện | Nguồn | Mức |

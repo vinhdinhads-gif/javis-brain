@@ -1,0 +1,15 @@
+html,body{margin:0;height:100%;background:#16191f;color:#e8e3da;font:13px "Be Vietnam Pro",system-ui,sans-serif}
+#wrap{display:flex;gap:14px;padding:12px;align-items:flex-start;flex-wrap:wrap}
+#stage{position:relative;width:540px;height:960px;flex:none;box-shadow:0 6px 30px #000a}
+#stage canvas{position:absolute;left:0;top:0;width:540px;height:960px}
+#stage .ov{pointer-events:none}
+#stage.bw canvas:first-child{filter:grayscale(1)}
+#ui{flex:1;min-width:230px;max-width:560px}
+#ui h3{margin:2px 0 10px;font-size:15px;color:#f2d6b8}
+.row{display:flex;gap:6px;align-items:center;margin:6px 0;flex-wrap:wrap}
+button{background:#2b3038;color:#eee;border:1px solid #444b55;border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit}
+button:hover{background:#3a414b}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+#cur{background:#0f1216;padding:6px 8px;border-radius:6px;margin:8px 0;white-space:pre-wrap}
+textarea{width:100%;box-sizing:border-box;background:#0f1216;color:#cfe;border:1px solid #333;border-radius:6px}
+.tip{color:#9aa;line-height:1.5}

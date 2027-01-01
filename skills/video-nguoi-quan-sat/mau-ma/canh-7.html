@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><title>NQS Cảnh 7 – Bài báo VnExpress (2:29.50–2:35.50)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0e1014; overflow: hidden; }
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; background: #0e1014; }
+  canvas { display: block; width: 540px; height: 960px; }
+</style></head>
+<body><div id="stage"><canvas id="cv"></canvas></div>
+<script type="module">
+const W = 540, H = 960;
+const cv = document.getElementById('cv');
+const PR = window.__PR || 2;
+cv.width = W * PR; cv.height = H * PR;
+const ctx = cv.getContext('2d');
+ctx.scale(PR, PR);
+
+await document.fonts.load('800 22px "Be Vietnam Pro"', 'Lý do biệt thự Vinhomes Riverside hút giới thượng lưu');
+const loadImg = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+const [bgImg, villaImg] = await Promise.all([
+  loadImg('assets/photos/vhr_green.jpg'),
+  loadImg('assets/photos/vhr_canal.jpg'),
+]);
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => { const x = clamp(t, 0, 1); return x * x * (3 - 2 * x); };
+const easeOut = t => { const x = clamp(t, 0, 1); return 1 - Math.pow(1 - x, 3); };
+
+function render(t) {
+  ctx.save();
+  ctx.fillStyle = '#0e1014'; ctx.fillRect(0, 0, W, H);
+  // Nền ảnh flycam làm mờ nhẹ phía trên giống video gốc 2:30
+  if (bgImg) {
+    ctx.save(); ctx.globalAlpha = 0.28; ctx.filter = 'blur(5px)';
+    ctx.drawImage(bgImg, -40, 0, W + 80, H * 0.42);
+    ctx.restore();
+  }
+
+  const enter = easeOut(t / 0.7);
+  const sc = 0.94 + 0.06 * enter + 0.025 * (t / 6.0);
+  const yOff = (1 - enter) * 42;
+  ctx.translate(W / 2, H / 2 + yOff);
+  ctx.scale(sc, sc);
+  ctx.translate(-W / 2, -H / 2);
+
+  const cx = 42, cy = 185, cw = 456, ch = 590;
+  ctx.save();
+  ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 28; ctx.shadowOffsetY = 12;
+  ctx.fillStyle = '#ffffff';
+  ctx.beginPath(); ctx.roundRect(cx, cy, cw, ch, 6); ctx.fill();
+  ctx.restore();
+
+  // Header VnExpress
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  ctx.font = '800 18px "Be Vietnam Pro"'; ctx.fillStyle = '#9f224e';
+  ctx.fillText('VNEXPRESS', cx + 20, cy + 26);
+  ctx.textAlign = 'right'; ctx.font = '600 9.5px "Be Vietnam Pro"'; ctx.fillStyle = '#6b7280';
+  ctx.fillText('Bất động sản  ·  Dự án', cx + cw - 20, cy + 26);
+  ctx.strokeStyle = '#e5e7eb'; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(cx + 18, cy + 44); ctx.lineTo(cx + cw - 18, cy + 44); ctx.stroke();
+
+  // Tiêu đề + highlight vàng chạy mượt (t=0.9..2.5s)
+  const hl1 = ease((t - 0.8) / 1.1);
+  const hl2 = ease((t - 1.8) / 0.9);
+  if (hl1 > 0.005) { ctx.fillStyle = '#facc15'; ctx.fillRect(cx + 20, cy + 56, 412 * hl1, 26); }
+  if (hl2 > 0.005) { ctx.fillStyle = '#facc15'; ctx.fillRect(cx + 20, cy + 84, 150 * hl2, 26); }
+  ctx.textAlign = 'left';
+  ctx.font = '800 18px "Be Vietnam Pro"'; ctx.fillStyle = '#111827';
+  ctx.fillText('Lý do biệt thự Vinhomes Riverside hút giới', cx + 22, cy + 70);
+  ctx.fillText('thượng lưu', cx + 22, cy + 98);
+
+  // Sapo ngắn gọn
+  ctx.font = '500 10px "Be Vietnam Pro"'; ctx.fillStyle = '#374151';
+  const lines = [
+    'Không chỉ sở hữu quy hoạch sinh thái lấy cảm hứng từ Venice độc đáo,',
+    'Vinhomes Riverside còn chinh phục giới tinh hoa Hà Nội bởi hệ thống tiện',
+    'ích đồng bộ đẳng cấp quốc tế, không gian xanh chuẩn Singapore và cộng',
+    'đồng cư dân tinh hoa khép kín bậc nhất Thủ đô.'
+  ];
+  lines.forEach((ln, i) => ctx.fillText(ln, cx + 22, cy + 132 + i * 17));
+
+  // Ảnh biệt thự ven sông
+  const ix = cx + 22, iy = cy + 215, iw = cw - 44, ih = 325;
+  ctx.save(); ctx.beginPath(); ctx.roundRect(ix, iy, iw, ih, 4); ctx.clip();
+  if (villaImg) ctx.drawImage(villaImg, ix, iy, iw, ih);
+  ctx.restore();
+
+  ctx.font = '500 9.5px "Be Vietnam Pro"'; ctx.fillStyle = '#6b7280';
+  ctx.fillText('Quần thể biệt thự ven sông sinh thái Vinhomes Riverside nhìn từ trên cao.', ix, iy + ih + 16);
+  ctx.textAlign = 'right'; ctx.font = '600 11px "Be Vietnam Pro"'; ctx.fillStyle = '#9ca3af';
+  ctx.fillText('Nguồn: VnExpress', cx + cw, cy + ch + 20);
+
+  ctx.restore();
+}
+
+window.renderAt = render;
+window.READY = 1;
+render(0);
+</script></body></html>

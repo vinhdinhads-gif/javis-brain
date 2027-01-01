@@ -8,3 +8,8 @@
 {"ts": 1798680671.5, "kind": "reminder", "ref": "r_1b7be4f76f", "title": "8h30 báo việc tồn đọng (mọi nhóm có file)", "status": "fail", "seconds": 60.6, "mode": "task"}
 {"ts": 1798682961.8, "kind": "reminder", "ref": "r_43f81f84c5", "title": "Báo việc tồn đọng 8h30 (chạy bù hôm nay 31/12)", "status": "ok", "seconds": 61.1, "mode": "task"}
 {"ts": 1798711548.8, "kind": "reminder", "ref": "r_574f8ac240", "title": "17h tổng hợp công việc cuối ngày (mọi nhóm có file)", "status": "ok", "seconds": 320.1, "mode": "task"}
+{"ts": 1798711573.0, "kind": "reminder", "ref": "r_a3031578e2", "title": "Sao lưu bộ não lên GitHub 2 ngày/lần", "status": "ok", "seconds": 344.3, "mode": "task"}
+{"ts": 1798767077.5, "kind": "reminder", "ref": "r_0736e49ad0", "title": "Kiểm tra bản cập nhật Javis", "status": "ok", "seconds": 54.7, "mode": "task"}
+{"ts": 1798767231.4, "kind": "reminder", "ref": "r_1b7be4f76f", "title": "8h30 báo việc tồn đọng (mọi nhóm có file)", "status": "ok", "seconds": 208.6, "mode": "task"}
+{"ts": 1798767293.9, "kind": "reminder", "ref": "r_1d3bb59b25", "title": "Tin riêng việc quá hạn 01/01", "status": "ok", "seconds": 0.1, "mode": "notify"}
+{"ts": 1798797739.9, "kind": "reminder", "ref": "r_574f8ac240", "title": "17h tổng hợp công việc cuối ngày (mọi nhóm có file)", "status": "ok", "seconds": 119.2, "mode": "task"}

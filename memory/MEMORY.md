@@ -111,3 +111,10 @@
 - [Tin Zalo gửi đi phải cách dòng, nhấn ý quan trọng](facts/zalo-tin-gui-cach-dong-nhan-y.md) - Sếp muốn tin Zalo dễ nhìn: chia dòng, nhấn đậm ý cần chú ý (31/12/2026)
 - [Loop Trực nhóm Zalo: tắt báo cáo từng vòng, giữ chu kỳ 5 phút](facts/zalo-loop-tat-bao-cao-tung-vong-31-12-2026.md) - notify: false nên loop lỗi hay tự dừng cũng không báo Sếp; phải tự kiểm trạng thái
 - [Composio: Meta Ads đã nối và đọc được (31/12/2026)](facts/composio-meta-ads-google-sheets-da-noi-31-12-2026.md) - Meta Ads hết dang dở, cùng Google Sheets đã gọi thử đọc dữ liệu thành công
+- [Kịch bản video BĐS được phép nêu giá ngay câu đầu](facts/kich-ban-bds-duoc-neu-gia-o-cau-dau-31-12-2026.md) - Sếp cho phép giá ở hook như một ngoại lệ; luật lời mời cuối bài và luật so giá giữ nguyên (31/12/2026)
+- [Spana Tower: đang làm kịch bản video cho 2 căn penthouse](facts/du-an-spana-tower-kich-ban-penthouse.md) - Căn S1.22.31 và S2.22.28; kịch bản ở du-an/spana-tower/kich-ban/ và trên Google Docs
+- [Sếp muốn có Artlist và Postiz, đang chờ bước phía Sếp (31/12/2026)](facts/sep-muon-cai-artlist-postiz-31-12-2026.md) - Artlist chờ Sếp cấp quyền connector; Postiz tự host chờ cài WSL rồi mới tới Docker
+- [Sếp cần mood tư vấn căn từ bên ngoài (chờ duyệt Mood S)](facts/sep-can-mood-tu-van-tu-ngoai-vao-soi-can.md) - Kịch bản chuyển đổi chỉ tư vấn bên ngoài: vị trí căn, hướng, tầng, view, bốc mái, gió, phong thủy
+- [Spana S1.22.31: Sếp đã duyệt 6 khung video Người Quan Sát, sẽ gửi giọng đọc](facts/spana-s1-22-31-duyet-6-khung-cho-giong-doc-01-01-2027.md) - Chờ file giọng đọc của Sếp để dựng video; diện tích còn lệch nguồn
+- [Mood S Soi căn từ ngoài vào đã ghi vào skill, bài thử F21709 chờ duyệt](facts/mood-s-soi-can-da-vao-skill-cho-duyet-bai-thu.md) - Mood S đã có trong content-kich-ban-video-bds; bài thử F21709 là bản nháp
+- [Bàn giao chat 01/01/2027: mỗi ngày mở chat mới, việc dở Checklist TATILAND và loop 1 phút](facts/ban-giao-chat-01-01-2027.md) - Sếp muốn mỗi ngày một phiên chat mới để giảm token; đọc file này đầu chat mới
