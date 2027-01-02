@@ -18,3 +18,4 @@ chào một nhóm mới, thêm một dòng mới vào danh sách (threadId - tê
 - 7563658463229404924 - 🍀SGH | Marketing inhouse - 2026-12-30 (SMA đã nhận lời anh Vĩnh tag và trả lời trong nhóm từ 2026-12-30, không chào lại; ghi bổ sung để khớp sổ)
 - 156185745717350689 - 🍀DESIGN_MEDIA_TATILAND - 2026-12-30
 - 8065538862840183013 - 🍀LEADER_MKT_TATILAND - 2026-12-30
+- 790641747763923955 - Sma, Nguyễn Lê Huyền - 2027-01-01

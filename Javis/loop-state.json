@@ -1,11 +1,11 @@
 {
-  "truc-moi-nhom-zalo-tra-loi-khi-tag-sma": {
-    "last_run": 1798711376.1015341,
-    "last_summary": "Lỗi: Gemini 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (UNAVAILABLE) | You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Min",
-    "last_status": "lỗi",
-    "runs_today": 43,
-    "day": "2026-12-31",
-    "fail_streak": 3,
-    "auto_paused_reason": "Tự tạm dừng 31/12 17:02: 3 lần lỗi/kiểm chứng không đạt liên tiếp"
+  "ghi-viec-tu-dong-tu-chat-zalo": {
+    "auto_paused_reason": "",
+    "fail_streak": 0,
+    "last_run": 1798883544.2790668,
+    "last_summary": "Em đã quét xong các nhóm, không có việc giao mới, và đã ghi nhật ký lượt này. Giờ em gửi báo cáo.\n\n**Báo cáo lượt 16:51**\n\n- Em đọc 10 nhóm có file từ 16:10 đến giờ, không nhóm nào có tin mới. 2 nhóm chưa có file cũng không có hoạt động mới.\n- Em kiểm lại trước khi báo cáo: tin mới nhất vẫn là lúc 16:02 ở nhóm MEDIA_MKT.\n- Em không thêm hay sửa dòng nào trên Google Sheets, và không gửi tin nào.\n\n**Anh lưu ý:** việc \"Dựng video cho KOLs về 4S\" (anh Tiến Việt, stt 457) đã qua hạn 16:30, trong nhóm chưa thấy tin báo xong.\n\nFile đã chạm: `Javis/loop-log/2027-01-02.md` (nối thêm một mục).",
+    "last_status": "✓ Đạt: Đạt: tin trong MEDIA_MKT dừng ở khoảng 16:02 và chưa có tin báo xong. MARKETING, DIGITAL_MKT, LEADER_MKT, DESIGN_MEDIA không có tin mới từ 16:10. Số 10 nhóm có file khớp bảng ghép và mục 16:51 đã được nối vào nhật ký. Chưa kiểm được: 5 nhóm còn lại (Zalo giới hạn tần suất) và Google Sheets (bị chặn).",
+    "runs_today": 28,
+    "day": "2027-01-02"
   }
 }

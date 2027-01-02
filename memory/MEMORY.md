@@ -93,7 +93,6 @@
 - [Composio đã nối 11 app active, Meta Ads dang dở](facts/composio-ket-noi-11-app-active-30-12-2026.md) - 11 app active (30/12/2026); muốn biết đủ phải hỏi list từng toolkit, không đoán
 - [Phải rà soát kỹ bằng tool trước khi báo Sếp là không có](facts/sep-day-ra-soat-ky-truoc-khi-bao-khong-co.md) - Linh từng khẳng định 3 lần là nhóm Zalo không có, trong khi Sếp đã nói là có. Sếp yêu cầu rà kỹ trước khi nhắn.
 - [Sếp phàn nàn SMA chào nhóm mới quá chậm (30/12/2026)](facts/sep-hoi-toc-do-chao-nhom-zalo-cham.md) - Sếp add SMA vào nhóm từ sớm nhưng lời chào chậm. Cần tìm nguyên nhân thật rồi báo.
-- [Cơ chế SMA trực nhóm Zalo do Sếp chốt (30/12/2026)](facts/zalo-sma-quyet-dinh-co-che-truc-nhom-30-12-2026.md) - Chưa ghép file thì hỏi Sếp qua tin riêng SMA; @all trả lời trong nhóm; Coming soon và GREEN SKYLINE loại khỏi loop; nhắc việc quá hạn
 - [LEADER_MKT_TATILAND và DESIGN_MEDIA_TATILAND không có trong danh sách nhóm Zalo](facts/zalo-hai-nhom-leader-design-khong-co-trong-danh-sach.md) - Hai nhóm SMA đang ở nhưng danh sách nhóm không trả về; phải đọc bằng threadId
 - [Nhắc việc phải tag người thật khi sắp tới hạn và khi quá hạn](facts/sep-yeu-cau-nhac-viec-dung-han-tag-nguoi-that.md) - Sếp phê bình Linh bỏ sót nhắc việc stt 422 (Lê Huyền) quá hạn 14:00 ngày 30/12/2026
 - [Sếp chọn Tailscale để mở Javis từ xa](facts/chon-tailscale-truy-cap-tu-xa.md) - Sếp chọn Tailscale thay link nhanh Cloudflare vì link đổi mỗi lần khởi động lại.
@@ -105,11 +104,9 @@
 - [Máy đã cài Codex CLI 0.180.0 và Antigravity CLI 1.6.4](facts/codex-cli-va-agy-tren-may.md) - Node.js v26.15.1; đã cài @openai/codex 0.180.0 qua npm; có sẵn agy 1.6.4.
 - [Sếp ngừng làm The Collection 688 (30/12/2026)](facts/sep-dung-lam-the-collection-688.md) - không làm tiếp; thư mục dự án chưa được bảo xóa
 
-- [Loop Zalo có thể tự tạm dừng dù ghi đang bật](facts/zalo-loop-tu-tam-dung.md) - kiểm loop-state.json trước khi nói đang trực
 - [Trả lời Zalo không ghi chữ Checklist và số thứ tự](facts/zalo-tra-loi-khong-ghi-checklist-stt.md) - Khi trả lời tin Zalo, không nhắc chữ "Checklist" hay số thứ tự (stt) của việc.
 - [Đặt lịch nhắc chỉ khi có người nhờ nhắc](facts/dat-lich-nhac-chi-khi-nguoi-nho-nhac.md) - Chỉ tạo lịch nhắc khi có người nhờ nhắc lịch; không nói giờ thì lấy 09:00.
 - [Tin Zalo gửi đi phải cách dòng, nhấn ý quan trọng](facts/zalo-tin-gui-cach-dong-nhan-y.md) - Sếp muốn tin Zalo dễ nhìn: chia dòng, nhấn đậm ý cần chú ý (31/12/2026)
-- [Loop Trực nhóm Zalo: tắt báo cáo từng vòng, giữ chu kỳ 5 phút](facts/zalo-loop-tat-bao-cao-tung-vong-31-12-2026.md) - notify: false nên loop lỗi hay tự dừng cũng không báo Sếp; phải tự kiểm trạng thái
 - [Composio: Meta Ads đã nối và đọc được (31/12/2026)](facts/composio-meta-ads-google-sheets-da-noi-31-12-2026.md) - Meta Ads hết dang dở, cùng Google Sheets đã gọi thử đọc dữ liệu thành công
 - [Kịch bản video BĐS được phép nêu giá ngay câu đầu](facts/kich-ban-bds-duoc-neu-gia-o-cau-dau-31-12-2026.md) - Sếp cho phép giá ở hook như một ngoại lệ; luật lời mời cuối bài và luật so giá giữ nguyên (31/12/2026)
 - [Spana Tower: đang làm kịch bản video cho 2 căn penthouse](facts/du-an-spana-tower-kich-ban-penthouse.md) - Căn S1.22.31 và S2.22.28; kịch bản ở du-an/spana-tower/kich-ban/ và trên Google Docs
@@ -118,3 +115,24 @@
 - [Spana S1.22.31: Sếp đã duyệt 6 khung video Người Quan Sát, sẽ gửi giọng đọc](facts/spana-s1-22-31-duyet-6-khung-cho-giong-doc-01-01-2027.md) - Chờ file giọng đọc của Sếp để dựng video; diện tích còn lệch nguồn
 - [Mood S Soi căn từ ngoài vào đã ghi vào skill, bài thử F21709 chờ duyệt](facts/mood-s-soi-can-da-vao-skill-cho-duyet-bai-thu.md) - Mood S đã có trong content-kich-ban-video-bds; bài thử F21709 là bản nháp
 - [Bàn giao chat 01/01/2027: mỗi ngày mở chat mới, việc dở Checklist TATILAND và loop 1 phút](facts/ban-giao-chat-01-01-2027.md) - Sếp muốn mỗi ngày một phiên chat mới để giảm token; đọc file này đầu chat mới
+- [Sếp muốn tag @ và @all được trả lời trong vài giây, có nội dung thật](facts/sep-muon-tag-zalo-tra-loi-tinh-bang-giay-co-noi-dung.md) - Mục tiêu trả lời tính bằng giây; câu xác nhận cố định bị chê thô (01/01/2027)
+- [Ai hỏi về task của họ thì rà đúng việc của người đó rồi mới trả lời](facts/hoi-task-thi-ra-dung-viec-cua-nguoi-hoi.md) - Trả lời Zalo về task phải căn cứ checklist theo người hỏi; script chưa đọc được (01/01/2027)
+- [Zalo: dùng bot SMA Zalo, đã bỏ script](facts/zalo-listener-tra-loi-tag-moi-nhom-tu-chay-khi-bat-may.md) - bot trả lời nhóm và tin riêng; không tự nhận kết bạn; không chạy script song song
+- [Quy tắc giao tiếp Zalo](facts/quy-tac-zalo-giao-tiep.md) - cách Linh trả lời trong nhóm
+- [Mẫu mời họp Zalo](facts/mau-moi-hop-zalo.md) - 6 mục, đọc khi anh Vĩnh bảo mời họp
+- [Chị Linh có quyền duyệt Zalo ngang anh Vĩnh](facts/chi-linh-quyen-duyet-zalo.md) - nhóm không có anh Vĩnh thì chị Linh duyệt; chưa có uid
+- [Bot Zalo toàn quyền: Sếp yêu cầu, chưa bật (01/01/2027)](facts/zalo-bot-toan-quyen-sep-yeu-cau-chua-bat-01-01-2027.md) - Sếp muốn chatbot Zalo ghi việc và có quyền ở mọi nhóm lẫn tin riêng; Javis chưa bật, chờ Sếp xác nhận rủi ro
+- [Bỏ hẳn vòng trực Zalo (01/01/2027)](facts/quy-tac-zalo.md) - không tạo lại; các ghi chú cũ về loop trực nhóm đã hết hiệu lực
+- [Linh được trả lời kiến thức mọi lĩnh vực công khai trên mạng](facts/linh-pham-vi-kien-thuc-mo-rong-01-01-2027.md) - Sếp chốt 01/01/2027: Linh trả lời mọi lĩnh vực có trên mạng, trừ dữ liệu nội bộ.
+- [Linh chỉ lên tiếng khi không bị tag trong ba trường hợp](facts/zalo-linh-tin-khong-tag-ba-truong-hop-01-01-2027.md) - Tin nhóm Zalo không tag: Linh chỉ nói khi có câu hỏi kiến thức, nhắc việc 8h và 17h, hoặc tin giao việc cho Linh.
+- [Javis gọi Sếp là sếp, xưng em, không dùng bạn/anh/chị/tôi](facts/sep-goi-sep-xung-em-khong-anh-chi-toi.md) - Khi nói với Sếp, Javis gọi 'sếp' và xưng 'em'; không dùng bạn, anh, chị hay tôi (Sếp đã nhắc lại 02/01/2027).
+- [File Checklist Google Sheets của nhóm SG Luxury và FamilyMart nhóm Linh](facts/checklist-sheets-sg-luxury-familymart.md) - Sếp đã gửi ba file Theo dõi công việc (SG Luxury, SGH, FamilyMart nhóm Linh) vào chat.
+- [Bốn tài khoản quảng cáo Meta có chi tiêu, kỳ 25/12 đến 31/12/2026](facts/tai-khoan-quang-cao-meta-dang-chi-tien.md) - Bốn tài khoản Meta có chi tiêu trong 7 ngày cuối 2026, đọc qua Composio, kèm ID.
+- [Nhóm Zalo SMA | Học làm AI có file checklist Google Sheets](facts/zalo-nhom-sma-hoc-lam-ai-checklist.md) - Nhóm SMA | Học làm AI (threadId 790641747763923955) ghi việc vào tab Checklist gid 1548491598 của file 12Fos74w...
+- [Linh đọc tin trong thư mục tin-tuc](facts/linh-doc-tin-tuc-trong-thu-muc-tin-tuc.md) - Sếp duyệt 02/01/2027: Linh đọc file tin mới nhất trong tin-tuc/ khi hỏi về tin tức, kèm nguồn.
+- [File checklist có cột Nhóm ở cột H (02/01/2027)](facts/cot-nhom-h-file-checklist-02-01-2027.md) - 4 file checklist đã có cột Nhóm ở H; không chèn cột làm xê dịch công thức; SG Luxury chưa có cột này
+- [Zalo: tin đã đọc thì thả icon hợp nội dung](facts/zalo-bot-tha-icon-tin-da-doc.md) - Sếp dặn 02/01/2027, chỉ bot Linh_ZaloBot (chat riêng và nhóm), loop không thả
+- [Sắp xếp Drive: giữ thư mục gốc, đề xuất dạng cây, duyệt mới làm](facts/sap-xep-drive-giu-nguyen-thu-muc-goc.md) - Chỉ sắp thư mục con và file trong Drive, trình sơ đồ cây, chưa duyệt thì không đụng
+- [Sếp muốn Javis chạy 24/7 trên PC Windows đang dùng](facts/sep-muon-javis-chay-24-7-tren-pc.md) - Đang hướng dẫn cấu hình PC (BIOS, tự đăng nhập, Active hours) để Javis không bị dừng
+- [Nguồn dữ liệu bị chặn thì thử đường truy cập khác](facts/nguon-bi-chan-thi-thu-duong-truy-cap-khac.md) - Google Sheets hay nguồn nào bị chặn thì tìm đường đọc khác (có thể tra Composio) trước khi bỏ cuộc
+- [Casamia Balanca: chiến dịch ra quân 08/01 (theo nhóm Zalo DESIGN_MEDIA)](facts/casamia-balanca-ra-quan-08-01-2027.md) - Chị Hà thông báo chiến dịch ra quân ngày 08/01 và giao Trương Thùy Trang 2 hình

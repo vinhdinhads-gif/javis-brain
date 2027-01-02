@@ -1,0 +1,100 @@
+{
+ "bot": {
+  "slug": "sma-zalo"
+ },
+ "cases": [
+  {
+   "chat_id": "3254496674479898145",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "possible",
+    "follow_up": true,
+    "question": true
+   },
+   "reason": "label:correct",
+   "source": "auto",
+   "text": "không xưng hô anh/chị/. Anh đang hỏi em thì em xưng hô đúng giới tính",
+   "tokens": "xung ho anh chi dang hoi em dung gioi tinh",
+   "ts": 1798807404.527,
+   "weight": 0.8
+  },
+  {
+   "chat_id": "3254496674479898145",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "none",
+    "follow_up": false,
+    "question": false
+   },
+   "reason": "Anh Vĩnh hỏi không tag mà bot im ở cổng lọc, anh yêu cầu xử lý",
+   "source": "owner",
+   "text": "tới giờ đó em có nhắc lại không em",
+   "tokens": "toi gio do em nhac lai",
+   "ts": 1798809347.737298,
+   "weight": 1.0
+  },
+  {
+   "chat_id": "3254496674479898145",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "possible",
+    "follow_up": true,
+    "question": true
+   },
+   "reason": "label:correct",
+   "source": "auto",
+   "text": "em có đưa giao việc vào file checklist công việc chưa https://docs.google.com/spreadsheets/d/1Panz-CSVEJJJjAMApxN62AqW_0PElC-AUSe8ldYrco8/edit?gid=1548491598#gid=1548491598",
+   "tokens": "em dua giao viec vao file checklist cong chua https docs google com spreadsheets 1panz csvejjjjamapxn62aqw 0pelc ause8ldyrco8 edit gid 1548491598",
+   "ts": 1798809374.855,
+   "weight": 0.8
+  },
+  {
+   "chat_id": "790641747763923955",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "possible",
+    "follow_up": true,
+    "question": false
+   },
+   "reason": "label:correct",
+   "source": "auto",
+   "text": "Con ko đổi tên nhóm được @Vĩnh Đinh",
+   "tokens": "con ko doi ten nhom duoc vinh dinh",
+   "ts": 1798814111.177,
+   "weight": 0.8
+  },
+  {
+   "chat_id": "790641747763923955",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "possible",
+    "follow_up": true,
+    "question": false
+   },
+   "reason": "Tin của anh Vĩnh nêu nhận định về gói MAX và tài khoản cho bot cần được đáp ngắn xác nhận thay vì bỏ qua.",
+   "source": "review",
+   "text": "phải lên gói MAX và mua 2-3 tài khoản thì sau này mới nhắn tin cho khách được",
+   "tokens": "phai len goi max mua tai khoan sau moi nhan tin khach duoc",
+   "ts": 1798815051.526072,
+   "weight": 1.0
+  },
+  {
+   "chat_id": "790641747763923955",
+   "correct_verdict": "reply",
+   "features": {
+    "address_level": "possible",
+    "follow_up": true,
+    "question": false
+   },
+   "reason": "label:correct",
+   "source": "auto",
+   "text": "em có biết em đang join mấy nhóm không",
+   "tokens": "em biet dang join may nhom",
+   "ts": 1798815835.159,
+   "weight": 0.8
+  }
+ ],
+ "kind": "bot-private",
+ "updated": "2027-01-01T15:10:15Z",
+ "version": 1
+}

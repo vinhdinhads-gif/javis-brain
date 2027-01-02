@@ -1,0 +1,23 @@
+{
+ "agent": {
+  "slug": "core-media-design"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1798818580.8104234,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "dm",
+   "source": "self",
+   "status": "active",
+   "text": "when: chủ hỏi việc hằng ngày của một agent/vai | do: gọi javis_schedule op=list trước khi trả lời để biết agent đó có lịch nào, rồi nói rõ phần nào là lịch thật và phần nào là việc theo vai trò | evidence: danh sách 7 lịch không có mục nào của core-media-design, nên câu trả lời phải nói là không có…"
+  }
+ ],
+ "presentation": [],
+ "updated": "2027-01-01T15:50:20Z",
+ "version": 1
+}

@@ -6,5 +6,21 @@
     "first_used_at": 1798680517.671806,
     "last_used_at": 1798680517.671806,
     "pinned": false
+  },
+  "ads-manager": {
+    "use_count": 1,
+    "created_at": 1798818930.1756887,
+    "created_by": "",
+    "first_used_at": 1798818930.1756887,
+    "last_used_at": 1798818930.1756887,
+    "pinned": false
+  },
+  "ads-meta": {
+    "use_count": 1,
+    "created_at": 1798818930.403476,
+    "created_by": "",
+    "first_used_at": 1798818930.403476,
+    "last_used_at": 1798818930.403476,
+    "pinned": false
   }
 }

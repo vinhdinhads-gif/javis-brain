@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "job": "reminder:r_1b7be4f76f",
+ "task_sha": "0f8a54de4bfa338f0547a655",
+ "mode": "full",
+ "skeleton": "[{\"args\": {}, \"tool\": \"zalo__zalo_list_threads\"}, {\"args\": {\"threadId\": \"790641747763923955\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"threadId\": \"2953741078755421430\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"threadId\": \"8065538862840183013\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"threadId\": \"7563658463229404924\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"threadId\": \"984718817854774945\"}, \"tool\": \"zalo__zalo_get_history\"}, {\"args\": {\"threadId\": \"8011201898194221862\"}, \"tool\": \"zalo__zalo_get_history\"}]",
+ "slots": [],
+ "days": [
+  "2027-01-02"
+ ],
+ "observations": 1,
+ "replays": 0,
+ "fails": 0,
+ "recorded_at": 1798851755,
+ "note": "Read calls Javis repeats for this recurring job before the model starts. Delete this file to forget it."
+}

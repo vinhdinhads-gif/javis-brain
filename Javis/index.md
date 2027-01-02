@@ -9,7 +9,6 @@
 - **CSKH** (`core-account-cs`) - Đón khách mới, chăm sóc, giữ chân, gia hạn, mở rộng và xử lý khiếu nại. · skills: sales-customer-health, sales-renewal-radar, sales-expansion-whitespace, sales-account-plan, sales-account-context, sales-reactivate, sales-review-reputation, ops-inbox-sweep, sales-referrals · tags: Revenue, CSKH, Account, Giữ chân
 - **Cố vấn Chiến lược** (`core-advisor`) - Tư vấn hướng đi, phân bổ nguồn lực và các quyết định lớn cho Sếp. · skills: research-market, research-competitor-profiling, plan-pricing, ops-xlsx, ops-powerpoint, data-business-pulse, plan-marketing-council · tags: Ban Điều hành, Chiến lược, Quyết định
 - **Chánh văn phòng** (`core-chief-of-staff`) - Lọc việc đến, chuẩn bị hồ sơ cho Sếp quyết và theo việc tới khi xong. · skills: data-daily-briefing, ops-inbox-manager, ops-meeting-action-items, ops-document-to-action-items, notes, sales-schedule-meeting, data-end-of-day · tags: Ban Điều hành, Điều hành, Ưu tiên
-- **Content** (`core-content-pr`) - Thông điệp, nội dung bán hàng và thương hiệu, PR, kịch bản video ngắn, lịch kênh mạng xã hội và cộng đồng. · skills: plan-lap-media-du-an-bds, content-kich-ban-video-bds, content-copywriting, content-copy-editing, content-humanizer, content-creation, content-strategy, content-public-relations, content-article-writing, design-brand-voice, design-brand-review, seo-content-brief, content-social, video-tong-quat, video-fk-scriptwriter, content-community-marketing, content-creative, content-engine, content-influencer-marketing, video-fk-youtube-seo · tags: Creative, Content, PR, Video, Social
 - **Phản biện** (`core-critic`) - Kiểm độc lập kế hoạch, số liệu và bản giao trước khi Sếp duyệt. · skills: dev-agent-self-evaluation, query-wiki · tags: Ban Điều hành, Kiểm chứng, Rủi ro
 - **Digital** (`core-digital`) - Quảng cáo trả phí, đo lường chuyển đổi, báo cáo số liệu và SEO. · skills: ads-chay-chuyen-doi-du-an-bds, ads-meta, ads-google, ads-tiktok, ads-audit, ads-budget, ads-optimize, ads-setup, ads-report, data-conversion-tracking, data-analytics, data-performance-report, seo-audit, seo-technical, seo-content, ads-plan, ads-attribution, ads-creative, ads-landing, ads-math · tags: Digital, Quảng cáo, SEO, Performance
 - **Tài chính & Kế toán** (`core-finance`) - Sổ sách MISA, dòng tiền, công nợ, khóa sổ, chuẩn bị thuế và tính lương. · skills: finance-ke-toan-misa, finance-cash-flow-snapshot, finance-payroll-prep, ops-xlsx · tags: Vận hành, Kế toán, Tài chính
@@ -25,6 +24,7 @@
 - **Kinh doanh BĐS** (`core-real-estate`) - Phân phối và tiếp thị dự án bất động sản, giỏ hàng, giữ chỗ, đội sale, hoa hồng. · skills: plan-lap-media-du-an-bds, research-market, sales-enablement, sales-lead-triage, sales-pipeline-review, sales-handle-objection, sales-proposal-builder, sales-forecast, ops-xlsx, ops-docx, sales-create-an-asset, sales-call-summary · tags: Bất động sản, Bán hàng, Phân phối, Dự án
 - **Tech** (`core-tech-it`) - Web, tích hợp, mã đo, công cụ nội bộ, máy tính và bảo mật. · skills: dev-mcp-builder, dev-claude-api, dev-frontend-design, data-conversion-tracking, ops-don-dung-luong-o-c, security-audit, dev-deploy-cloudflare, dev-webapp-testing, dev-systematic-debugging · tags: Vận hành, Tech, Web, Bảo mật
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
+- **Linh_ZaloBot** (`tro-ly-sma-zalo`) - Trợ lý của anh Vĩnh, trả lời khi được tag trong nhóm Zalo, ngắn gọn, lễ phép, giữ kín dữ liệu nội bộ. · tags: Zalo, Trợ lý
 
 ## Skills
 ### AI
@@ -497,7 +497,7 @@ Any tax request routes first to /finance-tax-prep, which confirms the books are 
 - **Tuyển dụng và hội nhập** (`qn-ops-tuyen-dung-hoi-nhap`) - active · 5 bước [core-people -> core-people -> core-legal -> core-people -> core-academy] · Từ nhu cầu tuyển ra mô tả công việc, câu hỏi phỏng vấn, hợp đồng sơ bộ, kế hoạch 30-60-90 ngày và đào tạo.
 
 ## Loops
-- **Trực nhóm Zalo - trả lời khi tag** (`truc-moi-nhom-zalo-tra-loi-khi-tag-sma`) - ⚠ tự tạm dừng · custom/full · mỗi 5 phút
+- **Ghi việc tự động từ chat Zalo** (`ghi-viec-tu-dong-tu-chat-zalo`) - bật · custom/full · mỗi 30 phút
 
 ## Plugins (tool/hook native cho mọi engine)
 - **Thời gian & ngày** (`datetime-vn`) - bundled/chạy · tools: javis_now, javis_date_add · Xem ngày giờ hiện tại theo múi giờ chọn ở Cài đặt và tính ngày tương đối (mai, mốt, N ngày nữa, tuần trước). Thuần stdlib, chỉ đọc, không cần mạng.
@@ -540,5 +540,5 @@ Any tax request routes first to /finance-tax-prep, which confirms the books are 
 - **Zernio hộp thư - danh sách tài khoản cho kênh Zernio** (`zernio-inbox`) - pack/chạy · Phần đi kèm kênh Zernio trong Hộp thư. Form thêm tài khoản gọi vào đây để lấy các kết nối Zernio đã có ở trang Kết nối, và các tài khoản có tin nhắn trong Zernio (TikTok, WeChat, LINE, X...) bằng kết nối đó hoặc API key vừa dán. Không thêm tool nào cho model.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: core-observer, javis-core
-- Loop tự tạm dừng (cần xem): truc-moi-nhom-zalo-tra-loi-khi-tag-sma
+- Workflow trỏ agent KHÔNG tồn tại: core-content-pr
+- Agent chưa workflow nào dùng: core-observer, javis-core, tro-ly-sma-zalo

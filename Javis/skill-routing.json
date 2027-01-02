@@ -3,37 +3,37 @@
  "skills": {
   "javis-builder": {
    "learned": [],
-   "shown": 164,
+   "shown": 197,
    "used": 0
   },
   "html-to-webcake": {
    "learned": [],
-   "shown": 54,
+   "shown": 57,
    "used": 0
   },
   "security-audit": {
    "learned": [],
-   "shown": 39,
+   "shown": 49,
    "used": 0
   },
   "ads-tiktok": {
    "learned": [],
-   "shown": 7,
+   "shown": 10,
    "used": 0
   },
   "lint-wiki": {
    "learned": [],
-   "shown": 78,
+   "shown": 90,
    "used": 0
   },
   "dev-deploy-cloudflare": {
    "learned": [],
-   "shown": 38,
+   "shown": 43,
    "used": 0
   },
   "ingest-source": {
    "learned": [],
-   "shown": 42,
+   "shown": 50,
    "used": 0
   },
   "figma": {
@@ -48,7 +48,7 @@
   },
   "ops-don-dung-luong-o-c": {
    "learned": [],
-   "shown": 142,
+   "shown": 164,
    "used": 0
   },
   "video": {
@@ -73,7 +73,7 @@
   },
   "notes": {
    "learned": [],
-   "shown": 47,
+   "shown": 59,
    "used": 0
   },
   "design-web-artifacts-builder": {
@@ -83,7 +83,7 @@
   },
   "query-wiki": {
    "learned": [],
-   "shown": 53,
+   "shown": 79,
    "used": 0
   },
   "dev-skill-creator": {
@@ -93,7 +93,7 @@
   },
   "ads-meta": {
    "learned": [],
-   "shown": 14,
+   "shown": 16,
    "used": 0
   },
   "ads": {
@@ -118,7 +118,7 @@
   },
   "finance-ke-toan-misa": {
    "learned": [],
-   "shown": 38,
+   "shown": 44,
    "used": 0
   },
   "dev-build-agent": {
@@ -128,12 +128,12 @@
   },
   "research-data-scraper-agent": {
    "learned": [],
-   "shown": 8,
+   "shown": 9,
    "used": 0
   },
   "plan-product-marketing": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "design-brand-style": {
@@ -148,7 +148,7 @@
   },
   "dev-dispatching-parallel-agents": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "research-scientific-thinking-scholar-evaluation": {
@@ -168,7 +168,7 @@
   },
   "dev-agent-self-evaluation": {
    "learned": [],
-   "shown": 77,
+   "shown": 89,
    "used": 0
   },
   "sales-team-pipeline": {
@@ -263,12 +263,12 @@
   },
   "ads-chay-chuyen-doi-du-an-bds": {
    "learned": [],
-   "shown": 62,
+   "shown": 69,
    "used": 0
   },
   "content-kich-ban-video-bds": {
    "learned": [],
-   "shown": 59,
+   "shown": 64,
    "used": 0
   },
   "ads-google": {
@@ -283,7 +283,7 @@
   },
   "content-copy-editing": {
    "learned": [],
-   "shown": 1,
+   "shown": 3,
    "used": 0
   },
   "content-community-marketing": {
@@ -303,17 +303,17 @@
   },
   "video-fk-gen-videos": {
    "learned": [],
-   "shown": 7,
+   "shown": 10,
    "used": 0
   },
   "video-fk-review-video": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "video-fk-import-voice": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "video-fk-doctor": {
@@ -348,7 +348,7 @@
   },
   "video-fk-gen-tts-template": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "video-fk-gen-narrator": {
@@ -358,12 +358,12 @@
   },
   "video-fk-gen-images": {
    "learned": [],
-   "shown": 6,
+   "shown": 8,
    "used": 0
   },
   "video-fk-pipeline": {
    "learned": [],
-   "shown": 8,
+   "shown": 9,
    "used": 0
   },
   "video-fk-switch-project": {
@@ -373,12 +373,12 @@
   },
   "video-fk-add-material": {
    "learned": [],
-   "shown": 10,
+   "shown": 12,
    "used": 0
   },
   "research-market": {
    "learned": [],
-   "shown": 8,
+   "shown": 11,
    "used": 0
   },
   "video-fk-scriptwriter": {
@@ -388,17 +388,17 @@
   },
   "video-fk-research": {
    "learned": [],
-   "shown": 11,
+   "shown": 13,
    "used": 0
   },
   "video-fk-youtube-upload": {
    "learned": [],
-   "shown": 28,
+   "shown": 30,
    "used": 0
   },
   "video-fk-review-board": {
    "learned": [],
-   "shown": 6,
+   "shown": 9,
    "used": 0
   },
   "content-social": {
@@ -418,7 +418,7 @@
   },
   "video-fk-status": {
    "learned": [],
-   "shown": 15,
+   "shown": 21,
    "used": 0
   },
   "ads-server-side-tracking": {
@@ -428,12 +428,12 @@
   },
   "video-fk-thumbnail-guide": {
    "learned": [],
-   "shown": 21,
+   "shown": 27,
    "used": 0
   },
   "ads-setup": {
    "learned": [],
-   "shown": 37,
+   "shown": 52,
    "used": 0
   },
   "content-engine": {
@@ -448,12 +448,12 @@
   },
   "ops-docx": {
    "learned": [],
-   "shown": 3,
+   "shown": 6,
    "used": 0
   },
   "video-fk-refresh-urls": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "video-fk-gen-music": {
@@ -473,7 +473,7 @@
   },
   "video-fk-monitor": {
    "learned": [],
-   "shown": 6,
+   "shown": 8,
    "used": 0
   },
   "sales-update-opportunity": {
@@ -503,12 +503,12 @@
   },
   "video-fk-provider": {
    "learned": [],
-   "shown": 1,
+   "shown": 4,
    "used": 0
   },
   "video-fk-dashboard": {
    "learned": [],
-   "shown": 7,
+   "shown": 11,
    "used": 0
   },
   "seo-audit": {
@@ -543,7 +543,7 @@
   },
   "video-fk-change-model": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "sales-call-list": {
@@ -563,7 +563,7 @@
   },
   "video-fk-camera-guide": {
    "learned": [],
-   "shown": 1,
+   "shown": 3,
    "used": 0
   },
   "video-remotion-markup": {
@@ -583,12 +583,12 @@
   },
   "video-fk-change-provider": {
    "learned": [],
-   "shown": 2,
+   "shown": 4,
    "used": 0
   },
   "plan-marketing-loops": {
    "learned": [],
-   "shown": 2,
+   "shown": 7,
    "used": 0
   },
   "video-fk-thumbnail": {
@@ -618,7 +618,7 @@
   },
   "video-fk-concat": {
    "learned": [],
-   "shown": 1,
+   "shown": 4,
    "used": 0
   },
   "video-remotion-best-practices": {
@@ -628,35 +628,140 @@
   },
   "video-kho-hieu-ung": {
    "learned": [],
-   "shown": 3,
+   "shown": 6,
    "used": 0
   },
   "video-dung-web-can-ho-3d": {
    "learned": [],
-   "shown": 1,
+   "shown": 5,
    "used": 0
   },
   "video-gan-mo-hinh-3d-len-ban-do": {
    "learned": [],
-   "shown": 1,
+   "shown": 8,
    "used": 0
   },
   "video-metro-route-3d": {
    "learned": [],
-   "shown": 1,
+   "shown": 6,
    "used": 0
   },
   "video-nguoi-quan-sat": {
    "learned": [],
-   "shown": 2,
+   "shown": 11,
    "used": 0
   },
   "video-autoedit": {
    "learned": [],
-   "shown": 1,
+   "shown": 4,
    "used": 0
   },
   "video-talking-head": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "sales-rep-context": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-map-location": {
+   "learned": [],
+   "shown": 6,
+   "used": 0
+  },
+  "video-dung-mo-hinh-du-an-3d": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "seo-aso": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-trich-xuat-tuyen-tu-ban-do-web": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "dev-discord-configure": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "dev-telegram-configure": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "dev-nhap-goi-skill-ngoai": {
+   "learned": [],
+   "shown": 8,
+   "used": 0
+  },
+  "sales-speed-to-lead": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "seo-hreflang": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-pinterest": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-linkedin": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-toa-nha-moc-len-3d": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ops-xlsx": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ops-powerpoint": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "video-fk-action-choreography": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "design-figma": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "data-marketing-monday": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "ads-microsoft": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "seo-link-building": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "video-hyperframes": {
    "learned": [],
    "shown": 1,
    "used": 0

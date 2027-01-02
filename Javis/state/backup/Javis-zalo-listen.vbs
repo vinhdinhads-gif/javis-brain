@@ -1,0 +1,1 @@
+CreateObject("WScript.Shell").Run """C:\Users\Admin\AppData\Local\Programs\Python\Python312\pythonw.exe"" -u ""C:\Users\Admin\javis-os\brains\Brain Default\Javis\scripts\zalo_listen_tag.py""", 0, False
